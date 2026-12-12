@@ -1,0 +1,11 @@
+{
+  "Total Students": 600,
+  "Total Exam Records": 2400,
+  "Overall Pass Rate %": 97.0,
+  "Average Attendance %": 80.84,
+  "Low-Attendance Defaulter Count (<75%)": 694,
+  "Unique Students with <75% Attendance": 290,
+  "Top Performing Department": "CSE (97.33% pass, 70.77 avg marks)",
+  "Highest-Fail Subject": "ECE401 - Communication Systems (20.00% fail rate)",
+  "Pearson Correlation (Attendance % vs Marks)": 0.4999
+}

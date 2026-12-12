@@ -1,0 +1,6 @@
+department,total_records,passed_count,pass_rate_pct,avg_marks,avg_attendance_pct
+CSE,600,584,97.33,70.77,79.94
+IT,600,584,97.33,69.61,80.72
+ME,600,583,97.17,71.19,82.5
+ECE,600,577,96.17,69.31,80.2
+OVERALL,2400,2328,97.0,70.22,80.84

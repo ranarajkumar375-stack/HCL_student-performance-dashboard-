@@ -1,0 +1,617 @@
+subject_id,subject_name,department,semester,subject_rank,student_id,student_name,total_marks,attendance_pct
+CSE101,Engineering Mathematics I,CSE,1,1,BT25CSE024,Priya Chatterjee,100.0,77.78
+CSE101,Engineering Mathematics I,CSE,1,2,BT25CSE001,Khushi Saxena,92.0,96.36
+CSE101,Engineering Mathematics I,CSE,1,2,BT25CSE002,Sakshi Joshi,92.0,91.11
+CSE101,Engineering Mathematics I,CSE,1,3,BT25CSE022,Tanmay Mehta,84.0,95.0
+CSE101,Engineering Mathematics I,CSE,1,4,BT25CSE017,Manish Rao,83.0,92.0
+CSE101,Engineering Mathematics I,CSE,1,5,BT25CSE016,Muskan Mehta,82.0,97.5
+CSE102,Programming in C,CSE,1,1,BT25CSE011,Reyansh Chatterjee,100.0,73.08
+CSE102,Programming in C,CSE,1,2,BT25CSE001,Khushi Saxena,94.0,96.15
+CSE102,Programming in C,CSE,1,2,BT25CSE002,Sakshi Joshi,94.0,69.23
+CSE102,Programming in C,CSE,1,2,BT25CSE016,Muskan Mehta,94.0,100.0
+CSE102,Programming in C,CSE,1,3,BT25CSE022,Tanmay Mehta,92.0,100.0
+CSE102,Programming in C,CSE,1,4,BT25CSE021,Neha Singh,88.0,100.0
+CSE102,Programming in C,CSE,1,5,BT25CSE018,Pari Chauhan,86.0,68.75
+CSE103,Basic Electrical Engineering,CSE,1,1,BT25CSE001,Khushi Saxena,89.0,91.67
+CSE103,Basic Electrical Engineering,CSE,1,1,BT25CSE002,Sakshi Joshi,89.0,79.17
+CSE103,Basic Electrical Engineering,CSE,1,1,BT25CSE003,Dev Das,89.0,90.91
+CSE103,Basic Electrical Engineering,CSE,1,2,BT25CSE010,Kritika Mehta,88.0,86.54
+CSE103,Basic Electrical Engineering,CSE,1,3,BT25CSE007,Aadhya Bansal,85.0,73.33
+CSE103,Basic Electrical Engineering,CSE,1,4,BT25CSE022,Tanmay Mehta,82.0,96.15
+CSE103,Basic Electrical Engineering,CSE,1,5,BT25CSE017,Manish Rao,81.0,85.42
+CSE104,Engineering Physics,CSE,1,1,BT25CSE001,Khushi Saxena,98.0,98.0
+CSE104,Engineering Physics,CSE,1,1,BT25CSE002,Sakshi Joshi,98.0,89.09
+CSE104,Engineering Physics,CSE,1,1,BT25CSE008,Vivaan Pandey,98.0,100.0
+CSE104,Engineering Physics,CSE,1,2,BT25CSE013,Saanvi Chatterjee,92.0,87.5
+CSE104,Engineering Physics,CSE,1,3,BT25CSE010,Kritika Mehta,83.0,82.0
+CSE104,Engineering Physics,CSE,1,3,BT25CSE016,Muskan Mehta,83.0,95.56
+CSE104,Engineering Physics,CSE,1,4,BT25CSE009,Pari Chopra,78.0,85.42
+CSE104,Engineering Physics,CSE,1,5,BT25CSE014,Divya Chauhan,77.0,78.0
+CSE104,Engineering Physics,CSE,1,5,BT25CSE017,Manish Rao,77.0,93.75
+CSE201,Engineering Mathematics II,CSE,2,1,BT25CSE026,Ishita Rao,93.0,68.89
+CSE201,Engineering Mathematics II,CSE,2,1,BT25CSE027,Karan Verma,93.0,80.0
+CSE201,Engineering Mathematics II,CSE,2,1,BT25CSE048,Simran Rao,93.0,93.33
+CSE201,Engineering Mathematics II,CSE,2,2,BT25CSE041,Ishaan Rana,91.0,100.0
+CSE201,Engineering Mathematics II,CSE,2,3,BT25CSE029,Karan Shah,90.0,89.09
+CSE201,Engineering Mathematics II,CSE,2,4,BT25CSE033,Shaurya Pillai,84.0,90.38
+CSE201,Engineering Mathematics II,CSE,2,5,BT25CSE035,Aarav Tiwari,83.0,90.0
+CSE201,Engineering Mathematics II,CSE,2,5,BT25CSE039,Sakshi Singh,83.0,86.67
+CSE202,Data Structures,CSE,2,1,BT25CSE026,Ishita Rao,99.0,67.31
+CSE202,Data Structures,CSE,2,1,BT25CSE032,Vivaan Chatterjee,99.0,92.0
+CSE202,Data Structures,CSE,2,2,BT25CSE041,Ishaan Rana,95.0,100.0
+CSE202,Data Structures,CSE,2,3,BT25CSE042,Aditya Iyer,88.0,95.56
+CSE202,Data Structures,CSE,2,4,BT25CSE048,Simran Rao,81.0,81.82
+CSE202,Data Structures,CSE,2,5,BT25CSE033,Shaurya Pillai,76.0,89.58
+CSE203,Digital Logic Design,CSE,2,1,BT25CSE026,Ishita Rao,89.0,73.33
+CSE203,Digital Logic Design,CSE,2,1,BT25CSE027,Karan Verma,89.0,70.91
+CSE203,Digital Logic Design,CSE,2,1,BT25CSE041,Ishaan Rana,89.0,100.0
+CSE203,Digital Logic Design,CSE,2,2,BT25CSE029,Karan Shah,88.0,90.91
+CSE203,Digital Logic Design,CSE,2,3,BT25CSE049,Priya Joshi,80.0,80.0
+CSE203,Digital Logic Design,CSE,2,4,BT25CSE043,Abhishek Mehta,78.0,84.0
+CSE203,Digital Logic Design,CSE,2,5,BT25CSE044,Manish Chopra,77.0,93.75
+CSE204,Discrete Mathematics,CSE,2,1,BT25CSE026,Ishita Rao,98.0,72.92
+CSE204,Discrete Mathematics,CSE,2,1,BT25CSE027,Karan Verma,98.0,63.64
+CSE204,Discrete Mathematics,CSE,2,1,BT25CSE048,Simran Rao,98.0,93.75
+CSE204,Discrete Mathematics,CSE,2,2,BT25CSE032,Vivaan Chatterjee,96.0,92.5
+CSE204,Discrete Mathematics,CSE,2,3,BT25CSE041,Ishaan Rana,89.0,98.08
+CSE204,Discrete Mathematics,CSE,2,4,BT25CSE042,Aditya Iyer,88.0,94.23
+CSE204,Discrete Mathematics,CSE,2,5,BT25CSE029,Karan Shah,85.0,78.33
+CSE301,Object Oriented Programming,CSE,3,1,BT24CSE051,Swati Mishra,89.0,68.33
+CSE301,Object Oriented Programming,CSE,3,1,BT24CSE052,Kavya Pillai,89.0,69.23
+CSE301,Object Oriented Programming,CSE,3,1,BT24CSE074,Meera Bose,89.0,81.25
+CSE301,Object Oriented Programming,CSE,3,2,BT24CSE067,Aarohi Bansal,88.0,90.91
+CSE301,Object Oriented Programming,CSE,3,3,BT24CSE059,Meera Deshmukh,87.0,100.0
+CSE301,Object Oriented Programming,CSE,3,3,BT24CSE062,Dev Iyer,87.0,81.82
+CSE301,Object Oriented Programming,CSE,3,4,BT24CSE066,Atharv Chauhan,78.0,97.78
+CSE301,Object Oriented Programming,CSE,3,5,BT24CSE060,Gaurav Sen,76.0,95.56
+CSE302,Computer Organization,CSE,3,1,BT24CSE051,Swati Mishra,94.0,88.0
+CSE302,Computer Organization,CSE,3,1,BT24CSE052,Kavya Pillai,94.0,68.75
+CSE302,Computer Organization,CSE,3,1,BT24CSE072,Pallavi Das,94.0,73.33
+CSE302,Computer Organization,CSE,3,2,BT24CSE054,Krishna Chatterjee,89.0,100.0
+CSE302,Computer Organization,CSE,3,3,BT24CSE063,Ira Singh,78.0,66.67
+CSE302,Computer Organization,CSE,3,3,BT24CSE068,Nikhil Tiwari,78.0,94.0
+CSE302,Computer Organization,CSE,3,4,BT24CSE066,Atharv Chauhan,77.0,95.0
+CSE302,Computer Organization,CSE,3,5,BT24CSE064,Ritvik Patel,75.0,86.0
+CSE303,Database Management Systems,CSE,3,1,BT24CSE051,Swati Mishra,99.0,90.0
+CSE303,Database Management Systems,CSE,3,1,BT24CSE052,Kavya Pillai,99.0,61.67
+CSE303,Database Management Systems,CSE,3,1,BT24CSE068,Nikhil Tiwari,99.0,85.0
+CSE303,Database Management Systems,CSE,3,2,BT24CSE070,Sneha Saxena,87.0,76.0
+CSE303,Database Management Systems,CSE,3,3,BT24CSE053,Atharv Chauhan,84.0,92.5
+CSE303,Database Management Systems,CSE,3,4,BT24CSE066,Atharv Chauhan,80.0,97.5
+CSE303,Database Management Systems,CSE,3,5,BT24CSE054,Krishna Chatterjee,79.0,84.44
+CSE304,Operating Systems,CSE,3,1,BT24CSE051,Swati Mishra,99.0,88.33
+CSE304,Operating Systems,CSE,3,1,BT24CSE052,Kavya Pillai,99.0,75.0
+CSE304,Operating Systems,CSE,3,1,BT24CSE054,Krishna Chatterjee,99.0,100.0
+CSE304,Operating Systems,CSE,3,2,BT24CSE058,Dhruv Chopra,94.0,90.38
+CSE304,Operating Systems,CSE,3,3,BT24CSE059,Meera Deshmukh,91.0,93.75
+CSE304,Operating Systems,CSE,3,4,BT24CSE066,Atharv Chauhan,85.0,100.0
+CSE304,Operating Systems,CSE,3,4,BT24CSE073,Shaurya Rana,85.0,80.77
+CSE304,Operating Systems,CSE,3,5,BT24CSE068,Nikhil Tiwari,84.0,86.67
+CSE304,Operating Systems,CSE,3,5,BT24CSE072,Pallavi Das,84.0,69.09
+CSE401,Design & Analysis of Algorithms,CSE,4,1,BT24CSE084,Dev Chopra,99.0,92.5
+CSE401,Design & Analysis of Algorithms,CSE,4,2,BT24CSE099,Navya Pandey,94.0,72.5
+CSE401,Design & Analysis of Algorithms,CSE,4,3,BT24CSE081,Aditi Tiwari,91.0,84.44
+CSE401,Design & Analysis of Algorithms,CSE,4,4,BT24CSE078,Pranav Verma,89.0,91.11
+CSE401,Design & Analysis of Algorithms,CSE,4,5,BT24CSE087,Siddharth Mehta,87.0,79.17
+CSE402,Computer Networks,CSE,4,1,BT24CSE094,Ritvik Mehta,98.0,79.17
+CSE402,Computer Networks,CSE,4,2,BT24CSE091,Muskan Kulkarni,92.0,92.5
+CSE402,Computer Networks,CSE,4,3,BT24CSE081,Aditi Tiwari,85.0,82.0
+CSE402,Computer Networks,CSE,4,4,BT24CSE076,Khushi Malhotra,81.0,92.31
+CSE402,Computer Networks,CSE,4,5,BT24CSE082,Swati Bansal,80.0,80.0
+CSE402,Computer Networks,CSE,4,5,BT24CSE093,Ritvik Nair,80.0,90.0
+CSE403,Software Engineering,CSE,4,1,BT24CSE077,Abhishek Reddy,99.0,76.0
+CSE403,Software Engineering,CSE,4,2,BT24CSE083,Pari Das,97.0,80.0
+CSE403,Software Engineering,CSE,4,3,BT24CSE088,Simran Das,96.0,96.15
+CSE403,Software Engineering,CSE,4,4,BT24CSE098,Diya Shah,84.0,100.0
+CSE403,Software Engineering,CSE,4,5,BT24CSE091,Muskan Kulkarni,83.0,85.0
+CSE404,Theory of Computation,CSE,4,1,BT24CSE093,Ritvik Nair,91.0,92.0
+CSE404,Theory of Computation,CSE,4,2,BT24CSE086,Meera Bansal,89.0,77.78
+CSE404,Theory of Computation,CSE,4,3,BT24CSE091,Muskan Kulkarni,83.0,85.42
+CSE404,Theory of Computation,CSE,4,4,BT24CSE082,Swati Bansal,81.0,82.5
+CSE404,Theory of Computation,CSE,4,5,BT24CSE087,Siddharth Mehta,80.0,74.0
+CSE501,Machine Learning,CSE,5,1,BT23CSE113,Dev Mishra,95.0,92.5
+CSE501,Machine Learning,CSE,5,1,BT23CSE119,Dhruv Mehta,95.0,85.42
+CSE501,Machine Learning,CSE,5,2,BT23CSE102,Divya Pandey,90.0,85.42
+CSE501,Machine Learning,CSE,5,3,BT23CSE110,Saurabh Thakur,86.0,75.0
+CSE501,Machine Learning,CSE,5,4,BT23CSE112,Diya Bose,85.0,98.0
+CSE501,Machine Learning,CSE,5,5,BT23CSE105,Rashmi Joshi,82.0,97.5
+CSE502,Compiler Design,CSE,5,1,BT23CSE113,Dev Mishra,87.0,80.0
+CSE502,Compiler Design,CSE,5,2,BT23CSE114,Diya Yadav,80.0,87.5
+CSE502,Compiler Design,CSE,5,3,BT23CSE112,Diya Bose,79.0,85.45
+CSE502,Compiler Design,CSE,5,3,BT23CSE118,Aditya Verma,79.0,68.89
+CSE502,Compiler Design,CSE,5,4,BT23CSE101,Reyansh Agarwal,77.0,86.0
+CSE502,Compiler Design,CSE,5,4,BT23CSE117,Ayaan Gupta,77.0,85.0
+CSE502,Compiler Design,CSE,5,4,BT23CSE124,Saanvi Chopra,77.0,92.5
+CSE502,Compiler Design,CSE,5,5,BT23CSE116,Yash Chauhan,75.0,74.0
+CSE503,Web Technologies,CSE,5,1,BT23CSE105,Rashmi Joshi,100.0,90.0
+CSE503,Web Technologies,CSE,5,2,BT23CSE104,Sneha Shah,96.0,87.5
+CSE503,Web Technologies,CSE,5,3,BT23CSE123,Sneha Agarwal,90.0,82.22
+CSE503,Web Technologies,CSE,5,4,BT23CSE106,Divya Chauhan,89.0,88.89
+CSE503,Web Technologies,CSE,5,4,BT23CSE119,Dhruv Mehta,89.0,97.5
+CSE503,Web Technologies,CSE,5,5,BT23CSE118,Aditya Verma,85.0,71.11
+CSE504,Cloud Computing,CSE,5,1,BT23CSE114,Diya Yadav,93.0,96.0
+CSE504,Cloud Computing,CSE,5,2,BT23CSE109,Arjun Nair,91.0,100.0
+CSE504,Cloud Computing,CSE,5,3,BT23CSE103,Khushi Sharma,90.0,100.0
+CSE504,Cloud Computing,CSE,5,4,BT23CSE105,Rashmi Joshi,87.0,86.67
+CSE504,Cloud Computing,CSE,5,5,BT23CSE124,Saanvi Chopra,83.0,94.55
+CSE601,Artificial Intelligence,CSE,6,1,BT23CSE145,Vihaan Chauhan,98.0,100.0
+CSE601,Artificial Intelligence,CSE,6,2,BT23CSE129,Aarohi Agarwal,91.0,89.58
+CSE601,Artificial Intelligence,CSE,6,3,BT23CSE131,Gaurav Chatterjee,89.0,100.0
+CSE601,Artificial Intelligence,CSE,6,4,BT23CSE150,Pranav Joshi,84.0,78.85
+CSE601,Artificial Intelligence,CSE,6,5,BT23CSE142,Atharv Das,82.0,86.54
+CSE602,Big Data Analytics,CSE,6,1,BT23CSE146,Khushi Bose,97.0,90.0
+CSE602,Big Data Analytics,CSE,6,2,BT23CSE134,Karan Deshmukh,91.0,80.0
+CSE602,Big Data Analytics,CSE,6,2,BT23CSE142,Atharv Das,91.0,100.0
+CSE602,Big Data Analytics,CSE,6,3,BT23CSE135,Muskan Agarwal,87.0,66.0
+CSE602,Big Data Analytics,CSE,6,3,BT23CSE147,Siddharth Sharma,87.0,87.27
+CSE602,Big Data Analytics,CSE,6,4,BT23CSE130,Atharv Singh,79.0,61.67
+CSE602,Big Data Analytics,CSE,6,5,BT23CSE140,Dev Thakur,76.0,80.0
+CSE602,Big Data Analytics,CSE,6,5,BT23CSE143,Arjun Kumar,76.0,69.09
+CSE603,Information Security,CSE,6,1,BT23CSE147,Siddharth Sharma,99.0,100.0
+CSE603,Information Security,CSE,6,2,BT23CSE145,Vihaan Chauhan,91.0,95.0
+CSE603,Information Security,CSE,6,3,BT23CSE131,Gaurav Chatterjee,82.0,100.0
+CSE603,Information Security,CSE,6,4,BT23CSE149,Saanvi Kumar,81.0,77.5
+CSE603,Information Security,CSE,6,5,BT23CSE127,Ishaan Reddy,77.0,72.0
+CSE603,Information Security,CSE,6,5,BT23CSE138,Shaurya Chatterjee,77.0,95.0
+CSE603,Information Security,CSE,6,5,BT23CSE140,Dev Thakur,77.0,82.0
+CSE604,Distributed Systems,CSE,6,1,BT23CSE128,Shruti Patel,100.0,90.38
+CSE604,Distributed Systems,CSE,6,2,BT23CSE138,Shaurya Chatterjee,99.0,100.0
+CSE604,Distributed Systems,CSE,6,2,BT23CSE145,Vihaan Chauhan,99.0,91.11
+CSE604,Distributed Systems,CSE,6,3,BT23CSE142,Atharv Das,93.0,100.0
+CSE604,Distributed Systems,CSE,6,4,BT23CSE131,Gaurav Chatterjee,92.0,100.0
+CSE604,Distributed Systems,CSE,6,5,BT23CSE133,Shaurya Sen,84.0,92.31
+CSE604,Distributed Systems,CSE,6,5,BT23CSE147,Siddharth Sharma,84.0,86.67
+ECE101,Engineering Mathematics I,ECE,1,1,BT25ECE159,Ayaan Nair,100.0,67.27
+ECE101,Engineering Mathematics I,ECE,1,1,BT25ECE175,Aadhya Joshi,100.0,82.22
+ECE101,Engineering Mathematics I,ECE,1,2,BT25ECE158,Ayaan Bansal,99.0,95.0
+ECE101,Engineering Mathematics I,ECE,1,2,BT25ECE162,Reyansh Pillai,99.0,97.78
+ECE101,Engineering Mathematics I,ECE,1,3,BT25ECE164,Ankit Reddy,92.0,93.33
+ECE101,Engineering Mathematics I,ECE,1,4,BT25ECE167,Khushi Pandey,91.0,82.5
+ECE101,Engineering Mathematics I,ECE,1,5,BT25ECE151,Vihaan Thakur,85.0,80.0
+ECE102,Basic Electronics,ECE,1,1,BT25ECE163,Rashmi Chatterjee,100.0,86.0
+ECE102,Basic Electronics,ECE,1,1,BT25ECE170,Abhishek Sen,100.0,80.0
+ECE102,Basic Electronics,ECE,1,2,BT25ECE157,Simran Deshmukh,92.0,88.0
+ECE102,Basic Electronics,ECE,1,3,BT25ECE154,Divya Shah,89.0,97.92
+ECE102,Basic Electronics,ECE,1,4,BT25ECE166,Rahul Rao,86.0,85.0
+ECE102,Basic Electronics,ECE,1,5,BT25ECE158,Ayaan Bansal,85.0,88.89
+ECE103,Engineering Chemistry,ECE,1,1,BT25ECE173,Myra Pillai,99.0,90.0
+ECE103,Engineering Chemistry,ECE,1,2,BT25ECE162,Reyansh Pillai,91.0,93.75
+ECE103,Engineering Chemistry,ECE,1,3,BT25ECE164,Ankit Reddy,88.0,97.78
+ECE103,Engineering Chemistry,ECE,1,3,BT25ECE169,Ira Singh,88.0,81.67
+ECE103,Engineering Chemistry,ECE,1,3,BT25ECE172,Atharv Agarwal,88.0,87.27
+ECE103,Engineering Chemistry,ECE,1,4,BT25ECE153,Vihaan Sharma,87.0,87.5
+ECE103,Engineering Chemistry,ECE,1,5,BT25ECE157,Simran Deshmukh,84.0,80.77
+ECE104,Engineering Mechanics,ECE,1,1,BT25ECE162,Reyansh Pillai,94.0,93.33
+ECE104,Engineering Mechanics,ECE,1,2,BT25ECE155,Nandini Yadav,92.0,91.67
+ECE104,Engineering Mechanics,ECE,1,3,BT25ECE154,Divya Shah,91.0,94.23
+ECE104,Engineering Mechanics,ECE,1,4,BT25ECE171,Sakshi Agarwal,81.0,80.0
+ECE104,Engineering Mechanics,ECE,1,5,BT25ECE164,Ankit Reddy,78.0,98.0
+ECE104,Engineering Mechanics,ECE,1,5,BT25ECE166,Rahul Rao,78.0,90.0
+ECE201,Engineering Mathematics II,ECE,2,1,BT25ECE195,Ayaan Sharma,89.0,94.55
+ECE201,Engineering Mathematics II,ECE,2,1,BT25ECE199,Ananya Bose,89.0,84.62
+ECE201,Engineering Mathematics II,ECE,2,2,BT25ECE184,Ishaan Patel,87.0,88.89
+ECE201,Engineering Mathematics II,ECE,2,3,BT25ECE182,Rashmi Bansal,83.0,78.85
+ECE201,Engineering Mathematics II,ECE,2,4,BT25ECE176,Ayaan Tiwari,75.0,78.0
+ECE201,Engineering Mathematics II,ECE,2,4,BT25ECE180,Vivaan Patel,75.0,96.15
+ECE201,Engineering Mathematics II,ECE,2,5,BT25ECE181,Divya Malhotra,73.0,78.18
+ECE201,Engineering Mathematics II,ECE,2,5,BT25ECE190,Pari Patel,73.0,86.54
+ECE202,Network Analysis,ECE,2,1,BT25ECE176,Ayaan Tiwari,98.0,80.0
+ECE202,Network Analysis,ECE,2,1,BT25ECE193,Aarohi Patel,98.0,92.73
+ECE202,Network Analysis,ECE,2,2,BT25ECE194,Pranav Shah,97.0,93.33
+ECE202,Network Analysis,ECE,2,3,BT25ECE179,Khushi Sharma,91.0,75.0
+ECE202,Network Analysis,ECE,2,4,BT25ECE190,Pari Patel,85.0,86.54
+ECE202,Network Analysis,ECE,2,5,BT25ECE178,Khushi Thakur,82.0,91.67
+ECE203,Electronic Devices,ECE,2,1,BT25ECE193,Aarohi Patel,87.0,88.0
+ECE203,Electronic Devices,ECE,2,1,BT25ECE196,Dev Mehta,87.0,70.83
+ECE203,Electronic Devices,ECE,2,2,BT25ECE195,Ayaan Sharma,84.0,96.67
+ECE203,Electronic Devices,ECE,2,3,BT25ECE186,Ananya Bansal,81.0,98.08
+ECE203,Electronic Devices,ECE,2,4,BT25ECE180,Vivaan Patel,78.0,94.55
+ECE203,Electronic Devices,ECE,2,5,BT25ECE181,Divya Malhotra,76.0,87.27
+ECE203,Electronic Devices,ECE,2,5,BT25ECE182,Rashmi Bansal,76.0,75.0
+ECE204,Signals & Systems,ECE,2,1,BT25ECE184,Ishaan Patel,84.0,81.25
+ECE204,Signals & Systems,ECE,2,1,BT25ECE194,Pranav Shah,84.0,96.36
+ECE204,Signals & Systems,ECE,2,2,BT25ECE182,Rashmi Bansal,82.0,82.69
+ECE204,Signals & Systems,ECE,2,2,BT25ECE190,Pari Patel,82.0,90.91
+ECE204,Signals & Systems,ECE,2,3,BT25ECE195,Ayaan Sharma,81.0,96.0
+ECE204,Signals & Systems,ECE,2,3,BT25ECE199,Ananya Bose,81.0,82.22
+ECE204,Signals & Systems,ECE,2,4,BT25ECE193,Aarohi Patel,79.0,84.0
+ECE204,Signals & Systems,ECE,2,5,BT25ECE200,Krishna Singh,77.0,78.33
+ECE301,Analog Circuits,ECE,3,1,BT24ECE208,Saurabh Sharma,89.0,70.0
+ECE301,Analog Circuits,ECE,3,2,BT24ECE210,Reyansh Mehta,85.0,88.0
+ECE301,Analog Circuits,ECE,3,3,BT24ECE218,Myra Singh,84.0,86.0
+ECE301,Analog Circuits,ECE,3,3,BT24ECE225,Yash Yadav,84.0,86.67
+ECE301,Analog Circuits,ECE,3,4,BT24ECE222,Pooja Sharma,83.0,88.0
+ECE301,Analog Circuits,ECE,3,5,BT24ECE205,Vivaan Nair,79.0,88.0
+ECE301,Analog Circuits,ECE,3,5,BT24ECE223,Gaurav Mehta,79.0,100.0
+ECE302,Digital Electronics,ECE,3,1,BT24ECE225,Yash Yadav,94.0,100.0
+ECE302,Digital Electronics,ECE,3,2,BT24ECE202,Ira Bansal,87.0,76.92
+ECE302,Digital Electronics,ECE,3,2,BT24ECE220,Shaurya Agarwal,87.0,76.92
+ECE302,Digital Electronics,ECE,3,3,BT24ECE205,Vivaan Nair,84.0,76.36
+ECE302,Digital Electronics,ECE,3,3,BT24ECE209,Riya Sharma,84.0,96.15
+ECE302,Digital Electronics,ECE,3,4,BT24ECE206,Gaurav Pandey,83.0,72.5
+ECE302,Digital Electronics,ECE,3,4,BT24ECE210,Reyansh Mehta,83.0,81.67
+ECE302,Digital Electronics,ECE,3,5,BT24ECE218,Myra Singh,81.0,73.33
+ECE303,Electromagnetic Fields,ECE,3,1,BT24ECE223,Gaurav Mehta,94.0,100.0
+ECE303,Electromagnetic Fields,ECE,3,2,BT24ECE213,Kunal Nair,83.0,75.0
+ECE303,Electromagnetic Fields,ECE,3,2,BT24ECE219,Myra Sharma,83.0,90.0
+ECE303,Electromagnetic Fields,ECE,3,2,BT24ECE222,Pooja Sharma,83.0,95.83
+ECE303,Electromagnetic Fields,ECE,3,3,BT24ECE203,Ritvik Rana,82.0,63.46
+ECE303,Electromagnetic Fields,ECE,3,4,BT24ECE208,Saurabh Sharma,81.0,66.67
+ECE303,Electromagnetic Fields,ECE,3,5,BT24ECE202,Ira Bansal,80.0,73.33
+ECE304,Microprocessors,ECE,3,1,BT24ECE214,Arjun Thakur,99.0,80.0
+ECE304,Microprocessors,ECE,3,2,BT24ECE211,Aditi Singh,91.0,66.67
+ECE304,Microprocessors,ECE,3,3,BT24ECE204,Meera Rao,89.0,89.09
+ECE304,Microprocessors,ECE,3,4,BT24ECE220,Shaurya Agarwal,84.0,77.08
+ECE304,Microprocessors,ECE,3,5,BT24ECE218,Myra Singh,81.0,82.5
+ECE304,Microprocessors,ECE,3,5,BT24ECE219,Myra Sharma,81.0,88.89
+ECE401,Communication Systems,ECE,4,1,BT24ECE234,Aadhya Singh,95.0,89.58
+ECE401,Communication Systems,ECE,4,2,BT24ECE235,Meera Gupta,88.0,100.0
+ECE401,Communication Systems,ECE,4,3,BT24ECE230,Divya Verma,85.0,77.5
+ECE401,Communication Systems,ECE,4,4,BT24ECE232,Atharv Rao,82.0,90.38
+ECE401,Communication Systems,ECE,4,4,BT24ECE239,Kavya Kumar,82.0,96.0
+ECE401,Communication Systems,ECE,4,5,BT24ECE244,Ankit Rao,78.0,80.0
+ECE402,Control Systems,ECE,4,1,BT24ECE234,Aadhya Singh,99.0,100.0
+ECE402,Control Systems,ECE,4,2,BT24ECE248,Aarav Bose,95.0,94.0
+ECE402,Control Systems,ECE,4,3,BT24ECE233,Ananya Yadav,86.0,85.0
+ECE402,Control Systems,ECE,4,4,BT24ECE239,Kavya Kumar,83.0,96.0
+ECE402,Control Systems,ECE,4,5,BT24ECE232,Atharv Rao,82.0,88.89
+ECE403,Linear Integrated Circuits,ECE,4,1,BT24ECE229,Manish Tiwari,95.0,86.67
+ECE403,Linear Integrated Circuits,ECE,4,1,BT24ECE233,Ananya Yadav,95.0,90.0
+ECE403,Linear Integrated Circuits,ECE,4,2,BT24ECE226,Ishita Iyer,87.0,86.67
+ECE403,Linear Integrated Circuits,ECE,4,3,BT24ECE245,Shaurya Saxena,85.0,93.33
+ECE403,Linear Integrated Circuits,ECE,4,4,BT24ECE235,Meera Gupta,84.0,100.0
+ECE403,Linear Integrated Circuits,ECE,4,5,BT24ECE242,Ayaan Sen,83.0,64.44
+ECE404,VLSI Design,ECE,4,1,BT24ECE234,Aadhya Singh,99.0,97.5
+ECE404,VLSI Design,ECE,4,2,BT24ECE239,Kavya Kumar,86.0,100.0
+ECE404,VLSI Design,ECE,4,3,BT24ECE232,Atharv Rao,83.0,100.0
+ECE404,VLSI Design,ECE,4,4,BT24ECE231,Nikhil Mishra,81.0,96.0
+ECE404,VLSI Design,ECE,4,5,BT24ECE235,Meera Gupta,80.0,100.0
+ECE501,Digital Signal Processing,ECE,5,1,BT23ECE265,Harsh Chatterjee,89.0,98.33
+ECE501,Digital Signal Processing,ECE,5,2,BT23ECE259,Pooja Reddy,83.0,75.0
+ECE501,Digital Signal Processing,ECE,5,3,BT23ECE255,Abhishek Tiwari,82.0,72.73
+ECE501,Digital Signal Processing,ECE,5,3,BT23ECE267,Aadhya Verma,82.0,63.64
+ECE501,Digital Signal Processing,ECE,5,4,BT23ECE258,Aditya Verma,81.0,87.5
+ECE501,Digital Signal Processing,ECE,5,4,BT23ECE261,Kritika Gupta,81.0,82.69
+ECE501,Digital Signal Processing,ECE,5,5,BT23ECE263,Nandini Pandey,78.0,77.5
+ECE502,Microwave Engineering,ECE,5,1,BT23ECE265,Harsh Chatterjee,96.0,100.0
+ECE502,Microwave Engineering,ECE,5,1,BT23ECE273,Myra Chauhan,96.0,84.0
+ECE502,Microwave Engineering,ECE,5,2,BT23ECE274,Anika Sen,94.0,73.33
+ECE502,Microwave Engineering,ECE,5,3,BT23ECE254,Atharv Verma,90.0,93.33
+ECE502,Microwave Engineering,ECE,5,4,BT23ECE269,Ananya Agarwal,87.0,83.64
+ECE502,Microwave Engineering,ECE,5,5,BT23ECE253,Muskan Pillai,82.0,100.0
+ECE502,Microwave Engineering,ECE,5,5,BT23ECE259,Pooja Reddy,82.0,75.0
+ECE502,Microwave Engineering,ECE,5,5,BT23ECE261,Kritika Gupta,82.0,80.0
+ECE502,Microwave Engineering,ECE,5,5,BT23ECE275,Abhishek Sen,82.0,92.31
+ECE503,Embedded Systems,ECE,5,1,BT23ECE271,Navya Iyer,95.0,87.5
+ECE503,Embedded Systems,ECE,5,2,BT23ECE260,Sai Chauhan,78.0,80.0
+ECE503,Embedded Systems,ECE,5,3,BT23ECE263,Nandini Pandey,77.0,76.92
+ECE503,Embedded Systems,ECE,5,3,BT23ECE266,Ankit Pandey,77.0,56.25
+ECE503,Embedded Systems,ECE,5,3,BT23ECE267,Aadhya Verma,77.0,62.22
+ECE503,Embedded Systems,ECE,5,4,BT23ECE254,Atharv Verma,75.0,85.0
+ECE503,Embedded Systems,ECE,5,5,BT23ECE262,Tanmay Saxena,74.0,76.0
+ECE504,Antenna & Wave Propagation,ECE,5,1,BT23ECE264,Vihaan Chopra,100.0,80.0
+ECE504,Antenna & Wave Propagation,ECE,5,2,BT23ECE265,Harsh Chatterjee,89.0,94.0
+ECE504,Antenna & Wave Propagation,ECE,5,3,BT23ECE261,Kritika Gupta,88.0,91.67
+ECE504,Antenna & Wave Propagation,ECE,5,4,BT23ECE255,Abhishek Tiwari,81.0,81.67
+ECE504,Antenna & Wave Propagation,ECE,5,4,BT23ECE256,Ankit Iyer,81.0,86.54
+ECE504,Antenna & Wave Propagation,ECE,5,5,BT23ECE271,Navya Iyer,80.0,80.0
+ECE601,Wireless Communication,ECE,6,1,BT23ECE297,Kunal Singh,96.0,83.33
+ECE601,Wireless Communication,ECE,6,2,BT23ECE294,Riya Tiwari,93.0,100.0
+ECE601,Wireless Communication,ECE,6,3,BT23ECE277,Dev Mehta,91.0,91.67
+ECE601,Wireless Communication,ECE,6,4,BT23ECE291,Ankit Deshmukh,90.0,98.08
+ECE601,Wireless Communication,ECE,6,5,BT23ECE282,Manish Sen,88.0,75.0
+ECE602,Optical Fiber Communication,ECE,6,1,BT23ECE292,Navya Malhotra,99.0,85.45
+ECE602,Optical Fiber Communication,ECE,6,2,BT23ECE285,Arjun Sharma,98.0,98.0
+ECE602,Optical Fiber Communication,ECE,6,3,BT23ECE291,Ankit Deshmukh,95.0,100.0
+ECE602,Optical Fiber Communication,ECE,6,4,BT23ECE277,Dev Mehta,91.0,80.77
+ECE602,Optical Fiber Communication,ECE,6,5,BT23ECE279,Navya Chauhan,88.0,100.0
+ECE603,IoT Systems,ECE,6,1,BT23ECE287,Kabir Singh,89.0,100.0
+ECE603,IoT Systems,ECE,6,1,BT23ECE296,Muskan Pandey,89.0,89.09
+ECE603,IoT Systems,ECE,6,2,BT23ECE285,Arjun Sharma,87.0,100.0
+ECE603,IoT Systems,ECE,6,2,BT23ECE299,Simran Tiwari,87.0,79.17
+ECE603,IoT Systems,ECE,6,3,BT23ECE298,Aditi Reddy,86.0,72.92
+ECE603,IoT Systems,ECE,6,4,BT23ECE289,Sakshi Sharma,83.0,82.5
+ECE603,IoT Systems,ECE,6,5,BT23ECE294,Riya Tiwari,77.0,96.0
+ECE604,Image Processing,ECE,6,1,BT23ECE294,Riya Tiwari,99.0,100.0
+ECE604,Image Processing,ECE,6,2,BT23ECE298,Aditi Reddy,95.0,90.38
+ECE604,Image Processing,ECE,6,3,BT23ECE290,Pranav Joshi,91.0,77.5
+ECE604,Image Processing,ECE,6,4,BT23ECE291,Ankit Deshmukh,89.0,100.0
+ECE604,Image Processing,ECE,6,5,BT23ECE279,Navya Chauhan,88.0,100.0
+ECE604,Image Processing,ECE,6,5,BT23ECE286,Kunal Rao,88.0,73.33
+IT101,Engineering Mathematics I,IT,1,1,BT25IT475,Tanmay Agarwal,97.0,82.22
+IT101,Engineering Mathematics I,IT,1,2,BT25IT455,Ananya Das,96.0,78.33
+IT101,Engineering Mathematics I,IT,1,3,BT25IT468,Ishita Thakur,91.0,90.0
+IT101,Engineering Mathematics I,IT,1,4,BT25IT458,Aadhya Verma,89.0,86.0
+IT101,Engineering Mathematics I,IT,1,5,BT25IT456,Pari Singh,85.0,92.5
+IT102,Problem Solving in C,IT,1,1,BT25IT473,Neha Agarwal,84.0,100.0
+IT102,Problem Solving in C,IT,1,2,BT25IT462,Ishaan Deshmukh,83.0,91.67
+IT102,Problem Solving in C,IT,1,3,BT25IT461,Kritika Thakur,82.0,98.08
+IT102,Problem Solving in C,IT,1,4,BT25IT467,Priya Reddy,80.0,100.0
+IT102,Problem Solving in C,IT,1,5,BT25IT454,Simran Pillai,78.0,77.08
+IT103,Digital Fundamentals,IT,1,1,BT25IT463,Aditi Mishra,98.0,90.38
+IT103,Digital Fundamentals,IT,1,2,BT25IT456,Pari Singh,92.0,94.55
+IT103,Digital Fundamentals,IT,1,3,BT25IT471,Pooja Reddy,89.0,84.0
+IT103,Digital Fundamentals,IT,1,4,BT25IT455,Ananya Das,83.0,85.0
+IT103,Digital Fundamentals,IT,1,5,BT25IT453,Divya Iyer,82.0,70.0
+IT103,Digital Fundamentals,IT,1,5,BT25IT467,Priya Reddy,82.0,100.0
+IT104,Communication Skills,IT,1,1,BT25IT467,Priya Reddy,99.0,100.0
+IT104,Communication Skills,IT,1,2,BT25IT459,Riya Gupta,94.0,90.0
+IT104,Communication Skills,IT,1,3,BT25IT453,Divya Iyer,85.0,80.77
+IT104,Communication Skills,IT,1,3,BT25IT469,Aditya Shah,85.0,83.64
+IT104,Communication Skills,IT,1,3,BT25IT471,Pooja Reddy,85.0,76.0
+IT104,Communication Skills,IT,1,4,BT25IT473,Neha Agarwal,84.0,87.5
+IT104,Communication Skills,IT,1,5,BT25IT452,Yash Pandey,82.0,94.55
+IT104,Communication Skills,IT,1,5,BT25IT455,Ananya Das,82.0,86.0
+IT201,Engineering Mathematics II,IT,2,1,BT25IT477,Saanvi Pandey,99.0,100.0
+IT201,Engineering Mathematics II,IT,2,2,BT25IT486,Neha Mehta,97.0,96.0
+IT201,Engineering Mathematics II,IT,2,3,BT25IT492,Kavya Mehta,90.0,100.0
+IT201,Engineering Mathematics II,IT,2,4,BT25IT479,Kavya Patel,89.0,87.27
+IT201,Engineering Mathematics II,IT,2,5,BT25IT485,Arjun Malhotra,88.0,90.91
+IT202,Data Structures & Algorithms,IT,2,1,BT25IT477,Saanvi Pandey,93.0,92.0
+IT202,Data Structures & Algorithms,IT,2,2,BT25IT482,Meera Iyer,92.0,90.91
+IT202,Data Structures & Algorithms,IT,2,3,BT25IT495,Bhavna Deshmukh,91.0,93.75
+IT202,Data Structures & Algorithms,IT,2,4,BT25IT480,Shruti Malhotra,90.0,88.33
+IT202,Data Structures & Algorithms,IT,2,5,BT25IT489,Ishaan Malhotra,76.0,71.15
+IT203,Computer Architecture,IT,2,1,BT25IT486,Neha Mehta,97.0,100.0
+IT203,Computer Architecture,IT,2,2,BT25IT477,Saanvi Pandey,92.0,100.0
+IT203,Computer Architecture,IT,2,2,BT25IT496,Kritika Deshmukh,92.0,98.33
+IT203,Computer Architecture,IT,2,3,BT25IT481,Muskan Yadav,90.0,80.0
+IT203,Computer Architecture,IT,2,4,BT25IT483,Kunal Sharma,89.0,87.5
+IT203,Computer Architecture,IT,2,5,BT25IT478,Vihaan Kumar,87.0,85.42
+IT203,Computer Architecture,IT,2,5,BT25IT495,Bhavna Deshmukh,87.0,83.64
+IT204,Discrete Structures,IT,2,1,BT25IT498,Ankit Agarwal,90.0,76.0
+IT204,Discrete Structures,IT,2,2,BT25IT495,Bhavna Deshmukh,89.0,89.09
+IT204,Discrete Structures,IT,2,2,BT25IT496,Kritika Deshmukh,89.0,100.0
+IT204,Discrete Structures,IT,2,3,BT25IT477,Saanvi Pandey,85.0,100.0
+IT204,Discrete Structures,IT,2,4,BT25IT485,Arjun Malhotra,84.0,90.38
+IT204,Discrete Structures,IT,2,5,BT25IT493,Rohan Iyer,78.0,85.42
+IT301,Java Programming,IT,3,1,BT24IT523,Bhavna Mehta,86.0,70.0
+IT301,Java Programming,IT,3,2,BT24IT510,Abhishek Singh,83.0,92.5
+IT301,Java Programming,IT,3,2,BT24IT515,Tanmay Reddy,83.0,80.0
+IT301,Java Programming,IT,3,3,BT24IT508,Bhavna Thakur,80.0,72.73
+IT301,Java Programming,IT,3,3,BT24IT519,Muskan Deshmukh,80.0,88.0
+IT301,Java Programming,IT,3,4,BT24IT502,Ayaan Agarwal,76.0,83.33
+IT301,Java Programming,IT,3,4,BT24IT511,Tanmay Iyer,76.0,97.78
+IT301,Java Programming,IT,3,4,BT24IT512,Riya Chauhan,76.0,93.33
+IT301,Java Programming,IT,3,4,BT24IT513,Myra Pandey,76.0,78.85
+IT301,Java Programming,IT,3,5,BT24IT505,Sakshi Chopra,75.0,77.08
+IT302,Database Systems,IT,3,1,BT24IT501,Shaurya Mehta,88.0,80.0
+IT302,Database Systems,IT,3,1,BT24IT513,Myra Pandey,88.0,78.33
+IT302,Database Systems,IT,3,2,BT24IT507,Divya Sharma,87.0,80.0
+IT302,Database Systems,IT,3,3,BT24IT515,Tanmay Reddy,85.0,85.42
+IT302,Database Systems,IT,3,4,BT24IT512,Riya Chauhan,82.0,94.0
+IT302,Database Systems,IT,3,5,BT24IT518,Muskan Gupta,80.0,82.5
+IT302,Database Systems,IT,3,5,BT24IT524,Priya Pandey,80.0,88.89
+IT303,Operating Systems,IT,3,1,BT24IT512,Riya Chauhan,95.0,89.58
+IT303,Operating Systems,IT,3,2,BT24IT511,Tanmay Iyer,89.0,100.0
+IT303,Operating Systems,IT,3,3,BT24IT505,Sakshi Chopra,85.0,88.46
+IT303,Operating Systems,IT,3,4,BT24IT513,Myra Pandey,83.0,95.0
+IT303,Operating Systems,IT,3,5,BT24IT521,Rahul Chopra,80.0,67.5
+IT304,Data Communication,IT,3,1,BT24IT522,Sneha Chauhan,89.0,97.92
+IT304,Data Communication,IT,3,2,BT24IT514,Harsh Verma,85.0,71.15
+IT304,Data Communication,IT,3,3,BT24IT503,Sneha Malhotra,81.0,83.33
+IT304,Data Communication,IT,3,3,BT24IT510,Abhishek Singh,81.0,86.54
+IT304,Data Communication,IT,3,3,BT24IT512,Riya Chauhan,81.0,84.0
+IT304,Data Communication,IT,3,3,BT24IT520,Aarav Rana,81.0,83.64
+IT304,Data Communication,IT,3,4,BT24IT523,Bhavna Mehta,77.0,90.0
+IT304,Data Communication,IT,3,5,BT24IT501,Shaurya Mehta,73.0,75.0
+IT401,Web Application Development,IT,4,1,BT24IT543,Abhishek Mishra,99.0,100.0
+IT401,Web Application Development,IT,4,2,BT24IT541,Rashmi Das,89.0,100.0
+IT401,Web Application Development,IT,4,3,BT24IT540,Ayaan Saxena,87.0,84.44
+IT401,Web Application Development,IT,4,4,BT24IT532,Shaurya Mehta,82.0,80.0
+IT401,Web Application Development,IT,4,5,BT24IT544,Pari Bose,80.0,90.0
+IT402,Computer Networks,IT,4,1,BT24IT533,Aditi Reddy,94.0,93.33
+IT402,Computer Networks,IT,4,2,BT24IT550,Kunal Iyer,93.0,78.85
+IT402,Computer Networks,IT,4,3,BT24IT526,Arjun Chatterjee,92.0,84.62
+IT402,Computer Networks,IT,4,4,BT24IT536,Varun Shah,84.0,75.56
+IT402,Computer Networks,IT,4,4,BT24IT543,Abhishek Mishra,84.0,92.73
+IT402,Computer Networks,IT,4,5,BT24IT527,Aditi Malhotra,80.0,78.0
+IT402,Computer Networks,IT,4,5,BT24IT537,Myra Tiwari,80.0,83.33
+IT402,Computer Networks,IT,4,5,BT24IT547,Vivaan Singh,80.0,78.33
+IT403,Software Testing,IT,4,1,BT24IT537,Myra Tiwari,94.0,97.78
+IT403,Software Testing,IT,4,2,BT24IT545,Rohan Das,88.0,98.0
+IT403,Software Testing,IT,4,3,BT24IT538,Meera Bose,86.0,86.0
+IT403,Software Testing,IT,4,4,BT24IT547,Vivaan Singh,84.0,79.17
+IT403,Software Testing,IT,4,5,BT24IT532,Shaurya Mehta,83.0,66.67
+IT404,Automata & Formal Languages,IT,4,1,BT24IT531,Khushi Kumar,99.0,85.0
+IT404,Automata & Formal Languages,IT,4,2,BT24IT545,Rohan Das,91.0,96.0
+IT404,Automata & Formal Languages,IT,4,3,BT24IT540,Ayaan Saxena,88.0,85.45
+IT404,Automata & Formal Languages,IT,4,4,BT24IT533,Aditi Reddy,86.0,90.91
+IT404,Automata & Formal Languages,IT,4,4,BT24IT544,Pari Bose,86.0,91.67
+IT404,Automata & Formal Languages,IT,4,5,BT24IT535,Pari Iyer,85.0,82.0
+IT501,Data Mining & Warehousing,IT,5,1,BT23IT566,Vivaan Singh,90.0,98.0
+IT501,Data Mining & Warehousing,IT,5,2,BT23IT573,Shruti Kulkarni,89.0,93.75
+IT501,Data Mining & Warehousing,IT,5,3,BT23IT569,Aarohi Kulkarni,86.0,81.82
+IT501,Data Mining & Warehousing,IT,5,4,BT23IT558,Atharv Patel,85.0,80.0
+IT501,Data Mining & Warehousing,IT,5,5,BT23IT556,Saanvi Singh,83.0,86.67
+IT502,Python for Data Science,IT,5,1,BT23IT556,Saanvi Singh,91.0,93.75
+IT502,Python for Data Science,IT,5,2,BT23IT575,Dev Pandey,87.0,85.45
+IT502,Python for Data Science,IT,5,3,BT23IT560,Divya Thakur,86.0,70.0
+IT502,Python for Data Science,IT,5,4,BT23IT568,Ritvik Verma,85.0,86.54
+IT502,Python for Data Science,IT,5,5,BT23IT571,Simran Das,84.0,76.67
+IT503,Network Security,IT,5,1,BT23IT562,Meera Agarwal,83.0,90.0
+IT503,Network Security,IT,5,2,BT23IT566,Vivaan Singh,82.0,100.0
+IT503,Network Security,IT,5,3,BT23IT551,Tanmay Chopra,81.0,87.27
+IT503,Network Security,IT,5,3,BT23IT555,Shaurya Thakur,81.0,85.0
+IT503,Network Security,IT,5,4,BT23IT573,Shruti Kulkarni,80.0,96.15
+IT503,Network Security,IT,5,5,BT23IT564,Pooja Rana,77.0,100.0
+IT504,Mobile Computing,IT,5,1,BT23IT558,Atharv Patel,99.0,91.11
+IT504,Mobile Computing,IT,5,2,BT23IT567,Manish Shah,97.0,100.0
+IT504,Mobile Computing,IT,5,3,BT23IT568,Ritvik Verma,93.0,95.0
+IT504,Mobile Computing,IT,5,4,BT23IT564,Pooja Rana,88.0,100.0
+IT504,Mobile Computing,IT,5,5,BT23IT562,Meera Agarwal,86.0,100.0
+IT601,Deep Learning,IT,6,1,BT23IT578,Sneha Chauhan,99.0,92.31
+IT601,Deep Learning,IT,6,2,BT23IT577,Vivaan Sen,98.0,75.0
+IT601,Deep Learning,IT,6,3,BT23IT593,Harsh Bansal,96.0,100.0
+IT601,Deep Learning,IT,6,4,BT23IT588,Swati Tiwari,88.0,86.0
+IT601,Deep Learning,IT,6,5,BT23IT579,Riya Rao,87.0,81.25
+IT602,DevOps & Microservices,IT,6,1,BT23IT590,Vivaan Chatterjee,90.0,86.67
+IT602,DevOps & Microservices,IT,6,2,BT23IT593,Harsh Bansal,89.0,100.0
+IT602,DevOps & Microservices,IT,6,3,BT23IT580,Kabir Sen,83.0,97.92
+IT602,DevOps & Microservices,IT,6,4,BT23IT576,Saurabh Gupta,81.0,89.58
+IT602,DevOps & Microservices,IT,6,4,BT23IT587,Priya Sharma,81.0,80.0
+IT602,DevOps & Microservices,IT,6,5,BT23IT579,Riya Rao,80.0,77.78
+IT603,Cyber Forensics,IT,6,1,BT23IT589,Ishaan Bansal,100.0,72.5
+IT603,Cyber Forensics,IT,6,2,BT23IT594,Diya Pillai,99.0,98.18
+IT603,Cyber Forensics,IT,6,3,BT23IT580,Kabir Sen,90.0,100.0
+IT603,Cyber Forensics,IT,6,4,BT23IT577,Vivaan Sen,86.0,75.0
+IT603,Cyber Forensics,IT,6,4,BT23IT578,Sneha Chauhan,86.0,89.09
+IT603,Cyber Forensics,IT,6,5,BT23IT588,Swati Tiwari,81.0,91.11
+IT604,Enterprise Resource Planning,IT,6,1,BT23IT580,Kabir Sen,99.0,98.08
+IT604,Enterprise Resource Planning,IT,6,2,BT23IT595,Ishaan Rao,85.0,100.0
+IT604,Enterprise Resource Planning,IT,6,3,BT23IT576,Saurabh Gupta,82.0,89.09
+IT604,Enterprise Resource Planning,IT,6,4,BT23IT593,Harsh Bansal,80.0,98.08
+IT604,Enterprise Resource Planning,IT,6,5,BT23IT588,Swati Tiwari,79.0,100.0
+IT604,Enterprise Resource Planning,IT,6,5,BT23IT597,Ankit Gupta,79.0,86.67
+ME101,Engineering Mathematics I,ME,1,1,BT25ME323,Ayaan Chatterjee,95.0,93.75
+ME101,Engineering Mathematics I,ME,1,2,BT25ME303,Priya Tiwari,94.0,97.92
+ME101,Engineering Mathematics I,ME,1,3,BT25ME314,Ishita Gupta,90.0,95.0
+ME101,Engineering Mathematics I,ME,1,4,BT25ME321,Ishaan Chauhan,85.0,88.46
+ME101,Engineering Mathematics I,ME,1,5,BT25ME307,Aarohi Kulkarni,83.0,88.0
+ME101,Engineering Mathematics I,ME,1,5,BT25ME316,Aarav Pillai,83.0,76.92
+ME102,Engineering Graphics,ME,1,1,BT25ME311,Swati Reddy,98.0,100.0
+ME102,Engineering Graphics,ME,1,2,BT25ME320,Kavya Agarwal,94.0,95.0
+ME102,Engineering Graphics,ME,1,3,BT25ME319,Bhavna Mehta,79.0,96.36
+ME102,Engineering Graphics,ME,1,3,BT25ME321,Ishaan Chauhan,79.0,81.67
+ME102,Engineering Graphics,ME,1,4,BT25ME308,Ira Pillai,77.0,78.18
+ME102,Engineering Graphics,ME,1,4,BT25ME313,Meera Sharma,77.0,75.56
+ME102,Engineering Graphics,ME,1,5,BT25ME309,Vihaan Singh,76.0,88.46
+ME103,Engineering Physics,ME,1,1,BT25ME305,Divya Singh,99.0,100.0
+ME103,Engineering Physics,ME,1,2,BT25ME307,Aarohi Kulkarni,95.0,100.0
+ME103,Engineering Physics,ME,1,3,BT25ME303,Priya Tiwari,93.0,100.0
+ME103,Engineering Physics,ME,1,3,BT25ME319,Bhavna Mehta,93.0,84.44
+ME103,Engineering Physics,ME,1,4,BT25ME314,Ishita Gupta,92.0,100.0
+ME103,Engineering Physics,ME,1,5,BT25ME325,Aditi Das,88.0,83.33
+ME104,Basic Mechanical Engg,ME,1,1,BT25ME307,Aarohi Kulkarni,95.0,96.15
+ME104,Basic Mechanical Engg,ME,1,2,BT25ME308,Ira Pillai,89.0,75.0
+ME104,Basic Mechanical Engg,ME,1,3,BT25ME305,Divya Singh,88.0,88.33
+ME104,Basic Mechanical Engg,ME,1,4,BT25ME309,Vihaan Singh,87.0,83.33
+ME104,Basic Mechanical Engg,ME,1,4,BT25ME314,Ishita Gupta,87.0,100.0
+ME104,Basic Mechanical Engg,ME,1,5,BT25ME319,Bhavna Mehta,84.0,93.75
+ME201,Engineering Mathematics II,ME,2,1,BT25ME339,Aditi Bose,99.0,100.0
+ME201,Engineering Mathematics II,ME,2,2,BT25ME342,Kavya Iyer,96.0,94.23
+ME201,Engineering Mathematics II,ME,2,3,BT25ME326,Aditya Chopra,91.0,90.0
+ME201,Engineering Mathematics II,ME,2,4,BT25ME348,Diya Kulkarni,87.0,82.0
+ME201,Engineering Mathematics II,ME,2,5,BT25ME344,Swati Reddy,83.0,88.33
+ME202,Engineering Mechanics,ME,2,1,BT25ME339,Aditi Bose,96.0,100.0
+ME202,Engineering Mechanics,ME,2,2,BT25ME331,Dev Thakur,93.0,88.33
+ME202,Engineering Mechanics,ME,2,3,BT25ME334,Arjun Reddy,88.0,72.5
+ME202,Engineering Mechanics,ME,2,4,BT25ME332,Tanmay Chatterjee,87.0,86.67
+ME202,Engineering Mechanics,ME,2,5,BT25ME340,Khushi Thakur,86.0,87.5
+ME203,Material Science,ME,2,1,BT25ME332,Tanmay Chatterjee,98.0,90.0
+ME203,Material Science,ME,2,2,BT25ME338,Shruti Nair,92.0,100.0
+ME203,Material Science,ME,2,3,BT25ME345,Varun Rao,91.0,100.0
+ME203,Material Science,ME,2,4,BT25ME330,Harsh Rao,89.0,84.44
+ME203,Material Science,ME,2,5,BT25ME346,Gaurav Saxena,86.0,85.45
+ME204,Thermodynamics,ME,2,1,BT25ME338,Shruti Nair,99.0,96.67
+ME204,Thermodynamics,ME,2,2,BT25ME350,Sai Thakur,94.0,78.0
+ME204,Thermodynamics,ME,2,3,BT25ME345,Varun Rao,91.0,97.92
+ME204,Thermodynamics,ME,2,4,BT25ME347,Arjun Agarwal,83.0,78.33
+ME204,Thermodynamics,ME,2,5,BT25ME343,Atharv Chatterjee,82.0,80.77
+ME301,Strength of Materials,ME,3,1,BT24ME371,Bhavna Malhotra,99.0,70.0
+ME301,Strength of Materials,ME,3,2,BT24ME354,Meera Malhotra,96.0,100.0
+ME301,Strength of Materials,ME,3,3,BT24ME359,Sneha Kulkarni,94.0,91.67
+ME301,Strength of Materials,ME,3,4,BT24ME363,Swati Rao,90.0,88.33
+ME301,Strength of Materials,ME,3,5,BT24ME367,Swati Agarwal,87.0,90.38
+ME302,Fluid Mechanics,ME,3,1,BT24ME368,Tanmay Singh,94.0,92.0
+ME302,Fluid Mechanics,ME,3,2,BT24ME351,Swati Das,90.0,98.0
+ME302,Fluid Mechanics,ME,3,2,BT24ME353,Tanvi Das,90.0,91.11
+ME302,Fluid Mechanics,ME,3,3,BT24ME363,Swati Rao,76.0,80.0
+ME302,Fluid Mechanics,ME,3,4,BT24ME354,Meera Malhotra,75.0,96.36
+ME302,Fluid Mechanics,ME,3,4,BT24ME366,Priya Gupta,75.0,85.45
+ME302,Fluid Mechanics,ME,3,5,BT24ME374,Siddharth Kulkarni,72.0,80.0
+ME303,Manufacturing Processes,ME,3,1,BT24ME365,Kritika Das,87.0,80.0
+ME303,Manufacturing Processes,ME,3,2,BT24ME366,Priya Gupta,86.0,100.0
+ME303,Manufacturing Processes,ME,3,3,BT24ME353,Tanvi Das,83.0,92.73
+ME303,Manufacturing Processes,ME,3,3,BT24ME354,Meera Malhotra,83.0,100.0
+ME303,Manufacturing Processes,ME,3,4,BT24ME361,Pranav Agarwal,80.0,92.5
+ME303,Manufacturing Processes,ME,3,5,BT24ME367,Swati Agarwal,79.0,91.67
+ME303,Manufacturing Processes,ME,3,5,BT24ME368,Tanmay Singh,79.0,79.17
+ME304,Kinematics of Machinery,ME,3,1,BT24ME367,Swati Agarwal,100.0,100.0
+ME304,Kinematics of Machinery,ME,3,2,BT24ME352,Rahul Deshmukh,86.0,84.62
+ME304,Kinematics of Machinery,ME,3,3,BT24ME361,Pranav Agarwal,83.0,90.0
+ME304,Kinematics of Machinery,ME,3,4,BT24ME360,Ishaan Kulkarni,82.0,85.45
+ME304,Kinematics of Machinery,ME,3,5,BT24ME354,Meera Malhotra,81.0,100.0
+ME304,Kinematics of Machinery,ME,3,5,BT24ME364,Aditya Verma,81.0,77.08
+ME401,Dynamics of Machinery,ME,4,1,BT24ME387,Tanvi Bansal,88.0,86.54
+ME401,Dynamics of Machinery,ME,4,1,BT24ME400,Gaurav Yadav,88.0,91.67
+ME401,Dynamics of Machinery,ME,4,2,BT24ME384,Rashmi Yadav,84.0,85.0
+ME401,Dynamics of Machinery,ME,4,3,BT24ME393,Ankit Reddy,83.0,81.67
+ME401,Dynamics of Machinery,ME,4,4,BT24ME376,Sakshi Das,79.0,92.5
+ME401,Dynamics of Machinery,ME,4,4,BT24ME395,Ayaan Sen,79.0,90.0
+ME401,Dynamics of Machinery,ME,4,5,BT24ME381,Abhishek Saxena,74.0,100.0
+ME401,Dynamics of Machinery,ME,4,5,BT24ME398,Muskan Sen,74.0,91.67
+ME402,Heat Transfer,ME,4,1,BT24ME399,Krishna Iyer,99.0,100.0
+ME402,Heat Transfer,ME,4,2,BT24ME383,Meera Gupta,94.0,92.31
+ME402,Heat Transfer,ME,4,3,BT24ME394,Pooja Yadav,89.0,78.18
+ME402,Heat Transfer,ME,4,4,BT24ME381,Abhishek Saxena,86.0,95.0
+ME402,Heat Transfer,ME,4,4,BT24ME400,Gaurav Yadav,86.0,80.0
+ME402,Heat Transfer,ME,4,5,BT24ME382,Karan Chopra,84.0,80.0
+ME402,Heat Transfer,ME,4,5,BT24ME390,Sneha Chauhan,84.0,100.0
+ME403,Machine Design I,ME,4,1,BT24ME395,Ayaan Sen,97.0,100.0
+ME403,Machine Design I,ME,4,2,BT24ME381,Abhishek Saxena,90.0,100.0
+ME403,Machine Design I,ME,4,3,BT24ME386,Yash Reddy,87.0,90.38
+ME403,Machine Design I,ME,4,4,BT24ME379,Khushi Patel,85.0,86.67
+ME403,Machine Design I,ME,4,5,BT24ME376,Sakshi Das,84.0,70.91
+ME404,Metrology & Quality Control,ME,4,1,BT24ME377,Anika Gupta,97.0,87.5
+ME404,Metrology & Quality Control,ME,4,2,BT24ME399,Krishna Iyer,92.0,100.0
+ME404,Metrology & Quality Control,ME,4,3,BT24ME376,Sakshi Das,84.0,85.42
+ME404,Metrology & Quality Control,ME,4,4,BT24ME378,Kunal Agarwal,82.0,82.5
+ME404,Metrology & Quality Control,ME,4,5,BT24ME380,Vivaan Thakur,79.0,100.0
+ME404,Metrology & Quality Control,ME,4,5,BT24ME400,Gaurav Yadav,79.0,97.78
+ME501,Internal Combustion Engines,ME,5,1,BT23ME403,Ayaan Pillai,98.0,97.5
+ME501,Internal Combustion Engines,ME,5,2,BT23ME415,Ayaan Chatterjee,95.0,100.0
+ME501,Internal Combustion Engines,ME,5,3,BT23ME424,Rohan Saxena,90.0,94.0
+ME501,Internal Combustion Engines,ME,5,4,BT23ME404,Ankit Mehta,89.0,97.5
+ME501,Internal Combustion Engines,ME,5,5,BT23ME416,Kabir Kumar,86.0,97.5
+ME501,Internal Combustion Engines,ME,5,5,BT23ME417,Arjun Tiwari,86.0,100.0
+ME502,CAD/CAM,ME,5,1,BT23ME418,Meera Iyer,100.0,76.92
+ME502,CAD/CAM,ME,5,2,BT23ME402,Dev Malhotra,94.0,100.0
+ME502,CAD/CAM,ME,5,2,BT23ME408,Saanvi Rana,94.0,86.67
+ME502,CAD/CAM,ME,5,3,BT23ME401,Muskan Bose,93.0,98.08
+ME502,CAD/CAM,ME,5,4,BT23ME415,Ayaan Chatterjee,90.0,100.0
+ME502,CAD/CAM,ME,5,5,BT23ME409,Myra Tiwari,87.0,77.5
+ME502,CAD/CAM,ME,5,5,BT23ME420,Riya Deshmukh,87.0,80.0
+ME503,Machine Design II,ME,5,1,BT23ME417,Arjun Tiwari,88.0,94.23
+ME503,Machine Design II,ME,5,2,BT23ME403,Ayaan Pillai,85.0,100.0
+ME503,Machine Design II,ME,5,3,BT23ME405,Ayaan Sen,81.0,85.0
+ME503,Machine Design II,ME,5,3,BT23ME419,Tanmay Chopra,81.0,84.44
+ME503,Machine Design II,ME,5,4,BT23ME407,Sakshi Saxena,79.0,100.0
+ME503,Machine Design II,ME,5,4,BT23ME423,Ishaan Yadav,79.0,89.58
+ME503,Machine Design II,ME,5,5,BT23ME412,Anika Chatterjee,78.0,88.46
+ME504,Industrial Engineering,ME,5,1,BT23ME424,Rohan Saxena,97.0,92.5
+ME504,Industrial Engineering,ME,5,2,BT23ME404,Ankit Mehta,89.0,100.0
+ME504,Industrial Engineering,ME,5,2,BT23ME408,Saanvi Rana,89.0,81.82
+ME504,Industrial Engineering,ME,5,3,BT23ME419,Tanmay Chopra,87.0,100.0
+ME504,Industrial Engineering,ME,5,4,BT23ME403,Ayaan Pillai,82.0,100.0
+ME504,Industrial Engineering,ME,5,5,BT23ME412,Anika Chatterjee,81.0,94.0
+ME601,Refrigeration & Air Conditioning,ME,6,1,BT23ME428,Ritvik Tiwari,99.0,83.33
+ME601,Refrigeration & Air Conditioning,ME,6,2,BT23ME446,Krishna Mehta,96.0,93.33
+ME601,Refrigeration & Air Conditioning,ME,6,3,BT23ME433,Riya Chauhan,95.0,97.5
+ME601,Refrigeration & Air Conditioning,ME,6,3,BT23ME443,Divya Rao,95.0,85.0
+ME601,Refrigeration & Air Conditioning,ME,6,3,BT23ME449,Abhishek Patel,95.0,100.0
+ME601,Refrigeration & Air Conditioning,ME,6,4,BT23ME430,Pranav Malhotra,88.0,100.0
+ME601,Refrigeration & Air Conditioning,ME,6,5,BT23ME435,Sakshi Rao,82.0,100.0
+ME601,Refrigeration & Air Conditioning,ME,6,5,BT23ME441,Shruti Deshmukh,82.0,82.22
+ME602,Finite Element Analysis,ME,6,1,BT23ME450,Anika Patel,96.0,84.44
+ME602,Finite Element Analysis,ME,6,2,BT23ME439,Gaurav Pandey,94.0,97.5
+ME602,Finite Element Analysis,ME,6,3,BT23ME426,Yash Agarwal,89.0,100.0
+ME602,Finite Element Analysis,ME,6,3,BT23ME446,Krishna Mehta,89.0,87.5
+ME602,Finite Element Analysis,ME,6,4,BT23ME438,Sai Pillai,85.0,85.0
+ME602,Finite Element Analysis,ME,6,5,BT23ME430,Pranav Malhotra,82.0,100.0
+ME602,Finite Element Analysis,ME,6,5,BT23ME437,Aarav Nair,82.0,84.0
+ME602,Finite Element Analysis,ME,6,5,BT23ME441,Shruti Deshmukh,82.0,96.15
+ME603,Robotics & Automation,ME,6,1,BT23ME443,Divya Rao,98.0,89.09
+ME603,Robotics & Automation,ME,6,2,BT23ME435,Sakshi Rao,95.0,100.0
+ME603,Robotics & Automation,ME,6,3,BT23ME438,Sai Pillai,93.0,86.0
+ME603,Robotics & Automation,ME,6,4,BT23ME433,Riya Chauhan,92.0,86.67
+ME603,Robotics & Automation,ME,6,4,BT23ME434,Kunal Gupta,92.0,77.5
+ME603,Robotics & Automation,ME,6,5,BT23ME432,Saurabh Chatterjee,91.0,97.78
+ME604,Power Plant Engineering,ME,6,1,BT23ME433,Riya Chauhan,98.0,90.91
+ME604,Power Plant Engineering,ME,6,2,BT23ME435,Sakshi Rao,96.0,100.0
+ME604,Power Plant Engineering,ME,6,2,BT23ME439,Gaurav Pandey,96.0,98.18
+ME604,Power Plant Engineering,ME,6,3,BT23ME449,Abhishek Patel,95.0,100.0
+ME604,Power Plant Engineering,ME,6,4,BT23ME431,Harsh Iyer,85.0,75.0
+ME604,Power Plant Engineering,ME,6,5,BT23ME430,Pranav Malhotra,84.0,100.0
+ME604,Power Plant Engineering,ME,6,5,BT23ME434,Kunal Gupta,84.0,80.0
+ME604,Power Plant Engineering,ME,6,5,BT23ME436,Aditya Pillai,84.0,79.17

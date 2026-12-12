@@ -1,0 +1,695 @@
+department,semester,student_id,student_name,subject_id,subject_name,classes_held,classes_attended,attendance_pct,total_marks,grade,pass_status
+CSE,1,BT25CSE004,Bhavna Iyer,CSE102,Programming in C,45,23,51.11,52.0,C,Pass
+CSE,1,BT25CSE004,Bhavna Iyer,CSE103,Basic Electrical Engineering,60,32,53.33,67.0,B,Pass
+CSE,1,BT25CSE018,Pari Chauhan,CSE103,Basic Electrical Engineering,45,24,53.33,48.0,D,Pass
+CSE,1,BT25CSE004,Bhavna Iyer,CSE101,Engineering Mathematics I,48,30,62.5,72.0,B+,Pass
+CSE,1,BT25CSE005,Kavya Reddy,CSE102,Programming in C,40,25,62.5,63.0,B,Pass
+CSE,1,BT25CSE005,Kavya Reddy,CSE103,Basic Electrical Engineering,55,35,63.64,53.0,C,Pass
+CSE,1,BT25CSE015,Ishaan Rana,CSE101,Engineering Mathematics I,48,31,64.58,72.0,B+,Pass
+CSE,1,BT25CSE023,Kavya Chauhan,CSE103,Basic Electrical Engineering,40,26,65.0,68.0,B,Pass
+CSE,1,BT25CSE004,Bhavna Iyer,CSE104,Engineering Physics,52,34,65.38,51.0,C,Pass
+CSE,1,BT25CSE014,Divya Chauhan,CSE103,Basic Electrical Engineering,52,34,65.38,51.0,C,Pass
+CSE,1,BT25CSE020,Shruti Chauhan,CSE102,Programming in C,50,33,66.0,45.0,D,Pass
+CSE,1,BT25CSE007,Aadhya Bansal,CSE104,Engineering Physics,45,30,66.67,50.0,C,Pass
+CSE,1,BT25CSE024,Priya Chatterjee,CSE102,Programming in C,50,34,68.0,53.0,C,Pass
+CSE,1,BT25CSE014,Divya Chauhan,CSE101,Engineering Mathematics I,60,41,68.33,71.0,B+,Pass
+CSE,1,BT25CSE006,Pallavi Tiwari,CSE102,Programming in C,48,33,68.75,55.0,C,Pass
+CSE,1,BT25CSE018,Pari Chauhan,CSE102,Programming in C,48,33,68.75,86.0,A,Pass
+CSE,1,BT25CSE002,Sakshi Joshi,CSE102,Programming in C,52,36,69.23,94.0,A+,Pass
+CSE,1,BT25CSE018,Pari Chauhan,CSE104,Engineering Physics,52,36,69.23,75.0,B+,Pass
+CSE,1,BT25CSE015,Ishaan Rana,CSE102,Programming in C,40,28,70.0,68.0,B,Pass
+CSE,1,BT25CSE024,Priya Chatterjee,CSE104,Engineering Physics,40,28,70.0,69.0,B,Pass
+CSE,1,BT25CSE009,Pari Chopra,CSE101,Engineering Mathematics I,45,32,71.11,58.0,C,Pass
+CSE,1,BT25CSE011,Reyansh Chatterjee,CSE101,Engineering Mathematics I,40,29,72.5,62.0,B,Pass
+CSE,1,BT25CSE020,Shruti Chauhan,CSE101,Engineering Mathematics I,40,29,72.5,41.0,D,Pass
+CSE,1,BT25CSE011,Reyansh Chatterjee,CSE104,Engineering Physics,48,35,72.92,59.0,C,Pass
+CSE,1,BT25CSE011,Reyansh Chatterjee,CSE102,Programming in C,52,38,73.08,100.0,A+,Pass
+CSE,1,BT25CSE018,Pari Chauhan,CSE101,Engineering Mathematics I,52,38,73.08,62.0,B,Pass
+CSE,1,BT25CSE007,Aadhya Bansal,CSE102,Programming in C,45,33,73.33,67.0,B,Pass
+CSE,1,BT25CSE007,Aadhya Bansal,CSE103,Basic Electrical Engineering,45,33,73.33,85.0,A,Pass
+CSE,1,BT25CSE003,Dev Das,CSE102,Programming in C,55,41,74.55,75.0,B+,Pass
+CSE,1,BT25CSE009,Pari Chopra,CSE103,Basic Electrical Engineering,55,41,74.55,67.0,B,Pass
+CSE,1,BT25CSE015,Ishaan Rana,CSE104,Engineering Physics,55,41,74.55,65.0,B,Pass
+CSE,2,BT25CSE037,Shaurya Reddy,CSE201,Engineering Mathematics II,60,32,53.33,44.0,D,Pass
+CSE,2,BT25CSE030,Vihaan Kumar,CSE202,Data Structures,40,25,62.5,58.0,C,Pass
+CSE,2,BT25CSE036,Tanmay Rana,CSE202,Data Structures,48,30,62.5,37.0,F,Fail
+CSE,2,BT25CSE037,Shaurya Reddy,CSE204,Discrete Mathematics,48,30,62.5,0.0,F,Fail
+CSE,2,BT25CSE046,Ayaan Agarwal,CSE204,Discrete Mathematics,48,30,62.5,51.0,C,Pass
+CSE,2,BT25CSE027,Karan Verma,CSE204,Discrete Mathematics,55,35,63.64,98.0,A+,Pass
+CSE,2,BT25CSE046,Ayaan Agarwal,CSE203,Digital Logic Design,55,35,63.64,59.0,C,Pass
+CSE,2,BT25CSE050,Ananya Iyer,CSE203,Digital Logic Design,48,31,64.58,56.0,C,Pass
+CSE,2,BT25CSE036,Tanmay Rana,CSE204,Discrete Mathematics,60,39,65.0,71.0,B+,Pass
+CSE,2,BT25CSE046,Ayaan Agarwal,CSE201,Engineering Mathematics II,60,39,65.0,73.0,B+,Pass
+CSE,2,BT25CSE046,Ayaan Agarwal,CSE202,Data Structures,52,34,65.38,65.0,B,Pass
+CSE,2,BT25CSE050,Ananya Iyer,CSE202,Data Structures,52,34,65.38,55.0,C,Pass
+CSE,2,BT25CSE030,Vihaan Kumar,CSE201,Engineering Mathematics II,50,33,66.0,51.0,C,Pass
+CSE,2,BT25CSE047,Rahul Verma,CSE201,Engineering Mathematics II,50,33,66.0,60.0,B,Pass
+CSE,2,BT25CSE036,Tanmay Rana,CSE201,Engineering Mathematics II,48,32,66.67,62.0,B,Pass
+CSE,2,BT25CSE026,Ishita Rao,CSE202,Data Structures,52,35,67.31,99.0,A+,Pass
+CSE,2,BT25CSE030,Vihaan Kumar,CSE204,Discrete Mathematics,40,27,67.5,58.0,C,Pass
+CSE,2,BT25CSE045,Navya Sen,CSE203,Digital Logic Design,48,33,68.75,67.0,B,Pass
+CSE,2,BT25CSE026,Ishita Rao,CSE201,Engineering Mathematics II,45,31,68.89,93.0,A+,Pass
+CSE,2,BT25CSE037,Shaurya Reddy,CSE203,Digital Logic Design,48,34,70.83,70.0,B+,Pass
+CSE,2,BT25CSE050,Ananya Iyer,CSE201,Engineering Mathematics II,48,34,70.83,65.0,B,Pass
+CSE,2,BT25CSE027,Karan Verma,CSE203,Digital Logic Design,55,39,70.91,89.0,A,Pass
+CSE,2,BT25CSE044,Manish Chopra,CSE204,Discrete Mathematics,45,32,71.11,73.0,B+,Pass
+CSE,2,BT25CSE050,Ananya Iyer,CSE204,Discrete Mathematics,52,37,71.15,60.0,B,Pass
+CSE,2,BT25CSE031,Neha Iyer,CSE201,Engineering Mathematics II,50,36,72.0,75.0,B+,Pass
+CSE,2,BT25CSE037,Shaurya Reddy,CSE202,Data Structures,55,40,72.73,66.0,B,Pass
+CSE,2,BT25CSE026,Ishita Rao,CSE204,Discrete Mathematics,48,35,72.92,98.0,A+,Pass
+CSE,2,BT25CSE026,Ishita Rao,CSE203,Digital Logic Design,45,33,73.33,89.0,A,Pass
+CSE,2,BT25CSE027,Karan Verma,CSE202,Data Structures,45,33,73.33,0.0,F,Fail
+CSE,2,BT25CSE035,Aarav Tiwari,CSE203,Digital Logic Design,45,33,73.33,74.0,B+,Pass
+CSE,3,BT24CSE056,Kritika Singh,CSE304,Operating Systems,60,33,55.0,44.0,D,Pass
+CSE,3,BT24CSE065,Myra Sen,CSE303,Database Management Systems,40,23,57.5,76.0,B+,Pass
+CSE,3,BT24CSE065,Myra Sen,CSE301,Object Oriented Programming,50,29,58.0,67.0,B,Pass
+CSE,3,BT24CSE057,Pooja Mehta,CSE303,Database Management Systems,48,28,58.33,51.0,C,Pass
+CSE,3,BT24CSE070,Sneha Saxena,CSE304,Operating Systems,52,31,59.62,65.0,B,Pass
+CSE,3,BT24CSE052,Kavya Pillai,CSE303,Database Management Systems,60,37,61.67,99.0,A+,Pass
+CSE,3,BT24CSE063,Ira Singh,CSE303,Database Management Systems,48,30,62.5,40.0,D,Pass
+CSE,3,BT24CSE065,Myra Sen,CSE304,Operating Systems,40,25,62.5,67.0,B,Pass
+CSE,3,BT24CSE075,Ishita Kulkarni,CSE304,Operating Systems,40,25,62.5,73.0,B+,Pass
+CSE,3,BT24CSE056,Kritika Singh,CSE301,Object Oriented Programming,48,31,64.58,63.0,B,Pass
+CSE,3,BT24CSE069,Dev Reddy,CSE302,Computer Organization,48,31,64.58,70.0,B+,Pass
+CSE,3,BT24CSE073,Shaurya Rana,CSE301,Object Oriented Programming,60,39,65.0,51.0,C,Pass
+CSE,3,BT24CSE061,Aarohi Chauhan,CSE302,Computer Organization,45,30,66.67,74.0,B+,Pass
+CSE,3,BT24CSE063,Ira Singh,CSE302,Computer Organization,60,40,66.67,78.0,B+,Pass
+CSE,3,BT24CSE057,Pooja Mehta,CSE302,Computer Organization,52,35,67.31,62.0,B,Pass
+CSE,3,BT24CSE056,Kritika Singh,CSE302,Computer Organization,40,27,67.5,42.0,D,Pass
+CSE,3,BT24CSE061,Aarohi Chauhan,CSE303,Database Management Systems,40,27,67.5,68.0,B,Pass
+CSE,3,BT24CSE061,Aarohi Chauhan,CSE304,Operating Systems,40,27,67.5,59.0,C,Pass
+CSE,3,BT24CSE069,Dev Reddy,CSE304,Operating Systems,40,27,67.5,77.0,B+,Pass
+CSE,3,BT24CSE051,Swati Mishra,CSE301,Object Oriented Programming,60,41,68.33,89.0,A,Pass
+CSE,3,BT24CSE063,Ira Singh,CSE301,Object Oriented Programming,60,41,68.33,59.0,C,Pass
+CSE,3,BT24CSE052,Kavya Pillai,CSE302,Computer Organization,48,33,68.75,94.0,A+,Pass
+CSE,3,BT24CSE072,Pallavi Das,CSE304,Operating Systems,55,38,69.09,84.0,A,Pass
+CSE,3,BT24CSE052,Kavya Pillai,CSE301,Object Oriented Programming,52,36,69.23,89.0,A,Pass
+CSE,3,BT24CSE071,Rashmi Kumar,CSE302,Computer Organization,52,36,69.23,62.0,B,Pass
+CSE,3,BT24CSE070,Sneha Saxena,CSE301,Object Oriented Programming,50,35,70.0,55.0,C,Pass
+CSE,3,BT24CSE061,Aarohi Chauhan,CSE301,Object Oriented Programming,48,34,70.83,57.0,C,Pass
+CSE,3,BT24CSE073,Shaurya Rana,CSE302,Computer Organization,48,34,70.83,57.0,C,Pass
+CSE,3,BT24CSE069,Dev Reddy,CSE301,Object Oriented Programming,55,39,70.91,61.0,B,Pass
+CSE,3,BT24CSE075,Ishita Kulkarni,CSE303,Database Management Systems,55,39,70.91,69.0,B,Pass
+CSE,3,BT24CSE055,Diya Pandey,CSE304,Operating Systems,45,32,71.11,74.0,B+,Pass
+CSE,3,BT24CSE073,Shaurya Rana,CSE303,Database Management Systems,60,43,71.67,74.0,B+,Pass
+CSE,3,BT24CSE074,Meera Bose,CSE302,Computer Organization,60,43,71.67,67.0,B,Pass
+CSE,3,BT24CSE056,Kritika Singh,CSE303,Database Management Systems,55,40,72.73,57.0,C,Pass
+CSE,3,BT24CSE075,Ishita Kulkarni,CSE302,Computer Organization,55,40,72.73,58.0,C,Pass
+CSE,3,BT24CSE069,Dev Reddy,CSE303,Database Management Systems,52,38,73.08,54.0,C,Pass
+CSE,3,BT24CSE063,Ira Singh,CSE304,Operating Systems,45,33,73.33,72.0,B+,Pass
+CSE,3,BT24CSE071,Rashmi Kumar,CSE301,Object Oriented Programming,60,44,73.33,55.0,C,Pass
+CSE,3,BT24CSE072,Pallavi Das,CSE302,Computer Organization,60,44,73.33,94.0,A+,Pass
+CSE,3,BT24CSE057,Pooja Mehta,CSE301,Object Oriented Programming,50,37,74.0,62.0,B,Pass
+CSE,3,BT24CSE062,Dev Iyer,CSE303,Database Management Systems,55,41,74.55,0.0,F,Fail
+CSE,4,BT24CSE085,Dhruv Kumar,CSE401,Design & Analysis of Algorithms,60,31,51.67,46.0,D,Pass
+CSE,4,BT24CSE085,Dhruv Kumar,CSE403,Software Engineering,45,25,55.56,66.0,B,Pass
+CSE,4,BT24CSE090,Ankit Kumar,CSE403,Software Engineering,50,28,56.0,61.0,B,Pass
+CSE,4,BT24CSE085,Dhruv Kumar,CSE402,Computer Networks,55,32,58.18,67.0,B,Pass
+CSE,4,BT24CSE079,Nikhil Gupta,CSE402,Computer Networks,60,35,58.33,48.0,D,Pass
+CSE,4,BT24CSE096,Pallavi Chatterjee,CSE401,Design & Analysis of Algorithms,40,24,60.0,58.0,C,Pass
+CSE,4,BT24CSE096,Pallavi Chatterjee,CSE404,Theory of Computation,48,29,60.42,48.0,D,Pass
+CSE,4,BT24CSE087,Siddharth Mehta,CSE402,Computer Networks,52,32,61.54,63.0,B,Pass
+CSE,4,BT24CSE096,Pallavi Chatterjee,CSE402,Computer Networks,52,32,61.54,60.0,B,Pass
+CSE,4,BT24CSE077,Abhishek Reddy,CSE402,Computer Networks,52,33,63.46,59.0,C,Pass
+CSE,4,BT24CSE090,Ankit Kumar,CSE402,Computer Networks,55,35,63.64,67.0,B,Pass
+CSE,4,BT24CSE089,Aarohi Chopra,CSE404,Theory of Computation,60,39,65.0,59.0,C,Pass
+CSE,4,BT24CSE089,Aarohi Chopra,CSE402,Computer Networks,48,32,66.67,0.0,F,Fail
+CSE,4,BT24CSE090,Ankit Kumar,CSE401,Design & Analysis of Algorithms,45,30,66.67,75.0,B+,Pass
+CSE,4,BT24CSE096,Pallavi Chatterjee,CSE403,Software Engineering,48,34,70.83,66.0,B,Pass
+CSE,4,BT24CSE087,Siddharth Mehta,CSE403,Software Engineering,55,39,70.91,65.0,B,Pass
+CSE,4,BT24CSE085,Dhruv Kumar,CSE404,Theory of Computation,60,43,71.67,56.0,C,Pass
+CSE,4,BT24CSE099,Navya Pandey,CSE401,Design & Analysis of Algorithms,40,29,72.5,94.0,A+,Pass
+CSE,4,BT24CSE099,Navya Pandey,CSE404,Theory of Computation,40,29,72.5,69.0,B,Pass
+CSE,4,BT24CSE090,Ankit Kumar,CSE404,Theory of Computation,48,35,72.92,78.0,B+,Pass
+CSE,4,BT24CSE094,Ritvik Mehta,CSE404,Theory of Computation,60,44,73.33,55.0,C,Pass
+CSE,4,BT24CSE087,Siddharth Mehta,CSE404,Theory of Computation,50,37,74.0,80.0,A,Pass
+CSE,5,BT23CSE107,Yash Deshmukh,CSE503,Web Technologies,40,20,50.0,39.0,F,Fail
+CSE,5,BT23CSE107,Yash Deshmukh,CSE501,Machine Learning,60,34,56.67,79.0,B+,Pass
+CSE,5,BT23CSE107,Yash Deshmukh,CSE502,Compiler Design,52,30,57.69,48.0,D,Pass
+CSE,5,BT23CSE121,Karan Rao,CSE503,Web Technologies,50,30,60.0,64.0,B,Pass
+CSE,5,BT23CSE125,Gaurav Thakur,CSE504,Cloud Computing,50,30,60.0,58.0,C,Pass
+CSE,5,BT23CSE121,Karan Rao,CSE504,Cloud Computing,40,25,62.5,58.0,C,Pass
+CSE,5,BT23CSE120,Harsh Kumar,CSE501,Machine Learning,55,35,63.64,62.0,B,Pass
+CSE,5,BT23CSE111,Neha Sen,CSE501,Machine Learning,45,29,64.44,68.0,B,Pass
+CSE,5,BT23CSE123,Sneha Agarwal,CSE501,Machine Learning,48,31,64.58,58.0,C,Pass
+CSE,5,BT23CSE111,Neha Sen,CSE503,Web Technologies,40,26,65.0,56.0,C,Pass
+CSE,5,BT23CSE121,Karan Rao,CSE502,Compiler Design,40,26,65.0,68.0,B,Pass
+CSE,5,BT23CSE120,Harsh Kumar,CSE503,Web Technologies,52,34,65.38,57.0,C,Pass
+CSE,5,BT23CSE108,Harsh Pillai,CSE501,Machine Learning,52,35,67.31,68.0,B,Pass
+CSE,5,BT23CSE111,Neha Sen,CSE504,Cloud Computing,52,35,67.31,76.0,B+,Pass
+CSE,5,BT23CSE120,Harsh Kumar,CSE502,Compiler Design,52,35,67.31,53.0,C,Pass
+CSE,5,BT23CSE116,Yash Chauhan,CSE501,Machine Learning,50,34,68.0,54.0,C,Pass
+CSE,5,BT23CSE111,Neha Sen,CSE502,Compiler Design,45,31,68.89,68.0,B,Pass
+CSE,5,BT23CSE118,Aditya Verma,CSE502,Compiler Design,45,31,68.89,79.0,B+,Pass
+CSE,5,BT23CSE116,Yash Chauhan,CSE503,Web Technologies,40,28,70.0,77.0,B+,Pass
+CSE,5,BT23CSE108,Harsh Pillai,CSE503,Web Technologies,48,34,70.83,57.0,C,Pass
+CSE,5,BT23CSE110,Saurabh Thakur,CSE504,Cloud Computing,48,34,70.83,64.0,B,Pass
+CSE,5,BT23CSE108,Harsh Pillai,CSE504,Cloud Computing,55,39,70.91,77.0,B+,Pass
+CSE,5,BT23CSE118,Aditya Verma,CSE503,Web Technologies,45,32,71.11,85.0,A,Pass
+CSE,5,BT23CSE122,Saanvi Chopra,CSE501,Machine Learning,45,32,71.11,64.0,B,Pass
+CSE,5,BT23CSE125,Gaurav Thakur,CSE502,Compiler Design,60,43,71.67,60.0,B,Pass
+CSE,5,BT23CSE101,Reyansh Agarwal,CSE501,Machine Learning,55,40,72.73,65.0,B,Pass
+CSE,5,BT23CSE107,Yash Deshmukh,CSE504,Cloud Computing,55,40,72.73,55.0,C,Pass
+CSE,5,BT23CSE121,Karan Rao,CSE501,Machine Learning,45,33,73.33,70.0,B+,Pass
+CSE,5,BT23CSE116,Yash Chauhan,CSE502,Compiler Design,50,37,74.0,75.0,B+,Pass
+CSE,5,BT23CSE125,Gaurav Thakur,CSE503,Web Technologies,55,41,74.55,81.0,A,Pass
+CSE,6,BT23CSE136,Tanvi Shah,CSE602,Big Data Analytics,40,21,52.5,60.0,B,Pass
+CSE,6,BT23CSE148,Nikhil Joshi,CSE602,Big Data Analytics,50,27,54.0,48.0,D,Pass
+CSE,6,BT23CSE144,Priya Rao,CSE602,Big Data Analytics,40,22,55.0,70.0,B+,Pass
+CSE,6,BT23CSE144,Priya Rao,CSE601,Artificial Intelligence,48,27,56.25,61.0,B,Pass
+CSE,6,BT23CSE132,Aadhya Malhotra,CSE602,Big Data Analytics,60,34,56.67,64.0,B,Pass
+CSE,6,BT23CSE148,Nikhil Joshi,CSE603,Information Security,40,23,57.5,62.0,B,Pass
+CSE,6,BT23CSE135,Muskan Agarwal,CSE601,Artificial Intelligence,45,26,57.78,72.0,B+,Pass
+CSE,6,BT23CSE132,Aadhya Malhotra,CSE603,Information Security,55,32,58.18,68.0,B,Pass
+CSE,6,BT23CSE132,Aadhya Malhotra,CSE601,Artificial Intelligence,45,27,60.0,50.0,C,Pass
+CSE,6,BT23CSE136,Tanvi Shah,CSE603,Information Security,60,36,60.0,71.0,B+,Pass
+CSE,6,BT23CSE130,Atharv Singh,CSE601,Artificial Intelligence,48,29,60.42,54.0,C,Pass
+CSE,6,BT23CSE135,Muskan Agarwal,CSE604,Distributed Systems,48,29,60.42,55.0,C,Pass
+CSE,6,BT23CSE130,Atharv Singh,CSE602,Big Data Analytics,60,37,61.67,79.0,B+,Pass
+CSE,6,BT23CSE136,Tanvi Shah,CSE601,Artificial Intelligence,55,34,61.82,42.0,D,Pass
+CSE,6,BT23CSE132,Aadhya Malhotra,CSE604,Distributed Systems,45,28,62.22,30.0,F,Fail
+CSE,6,BT23CSE135,Muskan Agarwal,CSE603,Information Security,45,28,62.22,62.0,B,Pass
+CSE,6,BT23CSE144,Priya Rao,CSE604,Distributed Systems,40,25,62.5,0.0,F,Fail
+CSE,6,BT23CSE139,Nandini Nair,CSE602,Big Data Analytics,55,35,63.64,55.0,C,Pass
+CSE,6,BT23CSE139,Nandini Nair,CSE601,Artificial Intelligence,45,29,64.44,64.0,B,Pass
+CSE,6,BT23CSE139,Nandini Nair,CSE603,Information Security,52,34,65.38,67.0,B,Pass
+CSE,6,BT23CSE141,Vihaan Sharma,CSE601,Artificial Intelligence,55,36,65.45,59.0,C,Pass
+CSE,6,BT23CSE135,Muskan Agarwal,CSE602,Big Data Analytics,50,33,66.0,87.0,A,Pass
+CSE,6,BT23CSE148,Nikhil Joshi,CSE601,Artificial Intelligence,50,33,66.0,48.0,D,Pass
+CSE,6,BT23CSE136,Tanvi Shah,CSE604,Distributed Systems,48,32,66.67,76.0,B+,Pass
+CSE,6,BT23CSE141,Vihaan Sharma,CSE603,Information Security,60,40,66.67,41.0,D,Pass
+CSE,6,BT23CSE148,Nikhil Joshi,CSE604,Distributed Systems,60,40,66.67,59.0,C,Pass
+CSE,6,BT23CSE139,Nandini Nair,CSE604,Distributed Systems,52,35,67.31,71.0,B+,Pass
+CSE,6,BT23CSE141,Vihaan Sharma,CSE604,Distributed Systems,40,27,67.5,83.0,A,Pass
+CSE,6,BT23CSE141,Vihaan Sharma,CSE602,Big Data Analytics,55,38,69.09,53.0,C,Pass
+CSE,6,BT23CSE143,Arjun Kumar,CSE602,Big Data Analytics,55,38,69.09,76.0,B+,Pass
+CSE,6,BT23CSE137,Pari Thakur,CSE602,Big Data Analytics,52,36,69.23,71.0,B+,Pass
+CSE,6,BT23CSE150,Pranav Joshi,CSE603,Information Security,40,28,70.0,64.0,B,Pass
+CSE,6,BT23CSE130,Atharv Singh,CSE604,Distributed Systems,48,34,70.83,56.0,C,Pass
+CSE,6,BT23CSE127,Ishaan Reddy,CSE604,Distributed Systems,45,32,71.11,44.0,D,Pass
+CSE,6,BT23CSE150,Pranav Joshi,CSE604,Distributed Systems,52,37,71.15,64.0,B,Pass
+CSE,6,BT23CSE126,Ritvik Chatterjee,CSE601,Artificial Intelligence,60,43,71.67,53.0,C,Pass
+CSE,6,BT23CSE127,Ishaan Reddy,CSE603,Information Security,50,36,72.0,77.0,B+,Pass
+CSE,6,BT23CSE134,Karan Deshmukh,CSE603,Information Security,50,36,72.0,65.0,B,Pass
+CSE,6,BT23CSE137,Pari Thakur,CSE601,Artificial Intelligence,40,29,72.5,62.0,B,Pass
+CSE,6,BT23CSE144,Priya Rao,CSE603,Information Security,55,40,72.73,71.0,B+,Pass
+CSE,6,BT23CSE140,Dev Thakur,CSE601,Artificial Intelligence,48,35,72.92,76.0,B+,Pass
+CSE,6,BT23CSE143,Arjun Kumar,CSE603,Information Security,52,38,73.08,66.0,B,Pass
+CSE,6,BT23CSE149,Saanvi Kumar,CSE601,Artificial Intelligence,52,38,73.08,57.0,C,Pass
+CSE,6,BT23CSE150,Pranav Joshi,CSE602,Big Data Analytics,45,33,73.33,58.0,C,Pass
+CSE,6,BT23CSE126,Ritvik Chatterjee,CSE604,Distributed Systems,50,37,74.0,57.0,C,Pass
+CSE,6,BT23CSE137,Pari Thakur,CSE604,Distributed Systems,55,41,74.55,59.0,C,Pass
+ECE,1,BT25ECE171,Sakshi Agarwal,ECE101,Engineering Mathematics I,60,38,63.33,82.0,A,Pass
+ECE,1,BT25ECE160,Shruti Tiwari,ECE104,Engineering Mechanics,45,29,64.44,75.0,B+,Pass
+ECE,1,BT25ECE165,Myra Deshmukh,ECE104,Engineering Mechanics,45,29,64.44,58.0,C,Pass
+ECE,1,BT25ECE160,Shruti Tiwari,ECE103,Engineering Chemistry,48,31,64.58,62.0,B,Pass
+ECE,1,BT25ECE153,Vihaan Sharma,ECE104,Engineering Mechanics,60,40,66.67,41.0,D,Pass
+ECE,1,BT25ECE165,Myra Deshmukh,ECE103,Engineering Chemistry,45,30,66.67,73.0,B+,Pass
+ECE,1,BT25ECE170,Abhishek Sen,ECE103,Engineering Chemistry,60,40,66.67,62.0,B,Pass
+ECE,1,BT25ECE174,Varun Shah,ECE102,Basic Electronics,45,30,66.67,74.0,B+,Pass
+ECE,1,BT25ECE152,Dhruv Malhotra,ECE104,Engineering Mechanics,55,37,67.27,68.0,B,Pass
+ECE,1,BT25ECE159,Ayaan Nair,ECE101,Engineering Mathematics I,55,37,67.27,100.0,A+,Pass
+ECE,1,BT25ECE165,Myra Deshmukh,ECE102,Basic Electronics,55,37,67.27,74.0,B+,Pass
+ECE,1,BT25ECE169,Ira Singh,ECE101,Engineering Mathematics I,60,41,68.33,55.0,C,Pass
+ECE,1,BT25ECE171,Sakshi Agarwal,ECE103,Engineering Chemistry,40,28,70.0,59.0,C,Pass
+ECE,1,BT25ECE174,Varun Shah,ECE103,Engineering Chemistry,40,28,70.0,64.0,B,Pass
+ECE,1,BT25ECE161,Simran Bose,ECE103,Engineering Chemistry,55,39,70.91,71.0,B+,Pass
+ECE,1,BT25ECE169,Ira Singh,ECE102,Basic Electronics,55,39,70.91,77.0,B+,Pass
+ECE,1,BT25ECE169,Ira Singh,ECE104,Engineering Mechanics,55,39,70.91,36.0,F,Fail
+ECE,1,BT25ECE152,Dhruv Malhotra,ECE103,Engineering Chemistry,45,32,71.11,0.0,F,Fail
+ECE,1,BT25ECE159,Ayaan Nair,ECE102,Basic Electronics,52,37,71.15,64.0,B,Pass
+ECE,1,BT25ECE172,Atharv Agarwal,ECE104,Engineering Mechanics,52,37,71.15,69.0,B,Pass
+ECE,1,BT25ECE156,Nikhil Mehta,ECE102,Basic Electronics,40,29,72.5,77.0,B+,Pass
+ECE,1,BT25ECE175,Aadhya Joshi,ECE104,Engineering Mechanics,55,40,72.73,51.0,C,Pass
+ECE,1,BT25ECE165,Myra Deshmukh,ECE101,Engineering Mathematics I,52,38,73.08,54.0,C,Pass
+ECE,1,BT25ECE173,Myra Pillai,ECE102,Basic Electronics,52,38,73.08,54.0,C,Pass
+ECE,1,BT25ECE170,Abhishek Sen,ECE101,Engineering Mathematics I,55,41,74.55,68.0,B,Pass
+ECE,2,BT25ECE177,Shruti Patel,ECE203,Electronic Devices,45,24,53.33,44.0,D,Pass
+ECE,2,BT25ECE191,Kunal Sharma,ECE204,Signals & Systems,55,30,54.55,51.0,C,Pass
+ECE,2,BT25ECE177,Shruti Patel,ECE201,Engineering Mathematics II,50,29,58.0,71.0,B+,Pass
+ECE,2,BT25ECE191,Kunal Sharma,ECE203,Electronic Devices,60,35,58.33,74.0,B+,Pass
+ECE,2,BT25ECE197,Harsh Agarwal,ECE202,Network Analysis,45,27,60.0,56.0,C,Pass
+ECE,2,BT25ECE183,Simran Malhotra,ECE202,Network Analysis,48,30,62.5,70.0,B+,Pass
+ECE,2,BT25ECE197,Harsh Agarwal,ECE201,Engineering Mathematics II,40,25,62.5,55.0,C,Pass
+ECE,2,BT25ECE185,Abhishek Saxena,ECE202,Network Analysis,48,31,64.58,68.0,B,Pass
+ECE,2,BT25ECE177,Shruti Patel,ECE202,Network Analysis,40,26,65.0,61.0,B,Pass
+ECE,2,BT25ECE183,Simran Malhotra,ECE204,Signals & Systems,52,34,65.38,67.0,B,Pass
+ECE,2,BT25ECE191,Kunal Sharma,ECE201,Engineering Mathematics II,50,33,66.0,70.0,B+,Pass
+ECE,2,BT25ECE177,Shruti Patel,ECE204,Signals & Systems,55,37,67.27,70.0,B+,Pass
+ECE,2,BT25ECE197,Harsh Agarwal,ECE204,Signals & Systems,55,37,67.27,48.0,D,Pass
+ECE,2,BT25ECE197,Harsh Agarwal,ECE203,Electronic Devices,40,27,67.5,53.0,C,Pass
+ECE,2,BT25ECE196,Dev Mehta,ECE204,Signals & Systems,50,34,68.0,68.0,B,Pass
+ECE,2,BT25ECE185,Abhishek Saxena,ECE201,Engineering Mathematics II,50,35,70.0,65.0,B,Pass
+ECE,2,BT25ECE185,Abhishek Saxena,ECE203,Electronic Devices,40,28,70.0,54.0,C,Pass
+ECE,2,BT25ECE196,Dev Mehta,ECE201,Engineering Mathematics II,60,42,70.0,61.0,B,Pass
+ECE,2,BT25ECE198,Kavya Kumar,ECE203,Electronic Devices,50,35,70.0,71.0,B+,Pass
+ECE,2,BT25ECE196,Dev Mehta,ECE203,Electronic Devices,48,34,70.83,87.0,A,Pass
+ECE,2,BT25ECE183,Simran Malhotra,ECE203,Electronic Devices,45,32,71.11,58.0,C,Pass
+ECE,2,BT25ECE191,Kunal Sharma,ECE202,Network Analysis,52,37,71.15,56.0,C,Pass
+ECE,2,BT25ECE182,Rashmi Bansal,ECE202,Network Analysis,50,36,72.0,0.0,F,Fail
+ECE,2,BT25ECE200,Krishna Singh,ECE201,Engineering Mathematics II,50,36,72.0,66.0,B,Pass
+ECE,2,BT25ECE185,Abhishek Saxena,ECE204,Signals & Systems,60,44,73.33,71.0,B+,Pass
+ECE,2,BT25ECE192,Karan Kulkarni,ECE202,Network Analysis,55,41,74.55,42.0,D,Pass
+ECE,2,BT25ECE200,Krishna Singh,ECE203,Electronic Devices,55,41,74.55,73.0,B+,Pass
+ECE,3,BT24ECE221,Khushi Sharma,ECE303,Electromagnetic Fields,50,22,44.0,57.0,C,Pass
+ECE,3,BT24ECE221,Khushi Sharma,ECE302,Digital Electronics,45,20,44.44,49.0,D,Pass
+ECE,3,BT24ECE221,Khushi Sharma,ECE304,Microprocessors,52,28,53.85,45.0,D,Pass
+ECE,3,BT24ECE203,Ritvik Rana,ECE302,Digital Electronics,40,22,55.0,46.0,D,Pass
+ECE,3,BT24ECE221,Khushi Sharma,ECE301,Analog Circuits,45,26,57.78,45.0,D,Pass
+ECE,3,BT24ECE212,Rashmi Chauhan,ECE302,Digital Electronics,50,29,58.0,44.0,D,Pass
+ECE,3,BT24ECE212,Rashmi Chauhan,ECE304,Microprocessors,55,32,58.18,57.0,C,Pass
+ECE,3,BT24ECE224,Divya Bose,ECE303,Electromagnetic Fields,52,31,59.62,65.0,B,Pass
+ECE,3,BT24ECE215,Diya Deshmukh,ECE301,Analog Circuits,45,28,62.22,74.0,B+,Pass
+ECE,3,BT24ECE203,Ritvik Rana,ECE303,Electromagnetic Fields,52,33,63.46,82.0,A,Pass
+ECE,3,BT24ECE203,Ritvik Rana,ECE304,Microprocessors,55,35,63.64,61.0,B,Pass
+ECE,3,BT24ECE208,Saurabh Sharma,ECE304,Microprocessors,60,39,65.0,52.0,C,Pass
+ECE,3,BT24ECE213,Kunal Nair,ECE304,Microprocessors,40,26,65.0,55.0,C,Pass
+ECE,3,BT24ECE207,Gaurav Sen,ECE301,Analog Circuits,52,34,65.38,45.0,D,Pass
+ECE,3,BT24ECE211,Aditi Singh,ECE301,Analog Circuits,52,34,65.38,67.0,B,Pass
+ECE,3,BT24ECE213,Kunal Nair,ECE302,Digital Electronics,52,34,65.38,66.0,B,Pass
+ECE,3,BT24ECE215,Diya Deshmukh,ECE303,Electromagnetic Fields,52,34,65.38,70.0,B+,Pass
+ECE,3,BT24ECE208,Saurabh Sharma,ECE303,Electromagnetic Fields,45,30,66.67,81.0,A,Pass
+ECE,3,BT24ECE211,Aditi Singh,ECE304,Microprocessors,48,32,66.67,91.0,A+,Pass
+ECE,3,BT24ECE214,Arjun Thakur,ECE302,Digital Electronics,60,40,66.67,69.0,B,Pass
+ECE,3,BT24ECE211,Aditi Singh,ECE302,Digital Electronics,52,35,67.31,67.0,B,Pass
+ECE,3,BT24ECE212,Rashmi Chauhan,ECE301,Analog Circuits,48,33,68.75,60.0,B,Pass
+ECE,3,BT24ECE220,Shaurya Agarwal,ECE301,Analog Circuits,45,31,68.89,58.0,C,Pass
+ECE,3,BT24ECE218,Myra Singh,ECE303,Electromagnetic Fields,55,38,69.09,70.0,B+,Pass
+ECE,3,BT24ECE208,Saurabh Sharma,ECE302,Digital Electronics,52,36,69.23,57.0,C,Pass
+ECE,3,BT24ECE208,Saurabh Sharma,ECE301,Analog Circuits,50,35,70.0,89.0,A,Pass
+ECE,3,BT24ECE210,Reyansh Mehta,ECE303,Electromagnetic Fields,50,35,70.0,47.0,D,Pass
+ECE,3,BT24ECE220,Shaurya Agarwal,ECE303,Electromagnetic Fields,50,35,70.0,50.0,C,Pass
+ECE,3,BT24ECE224,Divya Bose,ECE301,Analog Circuits,40,28,70.0,76.0,B+,Pass
+ECE,3,BT24ECE212,Rashmi Chauhan,ECE303,Electromagnetic Fields,48,34,70.83,52.0,C,Pass
+ECE,3,BT24ECE224,Divya Bose,ECE304,Microprocessors,55,39,70.91,75.0,B+,Pass
+ECE,3,BT24ECE203,Ritvik Rana,ECE301,Analog Circuits,45,32,71.11,56.0,C,Pass
+ECE,3,BT24ECE206,Gaurav Pandey,ECE302,Digital Electronics,40,29,72.5,83.0,A,Pass
+ECE,3,BT24ECE215,Diya Deshmukh,ECE304,Microprocessors,40,29,72.5,76.0,B+,Pass
+ECE,3,BT24ECE206,Gaurav Pandey,ECE304,Microprocessors,48,35,72.92,70.0,B+,Pass
+ECE,3,BT24ECE202,Ira Bansal,ECE303,Electromagnetic Fields,60,44,73.33,80.0,A,Pass
+ECE,3,BT24ECE214,Arjun Thakur,ECE303,Electromagnetic Fields,45,33,73.33,73.0,B+,Pass
+ECE,3,BT24ECE218,Myra Singh,ECE302,Digital Electronics,45,33,73.33,81.0,A,Pass
+ECE,3,BT24ECE224,Divya Bose,ECE302,Digital Electronics,45,33,73.33,0.0,F,Fail
+ECE,3,BT24ECE202,Ira Bansal,ECE301,Analog Circuits,50,37,74.0,0.0,F,Fail
+ECE,3,BT24ECE207,Gaurav Sen,ECE304,Microprocessors,55,41,74.55,70.0,B+,Pass
+ECE,4,BT24ECE243,Shaurya Nair,ECE404,VLSI Design,50,27,54.0,53.0,C,Pass
+ECE,4,BT24ECE243,Shaurya Nair,ECE402,Control Systems,55,30,54.55,52.0,C,Pass
+ECE,4,BT24ECE243,Shaurya Nair,ECE401,Communication Systems,48,27,56.25,61.0,B,Pass
+ECE,4,BT24ECE228,Sakshi Chauhan,ECE401,Communication Systems,52,30,57.69,63.0,B,Pass
+ECE,4,BT24ECE240,Manish Bose,ECE404,VLSI Design,55,32,58.18,60.0,B,Pass
+ECE,4,BT24ECE237,Ishita Iyer,ECE401,Communication Systems,45,27,60.0,52.0,C,Pass
+ECE,4,BT24ECE243,Shaurya Nair,ECE403,Linear Integrated Circuits,45,27,60.0,0.0,F,Fail
+ECE,4,BT24ECE242,Ayaan Sen,ECE401,Communication Systems,52,32,61.54,43.0,D,Pass
+ECE,4,BT24ECE240,Manish Bose,ECE401,Communication Systems,50,31,62.0,65.0,B,Pass
+ECE,4,BT24ECE237,Ishita Iyer,ECE402,Control Systems,40,25,62.5,60.0,B,Pass
+ECE,4,BT24ECE246,Rohan Bose,ECE401,Communication Systems,40,25,62.5,54.0,C,Pass
+ECE,4,BT24ECE246,Rohan Bose,ECE404,VLSI Design,60,38,63.33,68.0,B,Pass
+ECE,4,BT24ECE240,Manish Bose,ECE402,Control Systems,55,35,63.64,58.0,C,Pass
+ECE,4,BT24ECE240,Manish Bose,ECE403,Linear Integrated Circuits,55,35,63.64,65.0,B,Pass
+ECE,4,BT24ECE242,Ayaan Sen,ECE403,Linear Integrated Circuits,45,29,64.44,83.0,A,Pass
+ECE,4,BT24ECE230,Divya Verma,ECE402,Control Systems,40,26,65.0,75.0,B+,Pass
+ECE,4,BT24ECE233,Ananya Yadav,ECE401,Communication Systems,40,26,65.0,52.0,C,Pass
+ECE,4,BT24ECE246,Rohan Bose,ECE402,Control Systems,40,26,65.0,66.0,B,Pass
+ECE,4,BT24ECE249,Ishita Deshmukh,ECE403,Linear Integrated Circuits,50,33,66.0,69.0,B,Pass
+ECE,4,BT24ECE227,Ritvik Shah,ECE402,Control Systems,45,30,66.67,77.0,B+,Pass
+ECE,4,BT24ECE227,Ritvik Shah,ECE403,Linear Integrated Circuits,48,32,66.67,66.0,B,Pass
+ECE,4,BT24ECE228,Sakshi Chauhan,ECE403,Linear Integrated Circuits,60,40,66.67,75.0,B+,Pass
+ECE,4,BT24ECE228,Sakshi Chauhan,ECE404,VLSI Design,45,30,66.67,73.0,B+,Pass
+ECE,4,BT24ECE242,Ayaan Sen,ECE404,VLSI Design,55,38,69.09,0.0,F,Fail
+ECE,4,BT24ECE230,Divya Verma,ECE404,VLSI Design,52,36,69.23,45.0,D,Pass
+ECE,4,BT24ECE237,Ishita Iyer,ECE403,Linear Integrated Circuits,52,36,69.23,76.0,B+,Pass
+ECE,4,BT24ECE249,Ishita Deshmukh,ECE402,Control Systems,50,35,70.0,80.0,A,Pass
+ECE,4,BT24ECE242,Ayaan Sen,ECE402,Control Systems,48,34,70.83,60.0,B,Pass
+ECE,4,BT24ECE229,Manish Tiwari,ECE404,VLSI Design,55,39,70.91,69.0,B,Pass
+ECE,4,BT24ECE244,Ankit Rao,ECE402,Control Systems,50,36,72.0,56.0,C,Pass
+ECE,4,BT24ECE227,Ritvik Shah,ECE404,VLSI Design,55,40,72.73,64.0,B,Pass
+ECE,4,BT24ECE247,Ishita Chauhan,ECE404,VLSI Design,55,40,72.73,61.0,B,Pass
+ECE,4,BT24ECE246,Rohan Bose,ECE403,Linear Integrated Circuits,52,38,73.08,75.0,B+,Pass
+ECE,4,BT24ECE250,Sakshi Iyer,ECE404,VLSI Design,52,38,73.08,61.0,B,Pass
+ECE,4,BT24ECE228,Sakshi Chauhan,ECE402,Control Systems,60,44,73.33,63.0,B,Pass
+ECE,4,BT24ECE229,Manish Tiwari,ECE401,Communication Systems,60,44,73.33,66.0,B,Pass
+ECE,4,BT24ECE249,Ishita Deshmukh,ECE404,VLSI Design,45,33,73.33,78.0,B+,Pass
+ECE,4,BT24ECE230,Divya Verma,ECE403,Linear Integrated Circuits,55,41,74.55,73.0,B+,Pass
+ECE,5,BT23ECE266,Ankit Pandey,ECE502,Microwave Engineering,60,29,48.33,51.0,C,Pass
+ECE,5,BT23ECE266,Ankit Pandey,ECE501,Digital Signal Processing,55,27,49.09,53.0,C,Pass
+ECE,5,BT23ECE274,Anika Sen,ECE503,Embedded Systems,40,22,55.0,57.0,C,Pass
+ECE,5,BT23ECE266,Ankit Pandey,ECE504,Antenna & Wave Propagation,52,29,55.77,63.0,B,Pass
+ECE,5,BT23ECE266,Ankit Pandey,ECE503,Embedded Systems,48,27,56.25,77.0,B+,Pass
+ECE,5,BT23ECE257,Divya Patel,ECE504,Antenna & Wave Propagation,55,33,60.0,56.0,C,Pass
+ECE,5,BT23ECE272,Saanvi Kulkarni,ECE502,Microwave Engineering,48,29,60.42,58.0,C,Pass
+ECE,5,BT23ECE267,Aadhya Verma,ECE503,Embedded Systems,45,28,62.22,77.0,B+,Pass
+ECE,5,BT23ECE252,Myra Malhotra,ECE503,Embedded Systems,40,25,62.5,52.0,C,Pass
+ECE,5,BT23ECE268,Aditi Chopra,ECE503,Embedded Systems,48,30,62.5,57.0,C,Pass
+ECE,5,BT23ECE267,Aadhya Verma,ECE501,Digital Signal Processing,55,35,63.64,82.0,A,Pass
+ECE,5,BT23ECE268,Aditi Chopra,ECE501,Digital Signal Processing,55,35,63.64,57.0,C,Pass
+ECE,5,BT23ECE268,Aditi Chopra,ECE502,Microwave Engineering,50,32,64.0,67.0,B,Pass
+ECE,5,BT23ECE274,Anika Sen,ECE501,Digital Signal Processing,40,26,65.0,49.0,D,Pass
+ECE,5,BT23ECE263,Nandini Pandey,ECE502,Microwave Engineering,50,33,66.0,62.0,B,Pass
+ECE,5,BT23ECE263,Nandini Pandey,ECE504,Antenna & Wave Propagation,48,32,66.67,60.0,B,Pass
+ECE,5,BT23ECE274,Anika Sen,ECE504,Antenna & Wave Propagation,55,38,69.09,70.0,B+,Pass
+ECE,5,BT23ECE273,Myra Chauhan,ECE504,Antenna & Wave Propagation,52,36,69.23,77.0,B+,Pass
+ECE,5,BT23ECE251,Meera Joshi,ECE503,Embedded Systems,50,35,70.0,48.0,D,Pass
+ECE,5,BT23ECE252,Myra Malhotra,ECE502,Microwave Engineering,40,28,70.0,74.0,B+,Pass
+ECE,5,BT23ECE259,Pooja Reddy,ECE504,Antenna & Wave Propagation,40,28,70.0,44.0,D,Pass
+ECE,5,BT23ECE267,Aadhya Verma,ECE502,Microwave Engineering,60,42,70.0,51.0,C,Pass
+ECE,5,BT23ECE268,Aditi Chopra,ECE504,Antenna & Wave Propagation,48,34,70.83,68.0,B,Pass
+ECE,5,BT23ECE275,Abhishek Sen,ECE503,Embedded Systems,48,34,70.83,59.0,C,Pass
+ECE,5,BT23ECE272,Saanvi Kulkarni,ECE504,Antenna & Wave Propagation,55,39,70.91,75.0,B+,Pass
+ECE,5,BT23ECE252,Myra Malhotra,ECE501,Digital Signal Processing,45,32,71.11,0.0,F,Fail
+ECE,5,BT23ECE262,Tanmay Saxena,ECE502,Microwave Engineering,52,37,71.15,71.0,B+,Pass
+ECE,5,BT23ECE255,Abhishek Tiwari,ECE501,Digital Signal Processing,55,40,72.73,82.0,A,Pass
+ECE,5,BT23ECE269,Ananya Agarwal,ECE501,Digital Signal Processing,48,35,72.92,42.0,D,Pass
+ECE,5,BT23ECE274,Anika Sen,ECE502,Microwave Engineering,45,33,73.33,94.0,A+,Pass
+ECE,5,BT23ECE257,Divya Patel,ECE503,Embedded Systems,50,37,74.0,60.0,B,Pass
+ECE,5,BT23ECE264,Vihaan Chopra,ECE501,Digital Signal Processing,50,37,74.0,71.0,B+,Pass
+ECE,5,BT23ECE261,Kritika Gupta,ECE503,Embedded Systems,55,41,74.55,49.0,D,Pass
+ECE,5,BT23ECE264,Vihaan Chopra,ECE503,Embedded Systems,55,41,74.55,61.0,B,Pass
+ECE,6,BT23ECE295,Ritvik Bansal,ECE604,Image Processing,48,26,54.17,59.0,C,Pass
+ECE,6,BT23ECE295,Ritvik Bansal,ECE601,Wireless Communication,55,33,60.0,65.0,B,Pass
+ECE,6,BT23ECE282,Manish Sen,ECE604,Image Processing,55,34,61.82,55.0,C,Pass
+ECE,6,BT23ECE295,Ritvik Bansal,ECE602,Optical Fiber Communication,50,31,62.0,51.0,C,Pass
+ECE,6,BT23ECE282,Manish Sen,ECE603,IoT Systems,55,36,65.45,66.0,B,Pass
+ECE,6,BT23ECE290,Pranav Joshi,ECE601,Wireless Communication,50,33,66.0,50.0,C,Pass
+ECE,6,BT23ECE290,Pranav Joshi,ECE602,Optical Fiber Communication,55,37,67.27,57.0,C,Pass
+ECE,6,BT23ECE295,Ritvik Bansal,ECE603,IoT Systems,50,34,68.0,58.0,C,Pass
+ECE,6,BT23ECE284,Yash Chopra,ECE602,Optical Fiber Communication,48,33,68.75,65.0,B,Pass
+ECE,6,BT23ECE289,Sakshi Sharma,ECE604,Image Processing,55,39,70.91,65.0,B,Pass
+ECE,6,BT23ECE290,Pranav Joshi,ECE603,IoT Systems,45,32,71.11,62.0,B,Pass
+ECE,6,BT23ECE283,Ishaan Joshi,ECE603,IoT Systems,52,37,71.15,64.0,B,Pass
+ECE,6,BT23ECE286,Kunal Rao,ECE602,Optical Fiber Communication,40,29,72.5,54.0,C,Pass
+ECE,6,BT23ECE288,Atharv Kumar,ECE603,IoT Systems,40,29,72.5,76.0,B+,Pass
+ECE,6,BT23ECE288,Atharv Kumar,ECE604,Image Processing,40,29,72.5,70.0,B+,Pass
+ECE,6,BT23ECE284,Yash Chopra,ECE604,Image Processing,55,40,72.73,71.0,B+,Pass
+ECE,6,BT23ECE281,Siddharth Agarwal,ECE602,Optical Fiber Communication,48,35,72.92,70.0,B+,Pass
+ECE,6,BT23ECE298,Aditi Reddy,ECE603,IoT Systems,48,35,72.92,86.0,A,Pass
+ECE,6,BT23ECE292,Navya Malhotra,ECE601,Wireless Communication,52,38,73.08,85.0,A,Pass
+ECE,6,BT23ECE286,Kunal Rao,ECE604,Image Processing,45,33,73.33,88.0,A,Pass
+ECE,6,BT23ECE289,Sakshi Sharma,ECE602,Optical Fiber Communication,50,37,74.0,66.0,B,Pass
+IT,1,BT25IT472,Kabir Mishra,IT103,Digital Fundamentals,48,22,45.83,51.0,C,Pass
+IT,1,BT25IT474,Aadhya Reddy,IT101,Engineering Mathematics I,48,22,45.83,45.0,D,Pass
+IT,1,BT25IT472,Kabir Mishra,IT102,Problem Solving in C,48,23,47.92,56.0,C,Pass
+IT,1,BT25IT474,Aadhya Reddy,IT103,Digital Fundamentals,52,27,51.92,69.0,B,Pass
+IT,1,BT25IT472,Kabir Mishra,IT104,Communication Skills,55,31,56.36,66.0,B,Pass
+IT,1,BT25IT466,Manish Pandey,IT104,Communication Skills,55,32,58.18,50.0,C,Pass
+IT,1,BT25IT451,Bhavna Das,IT103,Digital Fundamentals,60,35,58.33,43.0,D,Pass
+IT,1,BT25IT474,Aadhya Reddy,IT104,Communication Skills,52,31,59.62,67.0,B,Pass
+IT,1,BT25IT466,Manish Pandey,IT101,Engineering Mathematics I,40,24,60.0,64.0,B,Pass
+IT,1,BT25IT466,Manish Pandey,IT102,Problem Solving in C,48,29,60.42,49.0,D,Pass
+IT,1,BT25IT472,Kabir Mishra,IT101,Engineering Mathematics I,60,37,61.67,61.0,B,Pass
+IT,1,BT25IT457,Pooja Rao,IT101,Engineering Mathematics I,45,28,62.22,59.0,C,Pass
+IT,1,BT25IT466,Manish Pandey,IT103,Digital Fundamentals,52,33,63.46,67.0,B,Pass
+IT,1,BT25IT451,Bhavna Das,IT102,Problem Solving in C,55,35,63.64,73.0,B+,Pass
+IT,1,BT25IT457,Pooja Rao,IT103,Digital Fundamentals,50,33,66.0,68.0,B,Pass
+IT,1,BT25IT474,Aadhya Reddy,IT102,Problem Solving in C,60,41,68.33,53.0,C,Pass
+IT,1,BT25IT451,Bhavna Das,IT104,Communication Skills,48,33,68.75,66.0,B,Pass
+IT,1,BT25IT457,Pooja Rao,IT104,Communication Skills,45,31,68.89,0.0,F,Fail
+IT,1,BT25IT451,Bhavna Das,IT101,Engineering Mathematics I,50,35,70.0,55.0,C,Pass
+IT,1,BT25IT453,Divya Iyer,IT103,Digital Fundamentals,60,42,70.0,82.0,A,Pass
+IT,1,BT25IT470,Ira Chopra,IT101,Engineering Mathematics I,52,37,71.15,0.0,F,Fail
+IT,1,BT25IT468,Ishita Thakur,IT102,Problem Solving in C,60,43,71.67,65.0,B,Pass
+IT,1,BT25IT460,Bhavna Chopra,IT102,Problem Solving in C,48,35,72.92,74.0,B+,Pass
+IT,2,BT25IT500,Atharv Joshi,IT203,Computer Architecture,45,26,57.78,65.0,B,Pass
+IT,2,BT25IT499,Nikhil Joshi,IT203,Computer Architecture,48,28,58.33,50.0,C,Pass
+IT,2,BT25IT500,Atharv Joshi,IT202,Data Structures & Algorithms,45,27,60.0,56.0,C,Pass
+IT,2,BT25IT494,Ira Pandey,IT203,Computer Architecture,55,34,61.82,50.0,C,Pass
+IT,2,BT25IT494,Ira Pandey,IT202,Data Structures & Algorithms,48,30,62.5,59.0,C,Pass
+IT,2,BT25IT489,Ishaan Malhotra,IT203,Computer Architecture,40,26,65.0,76.0,B+,Pass
+IT,2,BT25IT500,Atharv Joshi,IT204,Discrete Structures,60,39,65.0,46.0,D,Pass
+IT,2,BT25IT489,Ishaan Malhotra,IT204,Discrete Structures,50,33,66.0,49.0,D,Pass
+IT,2,BT25IT484,Nikhil Pandey,IT203,Computer Architecture,48,32,66.67,60.0,B,Pass
+IT,2,BT25IT499,Nikhil Joshi,IT202,Data Structures & Algorithms,40,27,67.5,66.0,B,Pass
+IT,2,BT25IT500,Atharv Joshi,IT201,Engineering Mathematics II,40,27,67.5,71.0,B+,Pass
+IT,2,BT25IT494,Ira Pandey,IT204,Discrete Structures,50,34,68.0,68.0,B,Pass
+IT,2,BT25IT480,Shruti Malhotra,IT203,Computer Architecture,48,33,68.75,0.0,F,Fail
+IT,2,BT25IT480,Shruti Malhotra,IT204,Discrete Structures,60,42,70.0,68.0,B,Pass
+IT,2,BT25IT484,Nikhil Pandey,IT204,Discrete Structures,50,35,70.0,65.0,B,Pass
+IT,2,BT25IT488,Ananya Sen,IT202,Data Structures & Algorithms,60,42,70.0,72.0,B+,Pass
+IT,2,BT25IT498,Ankit Agarwal,IT201,Engineering Mathematics II,50,35,70.0,50.0,C,Pass
+IT,2,BT25IT499,Nikhil Joshi,IT204,Discrete Structures,60,42,70.0,44.0,D,Pass
+IT,2,BT25IT476,Harsh Sharma,IT201,Engineering Mathematics II,55,39,70.91,65.0,B,Pass
+IT,2,BT25IT488,Ananya Sen,IT203,Computer Architecture,55,39,70.91,66.0,B,Pass
+IT,2,BT25IT489,Ishaan Malhotra,IT202,Data Structures & Algorithms,52,37,71.15,76.0,B+,Pass
+IT,2,BT25IT476,Harsh Sharma,IT204,Discrete Structures,48,35,72.92,68.0,B,Pass
+IT,2,BT25IT480,Shruti Malhotra,IT201,Engineering Mathematics II,52,38,73.08,69.0,B,Pass
+IT,2,BT25IT478,Vihaan Kumar,IT201,Engineering Mathematics II,50,37,74.0,68.0,B,Pass
+IT,2,BT25IT478,Vihaan Kumar,IT202,Data Structures & Algorithms,55,41,74.55,64.0,B,Pass
+IT,3,BT24IT517,Ritvik Sharma,IT303,Operating Systems,48,23,47.92,32.0,F,Fail
+IT,3,BT24IT508,Bhavna Thakur,IT303,Operating Systems,50,29,58.0,58.0,C,Pass
+IT,3,BT24IT516,Diya Pandey,IT304,Data Communication,52,31,59.62,48.0,D,Pass
+IT,3,BT24IT501,Shaurya Mehta,IT301,Java Programming,45,27,60.0,55.0,C,Pass
+IT,3,BT24IT516,Diya Pandey,IT302,Database Systems,55,33,60.0,55.0,C,Pass
+IT,3,BT24IT525,Reyansh Kulkarni,IT301,Java Programming,48,29,60.42,52.0,C,Pass
+IT,3,BT24IT516,Diya Pandey,IT301,Java Programming,48,30,62.5,60.0,B,Pass
+IT,3,BT24IT517,Ritvik Sharma,IT302,Database Systems,40,25,62.5,69.0,B,Pass
+IT,3,BT24IT504,Manish Deshmukh,IT302,Database Systems,50,32,64.0,56.0,C,Pass
+IT,3,BT24IT517,Ritvik Sharma,IT304,Data Communication,50,32,64.0,57.0,C,Pass
+IT,3,BT24IT508,Bhavna Thakur,IT304,Data Communication,45,29,64.44,66.0,B,Pass
+IT,3,BT24IT516,Diya Pandey,IT303,Operating Systems,48,31,64.58,53.0,C,Pass
+IT,3,BT24IT508,Bhavna Thakur,IT302,Database Systems,60,39,65.0,62.0,B,Pass
+IT,3,BT24IT504,Manish Deshmukh,IT301,Java Programming,50,33,66.0,74.0,B+,Pass
+IT,3,BT24IT506,Neha Reddy,IT301,Java Programming,48,32,66.67,60.0,B,Pass
+IT,3,BT24IT517,Ritvik Sharma,IT301,Java Programming,52,35,67.31,57.0,C,Pass
+IT,3,BT24IT521,Rahul Chopra,IT303,Operating Systems,40,27,67.5,80.0,A,Pass
+IT,3,BT24IT504,Manish Deshmukh,IT304,Data Communication,48,33,68.75,64.0,B,Pass
+IT,3,BT24IT501,Shaurya Mehta,IT303,Operating Systems,55,38,69.09,65.0,B,Pass
+IT,3,BT24IT502,Ayaan Agarwal,IT302,Database Systems,50,35,70.0,65.0,B,Pass
+IT,3,BT24IT509,Sai Pillai,IT304,Data Communication,50,35,70.0,59.0,C,Pass
+IT,3,BT24IT520,Aarav Rana,IT302,Database Systems,50,35,70.0,42.0,D,Pass
+IT,3,BT24IT523,Bhavna Mehta,IT301,Java Programming,40,28,70.0,86.0,A,Pass
+IT,3,BT24IT525,Reyansh Kulkarni,IT303,Operating Systems,40,28,70.0,45.0,D,Pass
+IT,3,BT24IT504,Manish Deshmukh,IT303,Operating Systems,45,32,71.11,64.0,B,Pass
+IT,3,BT24IT521,Rahul Chopra,IT301,Java Programming,45,32,71.11,48.0,D,Pass
+IT,3,BT24IT514,Harsh Verma,IT304,Data Communication,52,37,71.15,85.0,A,Pass
+IT,3,BT24IT506,Neha Reddy,IT302,Database Systems,40,29,72.5,67.0,B,Pass
+IT,3,BT24IT519,Muskan Deshmukh,IT304,Data Communication,40,29,72.5,72.0,B+,Pass
+IT,3,BT24IT524,Priya Pandey,IT304,Data Communication,40,29,72.5,55.0,C,Pass
+IT,3,BT24IT508,Bhavna Thakur,IT301,Java Programming,55,40,72.73,80.0,A,Pass
+IT,3,BT24IT518,Muskan Gupta,IT304,Data Communication,48,35,72.92,66.0,B,Pass
+IT,3,BT24IT525,Reyansh Kulkarni,IT302,Database Systems,52,38,73.08,65.0,B,Pass
+IT,3,BT24IT514,Harsh Verma,IT303,Operating Systems,45,33,73.33,74.0,B+,Pass
+IT,3,BT24IT509,Sai Pillai,IT303,Operating Systems,50,37,74.0,66.0,B,Pass
+IT,4,BT24IT542,Tanmay Mishra,IT401,Web Application Development,40,22,55.0,61.0,B,Pass
+IT,4,BT24IT530,Ritvik Rana,IT401,Web Application Development,55,31,56.36,58.0,C,Pass
+IT,4,BT24IT542,Tanmay Mishra,IT402,Computer Networks,48,30,62.5,60.0,B,Pass
+IT,4,BT24IT542,Tanmay Mishra,IT404,Automata & Formal Languages,40,25,62.5,75.0,B+,Pass
+IT,4,BT24IT528,Muskan Tiwari,IT404,Automata & Formal Languages,48,31,64.58,51.0,C,Pass
+IT,4,BT24IT536,Varun Shah,IT403,Software Testing,40,26,65.0,59.0,C,Pass
+IT,4,BT24IT530,Ritvik Rana,IT404,Automata & Formal Languages,52,34,65.38,73.0,B+,Pass
+IT,4,BT24IT528,Muskan Tiwari,IT403,Software Testing,45,30,66.67,54.0,C,Pass
+IT,4,BT24IT532,Shaurya Mehta,IT403,Software Testing,48,32,66.67,83.0,A,Pass
+IT,4,BT24IT530,Ritvik Rana,IT403,Software Testing,55,37,67.27,67.0,B,Pass
+IT,4,BT24IT532,Shaurya Mehta,IT404,Automata & Formal Languages,52,35,67.31,40.0,D,Pass
+IT,4,BT24IT550,Kunal Iyer,IT403,Software Testing,52,35,67.31,62.0,B,Pass
+IT,4,BT24IT549,Aditi Shah,IT401,Web Application Development,40,27,67.5,57.0,C,Pass
+IT,4,BT24IT529,Swati Gupta,IT404,Automata & Formal Languages,55,38,69.09,63.0,B,Pass
+IT,4,BT24IT534,Krishna Saxena,IT402,Computer Networks,40,28,70.0,55.0,C,Pass
+IT,4,BT24IT538,Meera Bose,IT404,Automata & Formal Languages,50,35,70.0,79.0,B+,Pass
+IT,4,BT24IT528,Muskan Tiwari,IT402,Computer Networks,45,32,71.11,50.0,C,Pass
+IT,4,BT24IT532,Shaurya Mehta,IT402,Computer Networks,50,36,72.0,75.0,B+,Pass
+IT,4,BT24IT547,Vivaan Singh,IT401,Web Application Development,40,29,72.5,77.0,B+,Pass
+IT,4,BT24IT529,Swati Gupta,IT403,Software Testing,55,40,72.73,71.0,B+,Pass
+IT,4,BT24IT531,Khushi Kumar,IT403,Software Testing,60,44,73.33,60.0,B,Pass
+IT,4,BT24IT536,Varun Shah,IT401,Web Application Development,45,33,73.33,69.0,B,Pass
+IT,4,BT24IT546,Divya Pandey,IT404,Automata & Formal Languages,60,44,73.33,74.0,B+,Pass
+IT,4,BT24IT550,Kunal Iyer,IT401,Web Application Development,45,33,73.33,77.0,B+,Pass
+IT,5,BT23IT553,Priya Bansal,IT504,Mobile Computing,60,36,60.0,46.0,D,Pass
+IT,5,BT23IT552,Priya Nair,IT502,Python for Data Science,45,28,62.22,53.0,C,Pass
+IT,5,BT23IT553,Priya Bansal,IT503,Network Security,45,29,64.44,50.0,C,Pass
+IT,5,BT23IT569,Aarohi Kulkarni,IT503,Network Security,45,29,64.44,45.0,D,Pass
+IT,5,BT23IT552,Priya Nair,IT501,Data Mining & Warehousing,52,34,65.38,66.0,B,Pass
+IT,5,BT23IT563,Aditya Bansal,IT503,Network Security,60,40,66.67,58.0,C,Pass
+IT,5,BT23IT561,Meera Sen,IT503,Network Security,50,34,68.0,50.0,C,Pass
+IT,5,BT23IT565,Harsh Sharma,IT502,Python for Data Science,50,34,68.0,79.0,B+,Pass
+IT,5,BT23IT552,Priya Nair,IT503,Network Security,45,31,68.89,75.0,B+,Pass
+IT,5,BT23IT571,Simran Das,IT503,Network Security,55,38,69.09,74.0,B+,Pass
+IT,5,BT23IT553,Priya Bansal,IT502,Python for Data Science,50,35,70.0,64.0,B,Pass
+IT,5,BT23IT560,Divya Thakur,IT502,Python for Data Science,50,35,70.0,86.0,A,Pass
+IT,5,BT23IT555,Shaurya Thakur,IT501,Data Mining & Warehousing,55,40,72.73,69.0,B,Pass
+IT,5,BT23IT557,Myra Pillai,IT503,Network Security,55,40,72.73,66.0,B,Pass
+IT,5,BT23IT557,Myra Pillai,IT502,Python for Data Science,48,35,72.92,78.0,B+,Pass
+IT,5,BT23IT569,Aarohi Kulkarni,IT504,Mobile Computing,48,35,72.92,81.0,A,Pass
+IT,5,BT23IT561,Meera Sen,IT502,Python for Data Science,52,38,73.08,72.0,B+,Pass
+IT,5,BT23IT561,Meera Sen,IT501,Data Mining & Warehousing,45,33,73.33,63.0,B,Pass
+IT,5,BT23IT553,Priya Bansal,IT501,Data Mining & Warehousing,50,37,74.0,72.0,B+,Pass
+IT,5,BT23IT563,Aditya Bansal,IT501,Data Mining & Warehousing,50,37,74.0,57.0,C,Pass
+IT,5,BT23IT565,Harsh Sharma,IT504,Mobile Computing,50,37,74.0,0.0,F,Fail
+IT,6,BT23IT583,Reyansh Malhotra,IT602,DevOps & Microservices,50,26,52.0,61.0,B,Pass
+IT,6,BT23IT584,Saurabh Rana,IT602,DevOps & Microservices,48,25,52.08,52.0,C,Pass
+IT,6,BT23IT586,Reyansh Bansal,IT604,Enterprise Resource Planning,48,25,52.08,61.0,B,Pass
+IT,6,BT23IT583,Reyansh Malhotra,IT604,Enterprise Resource Planning,55,29,52.73,43.0,D,Pass
+IT,6,BT23IT586,Reyansh Bansal,IT603,Cyber Forensics,50,27,54.0,47.0,D,Pass
+IT,6,BT23IT584,Saurabh Rana,IT604,Enterprise Resource Planning,55,30,54.55,68.0,B,Pass
+IT,6,BT23IT584,Saurabh Rana,IT603,Cyber Forensics,40,22,55.0,55.0,C,Pass
+IT,6,BT23IT596,Arjun Kulkarni,IT603,Cyber Forensics,40,22,55.0,63.0,B,Pass
+IT,6,BT23IT583,Reyansh Malhotra,IT603,Cyber Forensics,45,25,55.56,62.0,B,Pass
+IT,6,BT23IT586,Reyansh Bansal,IT602,DevOps & Microservices,45,25,55.56,45.0,D,Pass
+IT,6,BT23IT596,Arjun Kulkarni,IT601,Deep Learning,55,31,56.36,61.0,B,Pass
+IT,6,BT23IT584,Saurabh Rana,IT601,Deep Learning,45,26,57.78,56.0,C,Pass
+IT,6,BT23IT596,Arjun Kulkarni,IT604,Enterprise Resource Planning,60,37,61.67,69.0,B,Pass
+IT,6,BT23IT586,Reyansh Bansal,IT601,Deep Learning,55,35,63.64,66.0,B,Pass
+IT,6,BT23IT598,Pranav Das,IT603,Cyber Forensics,40,26,65.0,51.0,C,Pass
+IT,6,BT23IT583,Reyansh Malhotra,IT601,Deep Learning,50,33,66.0,60.0,B,Pass
+IT,6,BT23IT589,Ishaan Bansal,IT601,Deep Learning,50,33,66.0,62.0,B,Pass
+IT,6,BT23IT598,Pranav Das,IT601,Deep Learning,60,40,66.67,72.0,B+,Pass
+IT,6,BT23IT587,Priya Sharma,IT603,Cyber Forensics,40,27,67.5,53.0,C,Pass
+IT,6,BT23IT592,Gaurav Reddy,IT604,Enterprise Resource Planning,48,33,68.75,46.0,D,Pass
+IT,6,BT23IT596,Arjun Kulkarni,IT602,DevOps & Microservices,48,33,68.75,54.0,C,Pass
+IT,6,BT23IT591,Gaurav Joshi,IT603,Cyber Forensics,45,31,68.89,55.0,C,Pass
+IT,6,BT23IT598,Pranav Das,IT604,Enterprise Resource Planning,45,31,68.89,71.0,B+,Pass
+IT,6,BT23IT581,Vihaan Tiwari,IT601,Deep Learning,52,36,69.23,53.0,C,Pass
+IT,6,BT23IT587,Priya Sharma,IT601,Deep Learning,40,28,70.0,69.0,B,Pass
+IT,6,BT23IT592,Gaurav Reddy,IT602,DevOps & Microservices,60,42,70.0,70.0,B+,Pass
+IT,6,BT23IT577,Vivaan Sen,IT602,DevOps & Microservices,48,34,70.83,61.0,B,Pass
+IT,6,BT23IT598,Pranav Das,IT602,DevOps & Microservices,48,34,70.83,63.0,B,Pass
+IT,6,BT23IT591,Gaurav Joshi,IT602,DevOps & Microservices,55,39,70.91,69.0,B,Pass
+IT,6,BT23IT577,Vivaan Sen,IT604,Enterprise Resource Planning,52,37,71.15,65.0,B,Pass
+IT,6,BT23IT581,Vihaan Tiwari,IT603,Cyber Forensics,40,29,72.5,55.0,C,Pass
+IT,6,BT23IT587,Priya Sharma,IT604,Enterprise Resource Planning,40,29,72.5,0.0,F,Fail
+IT,6,BT23IT589,Ishaan Bansal,IT603,Cyber Forensics,40,29,72.5,100.0,A+,Pass
+IT,6,BT23IT576,Saurabh Gupta,IT603,Cyber Forensics,55,40,72.73,50.0,C,Pass
+IT,6,BT23IT592,Gaurav Reddy,IT603,Cyber Forensics,52,38,73.08,58.0,C,Pass
+ME,1,BT25ME322,Navya Yadav,ME102,Engineering Graphics,60,35,58.33,57.0,C,Pass
+ME,1,BT25ME322,Navya Yadav,ME103,Engineering Physics,50,30,60.0,57.0,C,Pass
+ME,1,BT25ME318,Aadhya Sen,ME102,Engineering Graphics,52,32,61.54,68.0,B,Pass
+ME,1,BT25ME306,Varun Nair,ME102,Engineering Graphics,60,37,61.67,68.0,B,Pass
+ME,1,BT25ME310,Rahul Mishra,ME102,Engineering Graphics,60,37,61.67,55.0,C,Pass
+ME,1,BT25ME318,Aadhya Sen,ME101,Engineering Mathematics I,45,28,62.22,49.0,D,Pass
+ME,1,BT25ME322,Navya Yadav,ME101,Engineering Mathematics I,52,33,63.46,65.0,B,Pass
+ME,1,BT25ME306,Varun Nair,ME104,Basic Mechanical Engg,45,29,64.44,56.0,C,Pass
+ME,1,BT25ME318,Aadhya Sen,ME103,Engineering Physics,45,29,64.44,69.0,B,Pass
+ME,1,BT25ME315,Rahul Gupta,ME102,Engineering Graphics,50,33,66.0,73.0,B+,Pass
+ME,1,BT25ME315,Rahul Gupta,ME104,Basic Mechanical Engg,40,27,67.5,83.0,A,Pass
+ME,1,BT25ME310,Rahul Mishra,ME104,Basic Mechanical Engg,48,33,68.75,62.0,B,Pass
+ME,1,BT25ME318,Aadhya Sen,ME104,Basic Mechanical Engg,45,31,68.89,76.0,B+,Pass
+ME,1,BT25ME316,Aarav Pillai,ME102,Engineering Graphics,50,35,70.0,68.0,B,Pass
+ME,1,BT25ME313,Meera Sharma,ME101,Engineering Mathematics I,48,34,70.83,64.0,B,Pass
+ME,1,BT25ME310,Rahul Mishra,ME101,Engineering Mathematics I,45,32,71.11,77.0,B+,Pass
+ME,1,BT25ME322,Navya Yadav,ME104,Basic Mechanical Engg,45,32,71.11,71.0,B+,Pass
+ME,1,BT25ME324,Dev Yadav,ME103,Engineering Physics,45,32,71.11,67.0,B,Pass
+ME,1,BT25ME306,Varun Nair,ME101,Engineering Mathematics I,60,43,71.67,52.0,C,Pass
+ME,1,BT25ME315,Rahul Gupta,ME101,Engineering Mathematics I,50,36,72.0,55.0,C,Pass
+ME,1,BT25ME315,Rahul Gupta,ME103,Engineering Physics,55,40,72.73,58.0,C,Pass
+ME,1,BT25ME306,Varun Nair,ME103,Engineering Physics,48,35,72.92,44.0,D,Pass
+ME,1,BT25ME317,Aditya Shah,ME101,Engineering Mathematics I,52,38,73.08,65.0,B,Pass
+ME,1,BT25ME317,Aditya Shah,ME102,Engineering Graphics,45,33,73.33,62.0,B,Pass
+ME,2,BT25ME347,Arjun Agarwal,ME201,Engineering Mathematics II,52,33,63.46,82.0,A,Pass
+ME,2,BT25ME337,Atharv Nair,ME201,Engineering Mathematics II,45,30,66.67,54.0,C,Pass
+ME,2,BT25ME327,Ira Shah,ME203,Material Science,55,37,67.27,56.0,C,Pass
+ME,2,BT25ME335,Bhavna Thakur,ME202,Engineering Mechanics,50,34,68.0,72.0,B+,Pass
+ME,2,BT25ME327,Ira Shah,ME201,Engineering Mathematics II,60,41,68.33,64.0,B,Pass
+ME,2,BT25ME326,Aditya Chopra,ME202,Engineering Mechanics,40,28,70.0,76.0,B+,Pass
+ME,2,BT25ME327,Ira Shah,ME202,Engineering Mechanics,60,42,70.0,80.0,A,Pass
+ME,2,BT25ME328,Neha Singh,ME201,Engineering Mathematics II,60,42,70.0,73.0,B+,Pass
+ME,2,BT25ME350,Sai Thakur,ME201,Engineering Mathematics II,40,28,70.0,63.0,B,Pass
+ME,2,BT25ME329,Ayaan Rao,ME204,Thermodynamics,48,34,70.83,59.0,C,Pass
+ME,2,BT25ME336,Riya Chopra,ME204,Thermodynamics,55,39,70.91,61.0,B,Pass
+ME,2,BT25ME328,Neha Singh,ME202,Engineering Mechanics,52,37,71.15,78.0,B+,Pass
+ME,2,BT25ME329,Ayaan Rao,ME203,Material Science,52,37,71.15,85.0,A,Pass
+ME,2,BT25ME337,Atharv Nair,ME202,Engineering Mechanics,60,43,71.67,75.0,B+,Pass
+ME,2,BT25ME349,Krishna Gupta,ME202,Engineering Mechanics,60,43,71.67,68.0,B,Pass
+ME,2,BT25ME326,Aditya Chopra,ME204,Thermodynamics,50,36,72.0,51.0,C,Pass
+ME,2,BT25ME328,Neha Singh,ME204,Thermodynamics,40,29,72.5,72.0,B+,Pass
+ME,2,BT25ME334,Arjun Reddy,ME202,Engineering Mechanics,40,29,72.5,88.0,A,Pass
+ME,2,BT25ME347,Arjun Agarwal,ME202,Engineering Mechanics,40,29,72.5,35.0,F,Fail
+ME,2,BT25ME336,Riya Chopra,ME202,Engineering Mechanics,55,40,72.73,73.0,B+,Pass
+ME,2,BT25ME335,Bhavna Thakur,ME204,Thermodynamics,45,33,73.33,70.0,B+,Pass
+ME,2,BT25ME347,Arjun Agarwal,ME203,Material Science,45,33,73.33,69.0,B,Pass
+ME,3,BT24ME356,Ankit Thakur,ME303,Manufacturing Processes,40,19,47.5,55.0,C,Pass
+ME,3,BT24ME371,Bhavna Malhotra,ME304,Kinematics of Machinery,60,32,53.33,59.0,C,Pass
+ME,3,BT24ME356,Ankit Thakur,ME304,Kinematics of Machinery,55,30,54.55,56.0,C,Pass
+ME,3,BT24ME370,Manish Sen,ME301,Strength of Materials,45,25,55.56,54.0,C,Pass
+ME,3,BT24ME356,Ankit Thakur,ME301,Strength of Materials,52,29,55.77,69.0,B,Pass
+ME,3,BT24ME373,Aditi Yadav,ME303,Manufacturing Processes,55,31,56.36,0.0,F,Fail
+ME,3,BT24ME357,Riya Malhotra,ME304,Kinematics of Machinery,45,26,57.78,57.0,C,Pass
+ME,3,BT24ME371,Bhavna Malhotra,ME302,Fluid Mechanics,45,26,57.78,71.0,B+,Pass
+ME,3,BT24ME371,Bhavna Malhotra,ME303,Manufacturing Processes,60,35,58.33,39.0,F,Fail
+ME,3,BT24ME357,Riya Malhotra,ME303,Manufacturing Processes,52,31,59.62,66.0,B,Pass
+ME,3,BT24ME356,Ankit Thakur,ME302,Fluid Mechanics,60,37,61.67,56.0,C,Pass
+ME,3,BT24ME373,Aditi Yadav,ME302,Fluid Mechanics,60,37,61.67,63.0,B,Pass
+ME,3,BT24ME370,Manish Sen,ME302,Fluid Mechanics,55,34,61.82,53.0,C,Pass
+ME,3,BT24ME355,Shaurya Sen,ME303,Manufacturing Processes,40,25,62.5,67.0,B,Pass
+ME,3,BT24ME364,Aditya Verma,ME303,Manufacturing Processes,52,33,63.46,68.0,B,Pass
+ME,3,BT24ME370,Manish Sen,ME304,Kinematics of Machinery,60,39,65.0,36.0,F,Fail
+ME,3,BT24ME365,Kritika Das,ME301,Strength of Materials,50,33,66.0,51.0,C,Pass
+ME,3,BT24ME363,Swati Rao,ME303,Manufacturing Processes,48,32,66.67,52.0,C,Pass
+ME,3,BT24ME366,Priya Gupta,ME304,Kinematics of Machinery,48,32,66.67,64.0,B,Pass
+ME,3,BT24ME369,Krishna Kumar,ME303,Manufacturing Processes,45,30,66.67,67.0,B,Pass
+ME,3,BT24ME355,Shaurya Sen,ME301,Strength of Materials,52,35,67.31,63.0,B,Pass
+ME,3,BT24ME357,Riya Malhotra,ME302,Fluid Mechanics,52,35,67.31,49.0,D,Pass
+ME,3,BT24ME373,Aditi Yadav,ME301,Strength of Materials,40,27,67.5,58.0,C,Pass
+ME,3,BT24ME362,Kritika Sen,ME303,Manufacturing Processes,45,31,68.89,70.0,B+,Pass
+ME,3,BT24ME357,Riya Malhotra,ME301,Strength of Materials,52,36,69.23,82.0,A,Pass
+ME,3,BT24ME364,Aditya Verma,ME302,Fluid Mechanics,60,42,70.0,69.0,B,Pass
+ME,3,BT24ME371,Bhavna Malhotra,ME301,Strength of Materials,50,35,70.0,99.0,A+,Pass
+ME,3,BT24ME374,Siddharth Kulkarni,ME303,Manufacturing Processes,60,42,70.0,65.0,B,Pass
+ME,3,BT24ME374,Siddharth Kulkarni,ME304,Kinematics of Machinery,50,35,70.0,71.0,B+,Pass
+ME,3,BT24ME355,Shaurya Sen,ME304,Kinematics of Machinery,52,37,71.15,58.0,C,Pass
+ME,3,BT24ME362,Kritika Sen,ME304,Kinematics of Machinery,60,43,71.67,0.0,F,Fail
+ME,3,BT24ME372,Manish Kulkarni,ME304,Kinematics of Machinery,50,36,72.0,76.0,B+,Pass
+ME,3,BT24ME362,Kritika Sen,ME301,Strength of Materials,40,29,72.5,75.0,B+,Pass
+ME,3,BT24ME364,Aditya Verma,ME301,Strength of Materials,40,29,72.5,66.0,B,Pass
+ME,3,BT24ME362,Kritika Sen,ME302,Fluid Mechanics,55,40,72.73,58.0,C,Pass
+ME,3,BT24ME373,Aditi Yadav,ME304,Kinematics of Machinery,55,40,72.73,74.0,B+,Pass
+ME,3,BT24ME355,Shaurya Sen,ME302,Fluid Mechanics,52,38,73.08,68.0,B,Pass
+ME,3,BT24ME358,Aditi Reddy,ME304,Kinematics of Machinery,60,44,73.33,79.0,B+,Pass
+ME,4,BT24ME394,Pooja Yadav,ME404,Metrology & Quality Control,55,31,56.36,75.0,B+,Pass
+ME,4,BT24ME397,Anika Deshmukh,ME404,Metrology & Quality Control,48,30,62.5,46.0,D,Pass
+ME,4,BT24ME397,Anika Deshmukh,ME401,Dynamics of Machinery,52,33,63.46,63.0,B,Pass
+ME,4,BT24ME396,Atharv Malhotra,ME404,Metrology & Quality Control,60,39,65.0,69.0,B,Pass
+ME,4,BT24ME389,Tanvi Rana,ME404,Metrology & Quality Control,55,37,67.27,72.0,B+,Pass
+ME,4,BT24ME389,Tanvi Rana,ME403,Machine Design I,50,34,68.0,78.0,B+,Pass
+ME,4,BT24ME394,Pooja Yadav,ME401,Dynamics of Machinery,48,33,68.75,67.0,B,Pass
+ME,4,BT24ME389,Tanvi Rana,ME402,Heat Transfer,52,36,69.23,65.0,B,Pass
+ME,4,BT24ME382,Karan Chopra,ME404,Metrology & Quality Control,40,28,70.0,68.0,B,Pass
+ME,4,BT24ME376,Sakshi Das,ME403,Machine Design I,55,39,70.91,84.0,A,Pass
+ME,4,BT24ME396,Atharv Malhotra,ME402,Heat Transfer,55,39,70.91,53.0,C,Pass
+ME,4,BT24ME396,Atharv Malhotra,ME403,Machine Design I,52,37,71.15,59.0,C,Pass
+ME,4,BT24ME385,Karan Chauhan,ME402,Heat Transfer,60,43,71.67,58.0,C,Pass
+ME,4,BT24ME391,Meera Kulkarni,ME401,Dynamics of Machinery,60,43,71.67,61.0,B,Pass
+ME,4,BT24ME382,Karan Chopra,ME401,Dynamics of Machinery,45,33,73.33,45.0,D,Pass
+ME,4,BT24ME382,Karan Chopra,ME403,Machine Design I,45,33,73.33,75.0,B+,Pass
+ME,5,BT23ME425,Shaurya Das,ME504,Industrial Engineering,48,21,43.75,49.0,D,Pass
+ME,5,BT23ME425,Shaurya Das,ME503,Machine Design II,48,22,45.83,59.0,C,Pass
+ME,5,BT23ME425,Shaurya Das,ME502,CAD/CAM,60,29,48.33,69.0,B,Pass
+ME,5,BT23ME406,Aditya Malhotra,ME502,CAD/CAM,40,20,50.0,50.0,C,Pass
+ME,5,BT23ME414,Gaurav Yadav,ME503,Machine Design II,50,28,56.0,47.0,D,Pass
+ME,5,BT23ME406,Aditya Malhotra,ME503,Machine Design II,48,27,56.25,59.0,C,Pass
+ME,5,BT23ME406,Aditya Malhotra,ME501,Internal Combustion Engines,45,26,57.78,0.0,F,Fail
+ME,5,BT23ME406,Aditya Malhotra,ME504,Industrial Engineering,60,36,60.0,58.0,C,Pass
+ME,5,BT23ME421,Karan Rao,ME501,Internal Combustion Engines,50,30,60.0,71.0,B+,Pass
+ME,5,BT23ME425,Shaurya Das,ME501,Internal Combustion Engines,55,33,60.0,63.0,B,Pass
+ME,5,BT23ME409,Myra Tiwari,ME503,Machine Design II,52,32,61.54,57.0,C,Pass
+ME,5,BT23ME410,Anika Deshmukh,ME502,CAD/CAM,40,25,62.5,57.0,C,Pass
+ME,5,BT23ME410,Anika Deshmukh,ME503,Machine Design II,40,25,62.5,48.0,D,Pass
+ME,5,BT23ME411,Sneha Bose,ME504,Industrial Engineering,60,39,65.0,57.0,C,Pass
+ME,5,BT23ME414,Gaurav Yadav,ME504,Industrial Engineering,48,32,66.67,44.0,D,Pass
+ME,5,BT23ME421,Karan Rao,ME504,Industrial Engineering,48,32,66.67,53.0,C,Pass
+ME,5,BT23ME418,Meera Iyer,ME501,Internal Combustion Engines,52,35,67.31,55.0,C,Pass
+ME,5,BT23ME421,Karan Rao,ME502,CAD/CAM,45,31,68.89,76.0,B+,Pass
+ME,5,BT23ME411,Sneha Bose,ME502,CAD/CAM,55,38,69.09,63.0,B,Pass
+ME,5,BT23ME414,Gaurav Yadav,ME502,CAD/CAM,55,38,69.09,63.0,B,Pass
+ME,5,BT23ME411,Sneha Bose,ME501,Internal Combustion Engines,60,42,70.0,65.0,B,Pass
+ME,5,BT23ME414,Gaurav Yadav,ME501,Internal Combustion Engines,55,39,70.91,67.0,B,Pass
+ME,5,BT23ME410,Anika Deshmukh,ME501,Internal Combustion Engines,45,32,71.11,54.0,C,Pass
+ME,5,BT23ME422,Rahul Agarwal,ME502,CAD/CAM,45,32,71.11,53.0,C,Pass
+ME,5,BT23ME420,Riya Deshmukh,ME501,Internal Combustion Engines,45,33,73.33,65.0,B,Pass
+ME,5,BT23ME422,Rahul Agarwal,ME504,Industrial Engineering,45,33,73.33,78.0,B+,Pass
+ME,5,BT23ME422,Rahul Agarwal,ME503,Machine Design II,50,37,74.0,64.0,B,Pass
+ME,6,BT23ME447,Siddharth Iyer,ME604,Power Plant Engineering,50,27,54.0,49.0,D,Pass
+ME,6,BT23ME447,Siddharth Iyer,ME602,Finite Element Analysis,50,28,56.0,50.0,C,Pass
+ME,6,BT23ME431,Harsh Iyer,ME601,Refrigeration & Air Conditioning,45,26,57.78,51.0,C,Pass
+ME,6,BT23ME445,Vihaan Sen,ME603,Robotics & Automation,50,30,60.0,53.0,C,Pass
+ME,6,BT23ME447,Siddharth Iyer,ME601,Refrigeration & Air Conditioning,40,24,60.0,56.0,C,Pass
+ME,6,BT23ME448,Ananya Saxena,ME602,Finite Element Analysis,55,35,63.64,64.0,B,Pass
+ME,6,BT23ME447,Siddharth Iyer,ME603,Robotics & Automation,45,30,66.67,45.0,D,Pass
+ME,6,BT23ME445,Vihaan Sen,ME602,Finite Element Analysis,48,33,68.75,72.0,B+,Pass
+ME,6,BT23ME440,Rashmi Sen,ME604,Power Plant Engineering,45,31,68.89,73.0,B+,Pass
+ME,6,BT23ME440,Rashmi Sen,ME601,Refrigeration & Air Conditioning,55,38,69.09,62.0,B,Pass
+ME,6,BT23ME431,Harsh Iyer,ME603,Robotics & Automation,40,28,70.0,50.0,C,Pass
+ME,6,BT23ME448,Ananya Saxena,ME603,Robotics & Automation,60,42,70.0,61.0,B,Pass
+ME,6,BT23ME445,Vihaan Sen,ME604,Power Plant Engineering,48,34,70.83,66.0,B,Pass
+ME,6,BT23ME431,Harsh Iyer,ME602,Finite Element Analysis,48,35,72.92,56.0,C,Pass
+ME,6,BT23ME436,Aditya Pillai,ME601,Refrigeration & Air Conditioning,48,35,72.92,76.0,B+,Pass
+ME,6,BT23ME445,Vihaan Sen,ME601,Refrigeration & Air Conditioning,48,35,72.92,73.0,B+,Pass
+ME,6,BT23ME448,Ananya Saxena,ME604,Power Plant Engineering,52,38,73.08,63.0,B,Pass
+ME,6,BT23ME443,Divya Rao,ME602,Finite Element Analysis,55,41,74.55,59.0,C,Pass

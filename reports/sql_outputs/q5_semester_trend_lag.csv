@@ -1,0 +1,7 @@
+semester,semester_label,total_records,avg_marks,prev_sem_avg_marks,sem_score_change,avg_attendance_pct,pass_rate_pct
+1,Semester 1,400,70.95,,0.0,81.26,97.25
+2,Semester 2,400,70.54,70.95,-0.41,81.72,96.5
+3,Semester 3,400,68.94,70.54,-1.6,78.31,96.75
+4,Semester 4,400,69.8,68.94,0.86,81.31,96.75
+5,Semester 5,400,69.75,69.8,-0.05,81.15,96.5
+6,Semester 6,400,71.33,69.75,1.58,81.27,98.25

@@ -1,0 +1,5 @@
+attendance_band,record_count,avg_attendance_pct,avg_marks,pass_rate_pct
+1. Critical (<60%),97,54.77,55.71,94.85
+2. Defaulter (60%-74.99%),597,68.48,62.89,96.15
+3. Regular (75%-89.99%),1113,81.9,70.88,97.39
+4. High (>=90%),593,95.56,78.73,97.47

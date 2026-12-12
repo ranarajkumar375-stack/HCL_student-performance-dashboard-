@@ -1,0 +1,7 @@
+test_id,test_name,status,details
+T1,"No duplicate (student_id, subject_id) keys in fact table",PASS,duplicate_count=0
+T2,No null/missing required IDs across dimension and fact tables,PASS,total_null_ids=0
+T3,"Valid value ranges (total_marks and attendance_pct in [0, 100])",PASS,"out_of_range_marks=0, out_of_range_attendance=0"
+T4,Python student count and pass rate match SQL output,PASS,"py_students=600, py_records=2400, sql_records=2400, py_pass_rate=97.0%, sql_pass_rate=97.0%"
+T5,Referential integrity from fact to all 3 dimensions,PASS,"missing_students=0, missing_subjects=0, missing_semesters=0"
+T6,20-student hand-check passes grade & <75% detention checks,PASS,"rows=20, grade_mismatches=0, detention_mismatches=0"

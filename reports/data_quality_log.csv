@@ -1,0 +1,8 @@
+issue,rule_applied,rows_affected
+Inconsistent department casing/whitespace in students,Trimmed whitespace and converted department to uppercase,102
+Inconsistent student name casing/whitespace in students,Trimmed whitespace and converted student_name to Title Case,0
+Duplicate student-subject rows in attendance,"Dropped exact duplicate (student_id, subject_id) rows keeping first",25
+Duplicate student-subject rows in exam_marks,"Dropped exact duplicate (student_id, subject_id) rows keeping first",25
+Absent ('AB') or NULL total_marks in exam_marks,Set is_absent=1 and numeric total_marks=0 without dropping student rows,50
+Out-of-range total_marks (<0 or >100) in exam_marks,"Set is_invalid_mark=1 and clipped total_marks to [0, 100]",24
+Students below 75% attendance threshold,Flagged is_defaulter=1 and attendance_status='Defaulter <75%',694

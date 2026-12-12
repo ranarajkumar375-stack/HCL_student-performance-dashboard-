@@ -1,0 +1,21 @@
+performance_id,student_id,student_name,department,semester,subject_id,attendance_pct,attendance_status,raw_total_marks,total_marks,is_absent,is_invalid_mark,expected_grade,calculated_grade,matches
+PERF00059,BT25CSE015,Ishaan Rana,CSE,1,CSE103,78.18,Eligible >=75%,AB,0,1,0,F,F,True
+PERF00106,BT25CSE027,Karan Verma,CSE,2,CSE202,73.33,Defaulter <75%,,0,1,0,F,F,True
+PERF00109,BT25CSE028,Varun Verma,CSE,2,CSE201,78.85,Eligible >=75%,AB,0,1,0,F,F,True
+PERF00148,BT25CSE037,Shaurya Reddy,CSE,2,CSE204,62.5,Defaulter <75%,AB,0,1,0,F,F,True
+PERF00247,BT24CSE062,Dev Iyer,CSE,3,CSE303,74.55,Defaulter <75%,AB,0,1,0,F,F,True
+PERF00006,BT25CSE002,Sakshi Joshi,CSE,1,CSE102,69.23,Defaulter <75%,94,94,0,0,A+,A+,True
+PERF00010,BT25CSE003,Dev Das,CSE,1,CSE102,74.55,Defaulter <75%,75,75,0,0,B+,B+,True
+PERF00013,BT25CSE004,Bhavna Iyer,CSE,1,CSE101,62.5,Defaulter <75%,72,72,0,0,B+,B+,True
+PERF00014,BT25CSE004,Bhavna Iyer,CSE,1,CSE102,51.11,Defaulter <75%,52,52,0,0,C,C,True
+PERF00015,BT25CSE004,Bhavna Iyer,CSE,1,CSE103,53.33,Defaulter <75%,67,67,0,0,B,B,True
+PERF00042,BT25CSE011,Reyansh Chatterjee,CSE,1,CSE102,73.08,Defaulter <75%,112,100,0,1,A+,A+,True
+PERF00093,BT25CSE024,Priya Chatterjee,CSE,1,CSE101,77.78,Eligible >=75%,104,100,0,1,A+,A+,True
+PERF00160,BT25CSE040,Swati Rana,CSE,2,CSE204,88.0,Eligible >=75%,-5,0,0,1,F,F,True
+PERF00093,BT25CSE024,Priya Chatterjee,CSE,1,CSE101,77.78,Eligible >=75%,104,100,0,1,A+,A+,True
+PERF00001,BT25CSE001,Khushi Saxena,CSE,1,CSE101,96.36,Eligible >=75%,92,92,0,0,A+,A+,True
+PERF00002,BT25CSE001,Khushi Saxena,CSE,1,CSE102,96.15,Eligible >=75%,94,94,0,0,A+,A+,True
+PERF00003,BT25CSE001,Khushi Saxena,CSE,1,CSE103,91.67,Eligible >=75%,89,89,0,0,A,A,True
+PERF00004,BT25CSE001,Khushi Saxena,CSE,1,CSE104,98.0,Eligible >=75%,98,98,0,0,A+,A+,True
+PERF00005,BT25CSE002,Sakshi Joshi,CSE,1,CSE101,91.11,Eligible >=75%,92,92,0,0,A+,A+,True
+PERF00007,BT25CSE002,Sakshi Joshi,CSE,1,CSE103,79.17,Eligible >=75%,89,89,0,0,A,A,True

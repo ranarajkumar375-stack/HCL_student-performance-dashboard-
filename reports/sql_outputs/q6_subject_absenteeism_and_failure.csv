@@ -1,0 +1,97 @@
+subject_id,subject_name,department,semester,enrolled_count,absent_count,absent_rate_pct,fail_count,fail_rate_pct,avg_marks
+ECE401,Communication Systems,ECE,4,25,4,16.0,5,20.0,55.2
+ECE202,Network Analysis,ECE,2,25,2,8.0,2,8.0,66.08
+ECE301,Analog Circuits,ECE,3,25,2,8.0,2,8.0,63.96
+ECE302,Digital Electronics,ECE,3,25,2,8.0,2,8.0,66.56
+IT503,Network Security,IT,5,25,2,8.0,2,8.0,63.88
+ME204,Thermodynamics,ME,2,25,2,8.0,2,8.0,65.88
+ME604,Power Plant Engineering,ME,6,25,2,8.0,2,8.0,70.48
+CSE202,Data Structures,CSE,2,25,1,4.0,2,8.0,68.28
+CSE204,Discrete Mathematics,CSE,2,25,1,4.0,2,8.0,69.76
+CSE604,Distributed Systems,CSE,6,25,1,4.0,2,8.0,69.04
+ECE103,Engineering Chemistry,ECE,1,25,1,4.0,2,8.0,70.0
+IT102,Problem Solving in C,IT,1,25,1,4.0,2,8.0,63.76
+ME303,Manufacturing Processes,ME,3,25,1,4.0,2,8.0,67.48
+ME304,Kinematics of Machinery,ME,3,25,1,4.0,2,8.0,68.0
+ME504,Industrial Engineering,ME,5,25,1,4.0,2,8.0,66.56
+IT103,Digital Fundamentals,IT,1,25,0,0.0,2,8.0,65.68
+CSE103,Basic Electrical Engineering,CSE,1,25,1,4.0,1,4.0,69.0
+CSE201,Engineering Mathematics II,CSE,2,25,1,4.0,1,4.0,71.8
+CSE303,Database Management Systems,CSE,3,25,1,4.0,1,4.0,67.68
+CSE402,Computer Networks,CSE,4,25,1,4.0,1,4.0,68.4
+CSE403,Software Engineering,CSE,4,25,1,4.0,1,4.0,70.12
+CSE404,Theory of Computation,CSE,4,25,1,4.0,1,4.0,66.84
+CSE502,Compiler Design,CSE,5,25,1,4.0,1,4.0,66.28
+CSE504,Cloud Computing,CSE,5,25,1,4.0,1,4.0,68.76
+ECE204,Signals & Systems,ECE,2,25,1,4.0,1,4.0,68.48
+ECE303,Electromagnetic Fields,ECE,3,25,1,4.0,1,4.0,68.88
+ECE304,Microprocessors,ECE,3,25,1,4.0,1,4.0,68.8
+ECE403,Linear Integrated Circuits,ECE,4,25,1,4.0,1,4.0,70.64
+ECE404,VLSI Design,ECE,4,25,1,4.0,1,4.0,67.28
+ECE501,Digital Signal Processing,ECE,5,25,1,4.0,1,4.0,66.56
+ECE602,Optical Fiber Communication,ECE,6,25,1,4.0,1,4.0,71.76
+ECE604,Image Processing,ECE,6,25,1,4.0,1,4.0,73.28
+IT101,Engineering Mathematics I,IT,1,25,1,4.0,1,4.0,68.44
+IT104,Communication Skills,IT,1,25,1,4.0,1,4.0,70.28
+IT204,Discrete Structures,IT,2,25,1,4.0,1,4.0,66.56
+IT502,Python for Data Science,IT,5,25,1,4.0,1,4.0,70.08
+IT604,Enterprise Resource Planning,IT,6,25,1,4.0,1,4.0,68.76
+ME101,Engineering Mathematics I,ME,1,25,1,4.0,1,4.0,69.24
+ME403,Machine Design I,ME,4,25,1,4.0,1,4.0,70.84
+ME404,Metrology & Quality Control,ME,4,25,1,4.0,1,4.0,70.32
+ME501,Internal Combustion Engines,ME,5,25,1,4.0,1,4.0,71.92
+ME503,Machine Design II,ME,5,25,1,4.0,1,4.0,65.76
+CSE304,Operating Systems,CSE,3,25,0,0.0,1,4.0,74.6
+CSE503,Web Technologies,CSE,5,25,0,0.0,1,4.0,75.08
+ECE104,Engineering Mechanics,ECE,1,25,0,0.0,1,4.0,68.4
+ECE503,Embedded Systems,ECE,5,25,0,0.0,1,4.0,65.24
+IT203,Computer Architecture,IT,2,25,0,0.0,1,4.0,72.64
+IT303,Operating Systems,IT,3,25,0,0.0,1,4.0,67.96
+IT404,Automata & Formal Languages,IT,4,25,0,0.0,1,4.0,69.76
+IT501,Data Mining & Warehousing,IT,5,25,0,0.0,1,4.0,70.4
+IT504,Mobile Computing,IT,5,25,0,0.0,1,4.0,71.68
+ME202,Engineering Mechanics,ME,2,25,0,0.0,1,4.0,75.88
+ME203,Material Science,ME,2,25,0,0.0,1,4.0,72.52
+CSE101,Engineering Mathematics I,CSE,1,25,0,0.0,0,0.0,70.64
+CSE102,Programming in C,CSE,1,25,0,0.0,0,0.0,73.96
+CSE104,Engineering Physics,CSE,1,25,0,0.0,0,0.0,72.88
+CSE203,Digital Logic Design,CSE,2,25,0,0.0,0,0.0,72.48
+CSE301,Object Oriented Programming,CSE,3,25,0,0.0,0,0.0,70.16
+CSE302,Computer Organization,CSE,3,25,0,0.0,0,0.0,70.36
+CSE401,Design & Analysis of Algorithms,CSE,4,25,0,0.0,0,0.0,77.84
+CSE501,Machine Learning,CSE,5,25,0,0.0,0,0.0,73.24
+CSE601,Artificial Intelligence,CSE,6,25,0,0.0,0,0.0,70.2
+CSE602,Big Data Analytics,CSE,6,25,0,0.0,0,0.0,70.44
+CSE603,Information Security,CSE,6,25,0,0.0,0,0.0,70.52
+ECE101,Engineering Mathematics I,ECE,1,25,0,0.0,0,0.0,77.24
+ECE102,Basic Electronics,ECE,1,25,0,0.0,0,0.0,76.8
+ECE201,Engineering Mathematics II,ECE,2,25,0,0.0,0,0.0,68.84
+ECE203,Electronic Devices,ECE,2,25,0,0.0,0,0.0,69.72
+ECE402,Control Systems,ECE,4,25,0,0.0,0,0.0,72.36
+ECE502,Microwave Engineering,ECE,5,25,0,0.0,0,0.0,73.2
+ECE504,Antenna & Wave Propagation,ECE,5,25,0,0.0,0,0.0,70.88
+ECE601,Wireless Communication,ECE,6,25,0,0.0,0,0.0,73.12
+ECE603,IoT Systems,ECE,6,25,0,0.0,0,0.0,70.08
+IT201,Engineering Mathematics II,IT,2,25,0,0.0,0,0.0,74.84
+IT202,Data Structures & Algorithms,IT,2,25,0,0.0,0,0.0,70.48
+IT301,Java Programming,IT,3,25,0,0.0,0,0.0,69.16
+IT302,Database Systems,IT,3,25,0,0.0,0,0.0,69.32
+IT304,Data Communication,IT,3,25,0,0.0,0,0.0,68.68
+IT401,Web Application Development,IT,4,25,0,0.0,0,0.0,70.6
+IT402,Computer Networks,IT,4,25,0,0.0,0,0.0,71.44
+IT403,Software Testing,IT,4,25,0,0.0,0,0.0,74.28
+IT601,Deep Learning,IT,6,25,0,0.0,0,0.0,72.32
+IT602,DevOps & Microservices,IT,6,25,0,0.0,0,0.0,70.76
+IT603,Cyber Forensics,IT,6,25,0,0.0,0,0.0,68.92
+ME102,Engineering Graphics,ME,1,25,0,0.0,0,0.0,72.32
+ME103,Engineering Physics,ME,1,25,0,0.0,0,0.0,72.48
+ME104,Basic Mechanical Engg,ME,1,25,0,0.0,0,0.0,74.16
+ME201,Engineering Mathematics II,ME,2,25,0,0.0,0,0.0,74.4
+ME301,Strength of Materials,ME,3,25,0,0.0,0,0.0,74.52
+ME302,Fluid Mechanics,ME,3,25,0,0.0,0,0.0,66.92
+ME401,Dynamics of Machinery,ME,4,25,0,0.0,0,0.0,68.0
+ME402,Heat Transfer,ME,4,25,0,0.0,0,0.0,72.92
+ME502,CAD/CAM,ME,5,25,0,0.0,0,0.0,76.44
+ME601,Refrigeration & Air Conditioning,ME,6,25,0,0.0,0,0.0,74.4
+ME602,Finite Element Analysis,ME,6,25,0,0.0,0,0.0,73.16
+ME603,Robotics & Automation,ME,6,25,0,0.0,0,0.0,74.0

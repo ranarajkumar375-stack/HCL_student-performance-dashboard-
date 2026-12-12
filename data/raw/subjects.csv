@@ -1,0 +1,97 @@
+subject_id,subject_name,department,semester,credits,max_marks
+CSE101,Engineering Mathematics I,CSE,1,4,100
+CSE102,Programming in C,CSE,1,4,100
+CSE103,Basic Electrical Engineering,CSE,1,4,100
+CSE104,Engineering Physics,CSE,1,3,100
+CSE201,Engineering Mathematics II,CSE,2,4,100
+CSE202,Data Structures,CSE,2,4,100
+CSE203,Digital Logic Design,CSE,2,4,100
+CSE204,Discrete Mathematics,CSE,2,3,100
+CSE301,Object Oriented Programming,CSE,3,4,100
+CSE302,Computer Organization,CSE,3,4,100
+CSE303,Database Management Systems,CSE,3,4,100
+CSE304,Operating Systems,CSE,3,3,100
+CSE401,Design & Analysis of Algorithms,CSE,4,4,100
+CSE402,Computer Networks,CSE,4,4,100
+CSE403,Software Engineering,CSE,4,4,100
+CSE404,Theory of Computation,CSE,4,3,100
+CSE501,Machine Learning,CSE,5,4,100
+CSE502,Compiler Design,CSE,5,4,100
+CSE503,Web Technologies,CSE,5,4,100
+CSE504,Cloud Computing,CSE,5,3,100
+CSE601,Artificial Intelligence,CSE,6,4,100
+CSE602,Big Data Analytics,CSE,6,4,100
+CSE603,Information Security,CSE,6,4,100
+CSE604,Distributed Systems,CSE,6,3,100
+ECE101,Engineering Mathematics I,ECE,1,4,100
+ECE102,Basic Electronics,ECE,1,4,100
+ECE103,Engineering Chemistry,ECE,1,4,100
+ECE104,Engineering Mechanics,ECE,1,3,100
+ECE201,Engineering Mathematics II,ECE,2,4,100
+ECE202,Network Analysis,ECE,2,4,100
+ECE203,Electronic Devices,ECE,2,4,100
+ECE204,Signals & Systems,ECE,2,3,100
+ECE301,Analog Circuits,ECE,3,4,100
+ECE302,Digital Electronics,ECE,3,4,100
+ECE303,Electromagnetic Fields,ECE,3,4,100
+ECE304,Microprocessors,ECE,3,3,100
+ECE401,Communication Systems,ECE,4,4,100
+ECE402,Control Systems,ECE,4,4,100
+ECE403,Linear Integrated Circuits,ECE,4,4,100
+ECE404,VLSI Design,ECE,4,3,100
+ECE501,Digital Signal Processing,ECE,5,4,100
+ECE502,Microwave Engineering,ECE,5,4,100
+ECE503,Embedded Systems,ECE,5,4,100
+ECE504,Antenna & Wave Propagation,ECE,5,3,100
+ECE601,Wireless Communication,ECE,6,4,100
+ECE602,Optical Fiber Communication,ECE,6,4,100
+ECE603,IoT Systems,ECE,6,4,100
+ECE604,Image Processing,ECE,6,3,100
+ME101,Engineering Mathematics I,ME,1,4,100
+ME102,Engineering Graphics,ME,1,4,100
+ME103,Engineering Physics,ME,1,4,100
+ME104,Basic Mechanical Engg,ME,1,3,100
+ME201,Engineering Mathematics II,ME,2,4,100
+ME202,Engineering Mechanics,ME,2,4,100
+ME203,Material Science,ME,2,4,100
+ME204,Thermodynamics,ME,2,3,100
+ME301,Strength of Materials,ME,3,4,100
+ME302,Fluid Mechanics,ME,3,4,100
+ME303,Manufacturing Processes,ME,3,4,100
+ME304,Kinematics of Machinery,ME,3,3,100
+ME401,Dynamics of Machinery,ME,4,4,100
+ME402,Heat Transfer,ME,4,4,100
+ME403,Machine Design I,ME,4,4,100
+ME404,Metrology & Quality Control,ME,4,3,100
+ME501,Internal Combustion Engines,ME,5,4,100
+ME502,CAD/CAM,ME,5,4,100
+ME503,Machine Design II,ME,5,4,100
+ME504,Industrial Engineering,ME,5,3,100
+ME601,Refrigeration & Air Conditioning,ME,6,4,100
+ME602,Finite Element Analysis,ME,6,4,100
+ME603,Robotics & Automation,ME,6,4,100
+ME604,Power Plant Engineering,ME,6,3,100
+IT101,Engineering Mathematics I,IT,1,4,100
+IT102,Problem Solving in C,IT,1,4,100
+IT103,Digital Fundamentals,IT,1,4,100
+IT104,Communication Skills,IT,1,3,100
+IT201,Engineering Mathematics II,IT,2,4,100
+IT202,Data Structures & Algorithms,IT,2,4,100
+IT203,Computer Architecture,IT,2,4,100
+IT204,Discrete Structures,IT,2,3,100
+IT301,Java Programming,IT,3,4,100
+IT302,Database Systems,IT,3,4,100
+IT303,Operating Systems,IT,3,4,100
+IT304,Data Communication,IT,3,3,100
+IT401,Web Application Development,IT,4,4,100
+IT402,Computer Networks,IT,4,4,100
+IT403,Software Testing,IT,4,4,100
+IT404,Automata & Formal Languages,IT,4,3,100
+IT501,Data Mining & Warehousing,IT,5,4,100
+IT502,Python for Data Science,IT,5,4,100
+IT503,Network Security,IT,5,4,100
+IT504,Mobile Computing,IT,5,3,100
+IT601,Deep Learning,IT,6,4,100
+IT602,DevOps & Microservices,IT,6,4,100
+IT603,Cyber Forensics,IT,6,4,100
+IT604,Enterprise Resource Planning,IT,6,3,100

@@ -1,0 +1,21 @@
+performance_id,student_id,student_name,department,semester,subject_id,subject_name,attendance_pct,attendance_status,internal_marks,external_marks,total_marks,is_absent,is_invalid_mark,grade,pass_status
+PERF00001,BT25CSE001,Khushi Saxena,CSE,1,CSE101,Engineering Mathematics I,96.36,Eligible >=75%,28,64,92.0,0,0,A+,Pass
+PERF00002,BT25CSE001,Khushi Saxena,CSE,1,CSE102,Programming in C,96.15,Eligible >=75%,28,66,94.0,0,0,A+,Pass
+PERF00003,BT25CSE001,Khushi Saxena,CSE,1,CSE103,Basic Electrical Engineering,91.67,Eligible >=75%,27,62,89.0,0,0,A,Pass
+PERF00004,BT25CSE001,Khushi Saxena,CSE,1,CSE104,Engineering Physics,98.0,Eligible >=75%,29,69,98.0,0,0,A+,Pass
+PERF00005,BT25CSE002,Sakshi Joshi,CSE,1,CSE101,Engineering Mathematics I,91.11,Eligible >=75%,28,64,92.0,0,0,A+,Pass
+PERF00006,BT25CSE002,Sakshi Joshi,CSE,1,CSE102,Programming in C,69.23,Defaulter <75%,28,66,94.0,0,0,A+,Pass
+PERF00007,BT25CSE002,Sakshi Joshi,CSE,1,CSE103,Basic Electrical Engineering,79.17,Eligible >=75%,27,62,89.0,0,0,A,Pass
+PERF00008,BT25CSE002,Sakshi Joshi,CSE,1,CSE104,Engineering Physics,89.09,Eligible >=75%,29,69,98.0,0,0,A+,Pass
+PERF00009,BT25CSE003,Dev Das,CSE,1,CSE101,Engineering Mathematics I,80.0,Eligible >=75%,20,54,74.0,0,0,B+,Pass
+PERF00010,BT25CSE003,Dev Das,CSE,1,CSE102,Programming in C,74.55,Defaulter <75%,22,53,75.0,0,0,B+,Pass
+PERF00011,BT25CSE003,Dev Das,CSE,1,CSE103,Basic Electrical Engineering,90.91,Eligible >=75%,28,61,89.0,0,0,A,Pass
+PERF00012,BT25CSE003,Dev Das,CSE,1,CSE104,Engineering Physics,80.0,Eligible >=75%,17,45,62.0,0,0,B,Pass
+PERF00013,BT25CSE004,Bhavna Iyer,CSE,1,CSE101,Engineering Mathematics I,62.5,Defaulter <75%,22,50,72.0,0,0,B+,Pass
+PERF00014,BT25CSE004,Bhavna Iyer,CSE,1,CSE102,Programming in C,51.11,Defaulter <75%,14,38,52.0,0,0,C,Pass
+PERF00015,BT25CSE004,Bhavna Iyer,CSE,1,CSE103,Basic Electrical Engineering,53.33,Defaulter <75%,22,45,67.0,0,0,B,Pass
+PERF00016,BT25CSE004,Bhavna Iyer,CSE,1,CSE104,Engineering Physics,65.38,Defaulter <75%,14,37,51.0,0,0,C,Pass
+PERF00017,BT25CSE005,Kavya Reddy,CSE,1,CSE101,Engineering Mathematics I,75.56,Eligible >=75%,20,50,70.0,0,0,B+,Pass
+PERF00018,BT25CSE005,Kavya Reddy,CSE,1,CSE102,Programming in C,62.5,Defaulter <75%,19,44,63.0,0,0,B,Pass
+PERF00019,BT25CSE005,Kavya Reddy,CSE,1,CSE103,Basic Electrical Engineering,63.64,Defaulter <75%,16,37,53.0,0,0,C,Pass
+PERF00020,BT25CSE005,Kavya Reddy,CSE,1,CSE104,Engineering Physics,82.5,Eligible >=75%,14,39,53.0,0,0,C,Pass

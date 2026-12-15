@@ -1,0 +1,33 @@
+table dim_semester
+	lineageTag: 2b544a29-f7b5-4b6d-aa12-b194032f1d7d
+
+	column semester
+		dataType: int64
+		formatString: 0
+		lineageTag: 436f79ec-4e99-41ac-b36c-5c6ad2d4809e
+		summarizeBy: none
+		sourceColumn: semester
+
+	column semester_label
+		dataType: string
+		lineageTag: 44dda4d0-35fd-4d15-825e-fd53d90dd7d5
+		summarizeBy: none
+		sourceColumn: semester_label
+		sortByColumn: semester
+
+	column academic_year
+		dataType: string
+		lineageTag: 3fa3eaec-3b2a-45b6-9c21-04880af94cb4
+		summarizeBy: none
+		sourceColumn: academic_year
+
+	partition dim_semester = m
+		mode: import
+		source =
+				let
+					Source = Csv.Document(File.Contents("C:\\Users\\RAJKUMAR RANA\\OneDrive\\Desktop\\student-performance-dashboard\\data\\clean\\dim_semester.csv"),[Delimiter=",", Columns=3, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+					#"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+					#"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"semester", Int64.Type}, {"semester_label", type text}, {"academic_year", type text}})
+				in
+					#"Changed Type"
+

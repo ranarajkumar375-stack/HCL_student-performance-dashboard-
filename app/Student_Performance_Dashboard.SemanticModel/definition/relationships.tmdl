@@ -1,0 +1,17 @@
+relationship 3b9c24c9-1d65-4ada-aa5b-5a53d1aee397
+	fromColumn: fact_student_performance.student_id
+	toColumn: dim_student.student_id
+
+relationship 138d8393-1d34-4b13-9ea1-5bf077646f5f
+	fromColumn: fact_student_performance.subject_id
+	toColumn: dim_subject.subject_id
+
+relationship c51c92d8-15b3-43d0-a70e-02d0e4615854
+	fromColumn: fact_student_performance.semester
+	toColumn: dim_semester.semester
+
+relationship 90c06e39-aa21-4f26-a004-7641148c790e
+	joinOnDateBehavior: datePartOnly
+	fromColumn: fact_student_performance.exam_date
+	toColumn: LocalDateTable_73e35692-3d4c-44c2-8a41-f058f009a919.Date
+

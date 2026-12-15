@@ -1,0 +1,21 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-US
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation PBI_QueryOrder = ["dim_semester","dim_student","dim_subject","fact_student_performance"]
+
+annotation __PBI_TimeIntelligenceEnabled = 1
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table dim_semester
+ref table dim_student
+ref table dim_subject
+ref table fact_student_performance
+ref table DateTableTemplate_efd601af-6743-4ef7-96f1-408d466c91c8
+ref table LocalDateTable_73e35692-3d4c-44c2-8a41-f058f009a919
+

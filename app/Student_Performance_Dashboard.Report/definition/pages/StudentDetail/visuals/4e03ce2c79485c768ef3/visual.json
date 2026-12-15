@@ -1,0 +1,329 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "4e03ce2c79485c768ef3",
+  "position": {
+    "x": 20,
+    "y": 278,
+    "z": 7000,
+    "height": 422,
+    "width": 1240,
+    "tabOrder": 7000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_subject"
+                    }
+                  },
+                  "Property": "subject_id"
+                }
+              },
+              "queryRef": "dim_subject.subject_id",
+              "nativeQueryRef": "subject_id"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_subject"
+                    }
+                  },
+                  "Property": "subject_name"
+                }
+              },
+              "queryRef": "dim_subject.subject_name",
+              "nativeQueryRef": "subject_name"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_student_performance"
+                    }
+                  },
+                  "Property": "classes_held"
+                }
+              },
+              "queryRef": "fact_student_performance.classes_held",
+              "nativeQueryRef": "classes_held"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_student_performance"
+                    }
+                  },
+                  "Property": "classes_attended"
+                }
+              },
+              "queryRef": "fact_student_performance.classes_attended",
+              "nativeQueryRef": "classes_attended"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_student_performance"
+                    }
+                  },
+                  "Property": "attendance_pct"
+                }
+              },
+              "queryRef": "fact_student_performance.attendance_pct",
+              "nativeQueryRef": "attendance_pct"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_student_performance"
+                    }
+                  },
+                  "Property": "internal_marks"
+                }
+              },
+              "queryRef": "fact_student_performance.internal_marks",
+              "nativeQueryRef": "internal_marks"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_student_performance"
+                    }
+                  },
+                  "Property": "external_marks"
+                }
+              },
+              "queryRef": "fact_student_performance.external_marks",
+              "nativeQueryRef": "external_marks"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_student_performance"
+                    }
+                  },
+                  "Property": "total_marks"
+                }
+              },
+              "queryRef": "fact_student_performance.total_marks",
+              "nativeQueryRef": "total_marks"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_student_performance"
+                    }
+                  },
+                  "Property": "grade"
+                }
+              },
+              "queryRef": "fact_student_performance.grade",
+              "nativeQueryRef": "grade"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_student_performance"
+                    }
+                  },
+                  "Property": "pass_status"
+                }
+              },
+              "queryRef": "fact_student_performance.pass_status",
+              "nativeQueryRef": "pass_status"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Subject-Wise Breakdown'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "78e7ad80359b26bfee19",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "dim_subject"
+              }
+            },
+            "Property": "subject_id"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "2e70e4e86f94933e326e",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "dim_subject"
+              }
+            },
+            "Property": "subject_name"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "71bb4f21f30dae71b067",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "fact_student_performance"
+              }
+            },
+            "Property": "classes_held"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "c5e5c591c0aa26effafd",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "fact_student_performance"
+              }
+            },
+            "Property": "classes_attended"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "22e895d6ea1df2cb0b7a",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "fact_student_performance"
+              }
+            },
+            "Property": "attendance_pct"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "9c5a3bc2819d96e9f5c8",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "fact_student_performance"
+              }
+            },
+            "Property": "internal_marks"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "11788ca21cd0b7fbfc49",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "fact_student_performance"
+              }
+            },
+            "Property": "external_marks"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "a7a3b2baceaba26ed6fe",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "fact_student_performance"
+              }
+            },
+            "Property": "total_marks"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "e51daa5649190ecd9d74",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "fact_student_performance"
+              }
+            },
+            "Property": "grade"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "7223c361d5f3dfa7ead1",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "fact_student_performance"
+              }
+            },
+            "Property": "pass_status"
+          }
+        },
+        "type": "Categorical"
+      }
+    ]
+  }
+}

@@ -1,0 +1,214 @@
+table fact_student_performance
+	lineageTag: 0fe3ee16-a246-4c2d-9c66-1fa29e103c96
+
+	measure 'Total Students' = DISTINCTCOUNT(fact_student_performance[student_id])
+		formatString: #,0
+		lineageTag: 593f2f03-db8f-462f-b6ad-1ec8de688f34
+
+	measure 'Pass Rate %' =
+			DIVIDE(
+			    CALCULATE(
+			        COUNTROWS(fact_student_performance),
+			        fact_student_performance[pass_status] = "Pass"
+			    ),
+			    COUNTROWS(fact_student_performance),
+			    0
+			)
+		formatString: 0.00%;-0.00%;0.00%
+		lineageTag: ebc72325-8c6f-4d05-95d6-c40ade5ce9b6
+
+	measure 'Average Marks' = AVERAGE(fact_student_performance[total_marks])
+		formatString: 0.00
+		lineageTag: 8ea3555e-8d04-4e1d-964f-1d00234c3545
+
+	measure 'Average Attendance %' = AVERAGE(fact_student_performance[attendance_pct])
+		formatString: 0.00
+		lineageTag: cd54f5e3-6ca4-4691-a7a7-bd0472b8bcee
+
+	measure 'Low Attendance Defaulters (<75%)' =
+			CALCULATE(
+			    COUNTROWS(fact_student_performance),
+			    fact_student_performance[is_defaulter] = 1
+			)
+		formatString: #,0
+		lineageTag: 4a56b33c-f358-4e82-a48f-b9b616805c47
+
+	measure 'Absent Count' =
+			CALCULATE(
+			    COUNTROWS(fact_student_performance),
+			    fact_student_performance[is_absent] = 1
+			)
+		formatString: #,0
+		lineageTag: 4114b38b-f441-4980-ae03-a6a2e58deb5e
+
+	measure 'Student Subject Rank' =
+			IF(
+			    HASONEVALUE(dim_student[student_id]) &&
+			    HASONEVALUE(dim_subject[subject_id]),
+			    RANKX(
+			        FILTER(
+			            ALLSELECTED(dim_student),
+			            CALCULATE(MAX(fact_student_performance[is_absent])) = 0
+			        ),
+			        CALCULATE(MAX(fact_student_performance[total_marks])),
+			        ,
+			        DESC,
+			        DENSE
+			    ),
+			    BLANK()
+			)
+		formatString: 0
+		lineageTag: 6631a6bd-ef38-47f2-9674-3ea644f9ba44
+
+	column performance_id
+		dataType: string
+		lineageTag: 59d6c902-dff9-47f3-a603-6f3abeb74d19
+		summarizeBy: none
+		sourceColumn: performance_id
+
+	column attendance_id
+		dataType: string
+		lineageTag: 8db1b321-eaf3-4ce0-b76d-bf3a21eb715d
+		summarizeBy: none
+		sourceColumn: attendance_id
+
+	column student_id
+		dataType: string
+		lineageTag: 419aa559-55a5-4afa-9a82-776e25971d36
+		summarizeBy: none
+		sourceColumn: student_id
+
+	column subject_id
+		dataType: string
+		lineageTag: 87a5df74-a5aa-439f-83ae-59d86d13537b
+		summarizeBy: none
+		sourceColumn: subject_id
+
+	column semester
+		dataType: int64
+		formatString: 0
+		lineageTag: 8d27ec84-d3b5-4eff-8841-0a2f6e92c707
+		summarizeBy: none
+		sourceColumn: semester
+
+	column classes_held
+		dataType: int64
+		formatString: 0
+		lineageTag: 1d5fd185-d2e7-41da-99a8-2393fc5985b8
+		summarizeBy: sum
+		sourceColumn: classes_held
+
+	column classes_attended
+		dataType: int64
+		formatString: 0
+		lineageTag: 686abd0a-f635-41cb-a2f8-e0ee7e1ebde4
+		summarizeBy: sum
+		sourceColumn: classes_attended
+
+	column attendance_pct
+		dataType: double
+		formatString: 0.00
+		lineageTag: 0ad124df-695f-4532-8916-726e0116f728
+		summarizeBy: sum
+		sourceColumn: attendance_pct
+
+		annotation SummarizationSetBy = Automatic
+
+	column mark_id
+		dataType: string
+		lineageTag: d56962cc-66fd-4c84-ac3f-073d118356b8
+		summarizeBy: none
+		sourceColumn: mark_id
+
+	column internal_marks
+		dataType: int64
+		formatString: 0
+		lineageTag: 6f3d14e5-7c5e-45b9-9a8c-56a7975ace09
+		summarizeBy: sum
+		sourceColumn: internal_marks
+
+	column external_marks
+		dataType: int64
+		formatString: 0
+		lineageTag: 509e4e09-dd64-48aa-aa2a-8593e543cbb0
+		summarizeBy: sum
+		sourceColumn: external_marks
+
+	column total_marks
+		dataType: double
+		formatString: 0.00
+		lineageTag: 16a6a3ea-1e58-4bbf-99fe-c6455d8e0504
+		summarizeBy: sum
+		sourceColumn: total_marks
+
+		annotation SummarizationSetBy = Automatic
+
+	column is_absent
+		dataType: int64
+		formatString: 0
+		lineageTag: 95b6defd-7e95-40bc-a3d2-0ac0e824dc11
+		summarizeBy: sum
+		sourceColumn: is_absent
+
+	column is_invalid_mark
+		dataType: int64
+		formatString: 0
+		lineageTag: 16f38e59-af2f-49b4-8510-ef362ffccb0e
+		summarizeBy: sum
+		sourceColumn: is_invalid_mark
+
+	column exam_date
+		dataType: dateTime
+		formatString: Short Date
+		lineageTag: f6ac53ba-f514-4a65-93f0-20e92b12303f
+		summarizeBy: none
+		sourceColumn: exam_date
+
+		variation Variation
+			isDefault
+			relationship: 90c06e39-aa21-4f26-a004-7641148c790e
+			defaultHierarchy: LocalDateTable_73e35692-3d4c-44c2-8a41-f058f009a919.'Date Hierarchy'
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column department
+		dataType: string
+		lineageTag: 499d9dfc-7455-49c7-beac-1ace9872da01
+		summarizeBy: none
+		sourceColumn: department
+
+	column is_defaulter
+		dataType: int64
+		formatString: 0
+		lineageTag: 454b9965-5463-49ea-b9b6-8174a6aa218d
+		summarizeBy: sum
+		sourceColumn: is_defaulter
+
+	column attendance_status
+		dataType: string
+		lineageTag: d8bcc3ad-e100-4e07-8d72-51e3e0fb155e
+		summarizeBy: none
+		sourceColumn: attendance_status
+
+	column grade
+		dataType: string
+		lineageTag: b3f8ec75-b887-4437-ba68-239a7495239d
+		summarizeBy: none
+		sourceColumn: grade
+
+	column pass_status
+		dataType: string
+		lineageTag: b80f4ee8-2ac2-433c-808e-448b4549740b
+		summarizeBy: none
+		sourceColumn: pass_status
+
+	partition fact_student_performance = m
+		mode: import
+		source =
+				let
+					Source = Csv.Document(File.Contents("C:\\Users\\RAJKUMAR RANA\\OneDrive\\Desktop\\student-performance-dashboard\\data\\clean\\fact_student_performance.csv"),[Delimiter=",", Columns=20, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+					#"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+					#"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"performance_id", type text}, {"attendance_id", type text}, {"student_id", type text}, {"subject_id", type text}, {"semester", Int64.Type}, {"classes_held", Int64.Type}, {"classes_attended", Int64.Type}, {"attendance_pct", type number}, {"mark_id", type text}, {"internal_marks", Int64.Type}, {"external_marks", Int64.Type}, {"total_marks", type number}, {"is_absent", Int64.Type}, {"is_invalid_mark", Int64.Type}, {"exam_date", type date}, {"department", type text}, {"is_defaulter", Int64.Type}, {"attendance_status", type text}, {"grade", type text}, {"pass_status", type text}})
+				in
+					#"Changed Type"
+

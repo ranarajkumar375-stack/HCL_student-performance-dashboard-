@@ -1,0 +1,51 @@
+table dim_student
+	lineageTag: 09212efc-6a29-4ef4-83a2-01a52a8a8f91
+
+	column student_id
+		dataType: string
+		lineageTag: 048e735c-bd6f-4ca0-a76d-eafc3453d8f6
+		summarizeBy: none
+		sourceColumn: student_id
+
+	column student_name
+		dataType: string
+		lineageTag: 171cd73e-bbdb-43b3-aafc-4c10cba30d79
+		summarizeBy: none
+		sourceColumn: student_name
+
+	column department
+		dataType: string
+		lineageTag: 92525ce0-6a82-4da2-9c6e-4d888d519506
+		summarizeBy: none
+		sourceColumn: department
+
+	column semester
+		dataType: int64
+		formatString: 0
+		lineageTag: c5b92abf-0417-463d-bff5-7108df19b73d
+		summarizeBy: none
+		sourceColumn: semester
+
+	column batch_year
+		dataType: int64
+		formatString: 0
+		lineageTag: d3753cd3-18c6-440a-8892-26e9b144d26f
+		summarizeBy: none
+		sourceColumn: batch_year
+
+	column gender
+		dataType: string
+		lineageTag: 9ca43780-b148-4631-ae40-b4228dd2651b
+		summarizeBy: none
+		sourceColumn: gender
+
+	partition dim_student = m
+		mode: import
+		source =
+				let
+					Source = Csv.Document(File.Contents("C:\\Users\\RAJKUMAR RANA\\OneDrive\\Desktop\\student-performance-dashboard\\data\\clean\\dim_student.csv"),[Delimiter=",", Columns=6, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+					#"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+					#"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"student_id", type text}, {"student_name", type text}, {"department", type text}, {"semester", Int64.Type}, {"batch_year", Int64.Type}, {"gender", type text}})
+				in
+					#"Changed Type"
+

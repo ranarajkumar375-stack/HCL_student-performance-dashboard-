@@ -90,7 +90,7 @@ CREATE TABLE fact_student_performance (
     CONSTRAINT chk_ora_marks        CHECK (total_marks BETWEEN 0 AND 100),
     CONSTRAINT chk_ora_flags        CHECK (is_absent IN (0, 1) AND is_invalid_mark IN (0, 1) AND is_defaulter IN (0, 1)),
     CONSTRAINT chk_ora_att_status   CHECK (attendance_status IN ('Defaulter <75%', 'Eligible >=75%')),
-    CONSTRAINT chk_ora_grade        CHECK (grade IN ('O', 'A+', 'A', 'B+', 'B', 'C', 'F', 'DT')),
+    CONSTRAINT chk_ora_grade        CHECK (grade IN ('O', 'A+', 'A', 'B+', 'B', 'C', 'D', 'F', 'DT')),
     CONSTRAINT chk_ora_pass         CHECK (pass_status IN ('Pass', 'Fail')),
     CONSTRAINT fk_ora_fact_student  FOREIGN KEY (student_id) REFERENCES dim_student(student_id),
     CONSTRAINT fk_ora_fact_subject  FOREIGN KEY (subject_id) REFERENCES dim_subject(subject_id),

@@ -1,0 +1,74 @@
+{
+  "version": "1.1.0",
+  "diagrams": [
+    {
+      "ordinal": 0,
+      "scrollPosition": {
+        "x": 0,
+        "y": 0
+      },
+      "nodes": [
+        {
+          "location": {
+            "x": 244.40500604723618,
+            "y": 449.70160247429845
+          },
+          "nodeIndex": "dim_semester",
+          "nodeLineageTag": "2b544a29-f7b5-4b6d-aa12-b194032f1d7d",
+          "size": {
+            "height": 152,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 50,
+            "y": 170.6247002940637
+          },
+          "nodeIndex": "dim_student",
+          "nodeLineageTag": "09212efc-6a29-4ef4-83a2-01a52a8a8f91",
+          "size": {
+            "height": 224,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 736.64860917128715,
+            "y": -50
+          },
+          "nodeIndex": "dim_subject",
+          "nodeLineageTag": "9da5fda1-1c93-4859-8f0f-200fa63484e1",
+          "size": {
+            "height": 224,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 450.91549147595083,
+            "y": 95.659301825007788
+          },
+          "nodeIndex": "fact_student_performance",
+          "nodeLineageTag": "0fe3ee16-a246-4c2d-9c66-1fa29e103c96",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        }
+      ],
+      "name": "All tables",
+      "zoomValue": 100,
+      "pinKeyFieldsToTop": false,
+      "showExtraHeaderInfo": false,
+      "hideKeyFieldsWhenCollapsed": false,
+      "tablesLocked": false
+    }
+  ],
+  "selectedDiagram": "All tables",
+  "defaultDiagram": "All tables"
+}

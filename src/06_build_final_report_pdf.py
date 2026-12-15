@@ -50,6 +50,8 @@ ROLL_NO = "2503215300148"
 ADMISSION_NO = "2025b15310040"
 GITHUB_URL = "https://github.com/ranarajkumar375-stack/HCL_student-performance-dashboard-"
 STREAMLIT_URL = "https://v8a2hes9vx36zr7ouwho9s.streamlit.app/"
+GITHUB_LINK = f'<a href="{GITHUB_URL}" color="#0072B2"><u>{GITHUB_URL}</u></a>'
+STREAMLIT_LINK = f'<a href="{STREAMLIT_URL}" color="#0072B2"><u>{STREAMLIT_URL}</u></a>'
 TECH_STACK = "Python (Pandas, NumPy, Matplotlib, Altair, Streamlit, Pytest), SQLite 3, Oracle SQL & PL/SQL, Power BI Desktop"
 
 # Palette
@@ -262,8 +264,8 @@ def build_pdf() -> Path:
         ["Roll No.", ROLL_NO],
         ["Admission Number", ADMISSION_NO],
         ["Tech Stack", TECH_STACK],
-        ["GitHub Repository", GITHUB_URL],
-        ["Live Deployed App", STREAMLIT_URL],
+        ["GitHub Repository", GITHUB_LINK],
+        ["Live Deployed App", STREAMLIT_LINK],
     ]
     story.append(styled_table(["Project & Student Attribute", "Verified Details"], meta_rows, [155, usable_w - 155], styles))
     story.append(Spacer(1, 16))
@@ -461,7 +463,7 @@ def build_pdf() -> Path:
     story.append(Paragraph("08 | Interactive Dashboards & Analytical Visualizations", styles["h1"]))
     story.append(Paragraph("8.1 Live Streamlit Web Application", styles["h2"]))
     story.append(Paragraph(
-        f"The live interactive Streamlit application is deployed at <b>{STREAMLIT_URL}</b>. "
+        f"The live interactive Streamlit application is deployed at {STREAMLIT_LINK}. "
         "Below are actual headless browser captures of the running application showing KPI cards, sidebar filters, "
         "interactive Altair charts, and the tie-aware Subject Toppers table:",
         styles["body"],
@@ -570,8 +572,8 @@ def build_pdf() -> Path:
     links_rows = [
         ["Student Name", STUDENT_NAME],
         ["Section / Roll No. / Adm No.", f"{BRANCH_SECTION}  |  {ROLL_NO}  |  {ADMISSION_NO}"],
-        ["GitHub Repository", GITHUB_URL],
-        ["Live Deployed Streamlit App", STREAMLIT_URL],
+        ["GitHub Repository", GITHUB_LINK],
+        ["Live Deployed Streamlit App", STREAMLIT_LINK],
         ["Power BI Deliverables", "app/Student_Performance_Dashboard.pbix & .pbip"],
     ]
     story.append(styled_table(["Item", "Official Reference"], links_rows, [160, usable_w - 160], styles))

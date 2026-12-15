@@ -1,7 +1,8 @@
 # Software Requirements Specification (SRS)
 
 *GitHub Repository:* https://github.com/ranarajkumar375-stack/HCL_student-performance-dashboard-  
-*Submitted By:* Raj kumar Rana (B.Tech 2nd Year CSE - AIML, ABES Engineering College)
+*Live Deployed App:* https://v8a2hes9vx36zr7ouwho9s.streamlit.app/  
+*Submitted By:* Raj kumar Rana | CSE - AIML (B.Tech 2nd Year) | Roll No.: `2503215300148` | Admission No.: `2025b15310040`
 
 ---
 
@@ -93,7 +94,9 @@ Academic institutions often struggle to monitor student outcomes effectively bec
 | **NFR1** | **Accuracy** | Python KPIs, SQL outputs, and Power BI measures must match 100%. | `tests/test_pipeline.py` (`T4`) + 20-student hand-check (`T6`). |
 | **NFR2** | **Reproducibility** | Deterministic data generation (`seed = 948271`) and repeatable cleaning/SQL scripts. | Re-run `01_generate_data.py` -> `04_analysis_charts.py` and verify identical counts. |
 | **NFR3** | **Integrity** | Zero duplicate `(student_id, subject_id)` keys, zero null IDs, and 100% FK integrity. | `tests/test_pipeline.py` (`T1`, `T2`, `T3`, `T5`). |
-| **NFR4** | **Usability** | Accessible WCAG-AA/colorblind-safe palette (`#0072B2`, `#009E73`, `#E69F00`, `#D55E00`, `#1F2937`, `#F8FAFC`). | Visual inspection in Power BI Desktop screenshots. |
+| **NFR4** | **Usability** | Accessible WCAG-AA/colorblind-safe palette (`#0072B2`, `#009E73`, `#E69F00`, `#D55E00`, `#1F2937`, `#F8FAFC`). | Visual inspection in Power BI Desktop & Streamlit screenshots. |
+| **NFR5** | **Performance** | Cleaning pipeline, SQLite queries, and interactive dashboard filters execute smoothly on local and cloud hardware. | End-to-end Python pipeline + SQLite queries complete in $< 15$ seconds; Streamlit/Power BI slicer updates $< 2$ seconds. |
+| **NFR6** | **Maintainability** | Modular scripts (`src/01`–`06`), documented schema (`sql/`), and automated test suite (`tests/`). | `tests/test_pipeline.py` passes (`6/6 PASS`) with clear directory separation. |
 
 ---
 

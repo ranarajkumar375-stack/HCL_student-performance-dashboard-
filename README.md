@@ -198,7 +198,6 @@ Verified **6/6 PASS** in `reports/test_results.csv` (`T1`–`T6`: zero duplicate
 
 ## Future Scope & Project Links
 - **Future Scope:** Live ERP/LMS database integration, automated mid-semester attendance email/SMS alerts, and predictive student risk modeling.
-- **Demo Video:** `[Pending — Record using docs/Demo_Video_Script.md and add link here]`
 - **Power BI File:** [`app/Student_Performance_Dashboard.pbix`](app/Student_Performance_Dashboard.pbix)
 - **Live Deployed App:** https://v8a2hes9vx36zr7ouwho9s.streamlit.app/
 - **GitHub Repository:** https://github.com/ranarajkumar375-stack/HCL_student-performance-dashboard-
